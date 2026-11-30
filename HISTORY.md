@@ -5,6 +5,15 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: an independent audit of the 7 records the previous release returned to the count; an apply that stops if any member's count moves other than as measured; the publish sequence of this release. The audit ran on Claude Opus because the engine that usually runs it was at its usage limit.
+
+**The 7 payments returned last release are checked.** An independent audit read each on its filings: each is counted once. One lacked the key of the former member it supports, Cori Bush, and another's date was changed by an amended report; both are corrected. The outside spending counted in Cori Bush's support rises by $6,652. Every record drawn as evidence now has a document check on file.
+
+**Records of outside spending without a member's key.** The same audit found records of outside spending that name a member's candidate id but carry no member key, so they count for no one. They are keyed only after a review checks each against the record that may already count the same spending: some, against Thomas H. Kean, Jr., restate notices already counted.
+
+<a id="b6c37bd"></a>
+## 2026-11-30 20:04 UTC · [b6c37bd](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b6c37bd)
+
 Rests on: two lanes that read each record on its filings and the reviews of every line of them; an independent audit's class corrections and the review that re-derived each class; an independent audit of the 23 records the previous release returned to the count; applies that stop if any member's count or any figure moves other than as measured; the publish sequence of this release. The lanes, reviews and audits ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **The office of 80 more California recipients.** Read from their covers and registrations. In figure 20 the money drawn as "office not recorded" falls to $15.8M (from $16.0M); Lieutenant Governor and Secretary of State now appear among its offices. No member's count changes.
