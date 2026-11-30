@@ -5,6 +5,23 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: a forms lane that wrote again every line this morning's reviews had sent back; a review that read each on its filing (384 lines: 380 confirmed, 4 wrong, one more it found missing); a second small review of seven cells; the two applies' gates, run before anything was written and again after; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0), which now includes a gate for state-level gifts. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**Seven state-level gifts joined to two members.** Reed Hastings gave to the California Assembly campaigns of Luz Rivas and Laura Friedman before they came to Congress. The records lacked the committee's id and the member's name, so they counted for no one. Rivas's state-level gifts now read 6 records, $12,000 (was 1 record, $1,500); Friedman's 3 records, $5,500 (was 1 record, $1,000). Both members were already in the headline count.
+
+**Four more double counts set aside.** Four notices of one committee of 2016 repeated expenditures its periodic report also holds ($510,723; presidential and Senate races, no sitting member's sum). The 2016 column of figure 14's outside-spending panel falls by that amount.
+
+**164 notes corrected, and 163 candidate ids.** The notes held back this morning for citing a time from a file's name as a filing number now cite each filing by its own number.
+
+**A wrong statement corrected.** An entry of this morning said that up to $3.2M of possible double counts sat in the sums of two senators, Ben Ray Luján and Martin Heinrich. It did not: those records carry the two senators' names, but the member sums do not count them. A lane has now read every pair; by its reading 7 copies are in a member's sum today, $75,189 in all. Its review is running and nothing of it is applied yet.
+
+**A defect of this release, closed the same hour.** The seven California records had no office, and the story's own guard stopped the build until a second review confirmed the seven cells. A gate now tests this before any apply.
+
+**Not yet corrected.** Three small pairs wait for a new form ($372.96 too much for a former senator, an $800 pair, one more). Four amounts of July 2022 that stand on two counted records each ($1,104,735 across four sitting senators) are being read; they may be two purchases or one.
+
+<a id="64c987b"></a>
+## 2026-11-30 16:18 UTC · [64c987b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/64c987b)
+
 Rests on: the six readers of this morning's round, who read this slide and passed it by the rule written beforehand (six of six on both tests); the correction of the release below, which changed two of its dollar figures; the story's checks and looks at both sizes; every story page's text and every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The slide has not been audited yet.
 
 **A new chapter slide: two PACs compared.** The PAC of Americans for Responsible Innovation, a group the network funds, gave $358K to the committees of today's members; Anthropic's own PAC gave $232K. The slide says whose money a PAC's is (its donors') and that a gift is not a vote. It was held this morning because its dollars included 16 gifts counted twice; those were set aside in the release below, and the readers' $394K became $358K.
