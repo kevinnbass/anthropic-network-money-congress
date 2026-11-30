@@ -34,7 +34,7 @@ Fifteen tables hold the record; each row has a `row_id` whose letters name its t
 | `travel_copies.csv` |  | 73 | travel rows that repeat a trip another row carries |
 | `supersede_reviewed.csv` |  | 16 | pairs of rows settled as two distinct facts |
 
-Also here: `bill_sponsor_keys.csv`, `grant_payment_unproven.csv`, `lb_4b_measures.before-gs-promote-20261127.csv`, `lb_4b_measures.before-gs-promote3-20261127.csv`, `lb_bill_scope.csv`, `lda_baseline_provisional_additions.csv`, `roster_serving.csv`, `testimony_from_statements.csv`, `aspen_classes.json` (the class of each Aspen conference row, for figure 15), `grok-out/C161-network-interlocks.csv` (the collected officer rows figure 27 also reads), `inputs/` (the files `scripts/build_join.py` reads from the author's sibling projects: the member roster, AI bills and cosponsors with their bill-status files, fellowship offices, hearing citations and a timeline) and `primary/` (the public congress-legislators files it reads).
+Also here: `bill_sponsor_keys.csv`, `grant_payment_unproven.csv`, `lb_4b_measures.before-gs-promote-20261127.csv`, `lb_4b_measures.before-gs-promote3-20261127.csv`, `lb_bill_scope.csv`, `lda_baseline_provisional_additions.csv`, `roster_fec_supplement.csv`, `roster_serving.csv`, `testimony_from_statements.csv`, `aspen_classes.json` (the class of each Aspen conference row, for figure 15), `grok-out/C161-network-interlocks.csv` (the collected officer rows figure 27 also reads), `inputs/` (the files `scripts/build_join.py` reads from the author's sibling projects: the member roster, AI bills and cosponsors with their bill-status files, fellowship offices, hearing citations and a timeline) and `primary/` (the public congress-legislators files it reads).
 
 ## Which rows count
 

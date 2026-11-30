@@ -5,6 +5,15 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: one rule for the member a record of outside spending is counted for; a review of every line it wrote, with a test for spending already counted on another record; an apply that stops if any member's count moves other than as the review measured; the publish sequence of this release. The review ran on Claude Opus because the engine that usually runs it was at its usage limit.
+
+**Outside spending counted for the members it names.** 126 records of outside spending that named a member's FEC candidate id but carried no member key now carry it. 57 of them count toward a member's sum, $712,202 in all, for 7 former members (Donna F. Edwards: $650,572); no serving member's count changes. 8 more were held back: each is a notice whose report line already counts for the same member, so keying it would count the money twice.
+
+**Ids the rosters lack.** The review found 26 FEC candidate ids of people who served that the saved rosters of members do not list. The record now lists them; 260 more records of outside spending name them and are keyed after a second review.
+
+<a id="c4e1d1b"></a>
+## 2026-11-30 21:08 UTC · [c4e1d1b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c4e1d1b)
+
 Rests on: an independent audit's class corrections, read row by row by a lane with a check of what they would exclude, and a review of every line; a second lane and its review; an apply that stops if any member's count moves other than as measured; the publish sequence of this release. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **Records filed where their documents fit.** 690 records no longer count as evidence for claims their documents do not support, among them namesakes in members' financial disclosures, lobbying reports that list no contributions (now recorded as searches that found nothing), trips with no network sponsor, and totals that their own line records already count. The lane kept what the audit would have dropped wrongly, and three senators' trips to the Aspen Institute's conference on AI in Bellagio now count: Richard J. Durbin, John R. Curtis and Patty Murray. No member's dollars change.
