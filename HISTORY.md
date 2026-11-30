@@ -5,6 +5,23 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: two lanes that read pairs of filing lines, two reviews that read each line again on its filing (all 301 role lines of the first confirmed; 73 of 83 lines of the second); each apply's gate, run before anything was written and again after, where it compared the member sums with the review's own recount; the audit of the published story and an answer to each of its findings; every figure's text and every story page's text compared with the published copy; the publish sequence of this release, which now includes a gate for outside spending counted twice under one transaction id. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**289 more double counts of outside spending set aside.** A committee reports an independent expenditure on a 48-hour notice and again on its periodic report; for some filers the two lines share no id, and for some the notice gives an estimate that a later payment line replaces. Seven members' sums fall, $75,189 in all (Tillis $26,746.34, Daines $15,000.00, Evans $11,250.00, Yadira Caraveo (former) $11,250.00, Gallego $10,582.51, Warnock $252.39, McCormick $108.00); the rest of the $4,239,128 was in no member's sum. The US Chamber of Commerce leaves figure 9's list of the 22 largest committees; its Form 5 notices ($1,605,000) had been counted beside its reports.
+
+**Smaller pairs closed.** A record counted for Kelly Loeffler now counts for the senator its filing names, Raphael Warnock, and its notice copy is set aside; an $800 Daines pair is counted once.
+
+**Three gifts keyed to members.** Three 2021 gifts of the Arnold & Porter partners' PAC now count for Lisa Blunt Rochester, A. Donald McEachin and Cathy McMorris Rodgers. None of them changes the headline count of members serving today.
+
+**One record back in the count.** A 2026 purchase of $69,820 had been set aside as a copy because it shared a transaction id with another line; its own filing line shows another purchase.
+
+**The story's audit answered.** The audit of the published story found no errors and 59 statements that needed a condition, a base or a clearer word. Each has a written answer: most are corrected on the slides or by this release's records, and the rest wait for a forms lane.
+
+**Not yet corrected.** Nine 2012 MoveOn expenditures ($7,670, no member) stay counted twice until a rule on how a payment's wording is matched; 12 small 2012 notices wait for a correction of cents on the rows that stay.
+
+<a id="336f613"></a>
+## 2026-11-30 17:00 UTC · [336f613](https://github.com/kevinnbass/anthropic-network-money-congress/commit/336f613)
+
 Rests on: a forms lane that wrote again every line this morning's reviews had sent back; a review that read each on its filing (384 lines: 380 confirmed, 4 wrong, one more it found missing); a second small review of seven cells; the two applies' gates, run before anything was written and again after; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0), which now includes a gate for state-level gifts. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **Seven state-level gifts joined to two members.** Reed Hastings gave to the California Assembly campaigns of Luz Rivas and Laura Friedman before they came to Congress. The records lacked the committee's id and the member's name, so they counted for no one. Rivas's state-level gifts now read 6 records, $12,000 (was 1 record, $1,500); Friedman's 3 records, $5,500 (was 1 record, $1,000). Both members were already in the headline count.

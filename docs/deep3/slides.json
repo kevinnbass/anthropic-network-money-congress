@@ -12,11 +12,11 @@
  {
   "id": "deep3-scale",
   "act": "Deeper &#183; III &#183; How the lobbying works",
-  "head": "For scale: the network’s clients reported <em>0.5%</em> of 2025’s lobbying on AI issues.",
-  "deck": "Deepens “The lobbying”: how large the network’s lobbying is beside everyone else’s. All clients reported $1,211M; the frontier AI labs $74.5M, about 6%.",
+  "head": "For scale: the network’s clients reported <em>0.5%</em> of the dollars on 2025 lobbying filings that list AI issues, and 2.9% on filings about AI alone.",
+  "deck": "Deepens “The lobbying”: how large the network’s lobbying is beside everyone else’s. All clients reported $1,211M; Amazon, Google, Meta, Microsoft, Nvidia and OpenAI $74.5M, about 6%.",
   "note": "Reported amounts are rounded by the filer. When a client reported its own expenses for a quarter, the total uses that amount and leaves out its outside firms’ fees for that quarter.",
   "bridge": "",
   "how": "Each 2025 federal filing reports one amount for all its issues. The percentages are shares of reported dollars.",
-  "source": "Federal lobbying disclosures · <a href=\"https://github.com/kevinnbass/anthropic-network-money-congress/blob/main/research/lda_baseline.csv\">Filing census</a> and <a href=\"https://github.com/kevinnbass/anthropic-network-money-congress/blob/main/research/lda_baseline_additions.csv\">supplement</a> · <a href=\"https://github.com/kevinnbass/anthropic-network-money-congress/blob/main/research/state_ai_bill_clients.csv\">State bill client census</a>"
+  "source": "Federal lobbying disclosures · <a href=\"https://github.com/kevinnbass/anthropic-network-money-congress/blob/main/research/lda_baseline.csv\">Filing census</a> and <a href=\"https://github.com/kevinnbass/anthropic-network-money-congress/blob/main/research/lda_baseline_additions.csv\">supplement</a>"
  }
 ]
