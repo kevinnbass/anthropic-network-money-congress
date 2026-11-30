@@ -5,8 +5,18 @@
   "head": "Eric Schmidt and Reed Hastings gave <em>years before</em> Anthropic announced their roles.",
   "deck": "Deepens “The arrival” by showing how today’s roster brings earlier gifts into the count.",
   "note": "These were the donors’ own gifts. A gift is not a vote.",
-  "bridge": "",
+  "bridge": "Whose PAC gave more to sitting members: Anthropic’s own, or a group the network funds?",
   "how": "",
   "source": "FEC contribution records · Network roster"
+ },
+ {
+  "id": "deep1-pacs",
+  "act": "Deeper &#183; I &#183; Who gave",
+  "head": "Americans for Responsible Innovation’s PAC <em>gave more</em> than Anthropic’s PAC.",
+  "deck": "Deepens “The arrival”: most of the network’s PAC money does not carry Anthropic’s name. That PAC gave $358K to sitting members’ committees; Anthropic’s PAC gave $232K.",
+  "note": "The bars measure each named PAC’s own giving. The latest year is partial. A PAC’s money is its donors’; a gift is not a vote.",
+  "bridge": "",
+  "how": "",
+  "source": "FEC filings and lobbying contribution reports"
  }
 ]

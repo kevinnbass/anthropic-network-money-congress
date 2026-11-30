@@ -5,6 +5,13 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: the six readers of this morning's round, who read this slide and passed it by the rule written beforehand (six of six on both tests); the correction of the release below, which changed two of its dollar figures; the story's checks and looks at both sizes; every story page's text and every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The slide has not been audited yet.
+
+**A new chapter slide: two PACs compared.** The PAC of Americans for Responsible Innovation, a group the network funds, gave $358K to the committees of today's members; Anthropic's own PAC gave $232K. The slide says whose money a PAC's is (its donors') and that a gift is not a vote. It was held this morning because its dollars included 16 gifts counted twice; those were set aside in the release below, and the readers' $394K became $358K.
+
+<a id="75061c3"></a>
+## 2026-11-30 16:03 UTC · [75061c3](https://github.com/kevinnbass/anthropic-network-money-congress/commit/75061c3)
+
 Rests on: a forms lane that read all 38 counted records of this kind against the election commission's own lines; a review that read each again by its own parse (38 lines, all confirmed, and three missing member names it pointed out); the apply's gate, run before anything was written and again after; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0), which now includes a gate for this kind of copy. The lane and the review ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **PAC gifts that were counted twice: 16 records set aside.** A PAC reports its gift to the election commission, and the lobbying organisation behind the PAC restates the same gift on its lobbyist contribution report. Both records were counted. The restatement is now kept for reference and the commission's record counts. $35,500 comes off the PAC-gift sums of 12 members (Westerman, Curtis and DeGette $5,000 each; Clarke $4,000; Warner, Fitzpatrick, Jayapal, Hamadeh and Dingell $2,500 each; Britt $2,000; Landsman and Schrier $1,000 each). No member enters or leaves a count, and the headline stays 457 of 533.
