@@ -2,13 +2,13 @@
 
 Each entry below is the project's own verdict for the figure, word for word as its working README records it, with the limits that cut against the reading. Names like X33 or C130 are the project's labels for its audits and collection batches; `research/...` paths are files in this repository or the project's working files. Every figure comes as `.html` (the page itself, with the ids of the rows it draws in a hidden comment), `.png` and `.jpg`.
 
-## 01. 454 of Congress's 533 members have a documented connection to Anthropic's network
+## 01. 457 of Congress's 533 members have a documented connection to Anthropic's network
 
-![454 of Congress's 533 members have a documented connection to Anthropic's network](figures/congress-01-connection-grid.jpg)
+![457 of Congress's 533 members have a documented connection to Anthropic's network](figures/congress-01-connection-grid.jpg)
 
 [`congress-01-connection-grid.jpg`](figures/congress-01-connection-grid.jpg) · [`.png`](figures/congress-01-connection-grid.png) · [`.html`](figures/congress-01-connection-grid.html)
 
-**What it shows.** Of the 533 members serving on Nov. 26, 2026, 454 have a counted connection and 79 have no counted row, including 3 who sponsored an AI bill. For 116 members the record contains only the two second-hop kinds. The widest kinds are lobbyists' own contributions (356 members, $1.8M), individual hard money including single-member joint fundraising committees and leadership PACs (240, $9.2M), PAC contributions (190, $640K), and independent spending on or after the date of a committee's first itemised network receipt (184, $490M). The Arnold & Porter partners' PAC, a lobbying firm's PAC counted only for the dates the firm was registered for Open Philanthropy Action Fund, accounts for $25,000 of that across 15 members and is the only counted PAC source for 6 of them. Public statements reach 86, travel and events 40, lobbying reports naming members' bills 38, personnel 37, AI-lab purchases 23, state money 9, and financial disclosures 2. The graphic shows 2 vacant seats.
+**What it shows.** Of the 533 members serving on Nov. 26, 2026, 457 have a counted connection and 76 have no counted row, including 3 who sponsored an AI bill. For 116 members the record contains only the two second-hop kinds. The widest kinds are lobbyists' own contributions (356 members, $1.8M), individual hard money including single-member joint fundraising committees and leadership PACs (241, $9.3M), PAC contributions (193, $651K), and independent spending on or after the date of a committee's first itemised network receipt (184, $490M). The Arnold & Porter partners' PAC, a lobbying firm's PAC counted only for the dates the firm was registered for Open Philanthropy Action Fund, accounts for $25,000 of that across 15 members and is the only counted PAC source for 6 of them. Public statements reach 86, travel and events 40, lobbying reports naming members' bills 38, personnel 37, AI-lab purchases 23, state money 9, and financial disclosures 2. The graphic shows 2 vacant seats.
 
 **What cuts against it.** Outside spending is the committees' own second-hop activity. The stricter lobbyist count covers 304 members and 1,024 records totalling $1.3M. Each dollar amount stays within its connection type. Bounded FEC retrieval failures and limited searches for newly seated members constrain coverage.
 
@@ -108,7 +108,7 @@ Each entry below is the project's own verdict for the figure, word for word as i
 
 [`congress-11-corporate-pacs.jpg`](figures/congress-11-corporate-pacs.jpg) · [`.png`](figures/congress-11-corporate-pacs.png) · [`.html`](figures/congress-11-corporate-pacs.html)
 
-**What it shows.** Three PACs appear: ARI PAC (Americans for Responsible Innovation) ($424K), ANTHROPAC (Anthropic PBC PAC) ($327K), ARNOLD & PORTER PARTNERS PAC (lobbying firm's PAC) ($46K). 190 members serving on Nov. 26, 2026 received at least one contribution. John R. Curtis received the largest total, $16K. The contributions reach both parties.
+**What it shows.** Three PACs appear: ARI PAC (Americans for Responsible Innovation) ($424K), ANTHROPAC (Anthropic PBC PAC) ($327K), ARNOLD & PORTER PARTNERS PAC (lobbying firm's PAC) ($46K). 193 members serving on Nov. 26, 2026 received at least one contribution. John R. Curtis received the largest total, $16K. The contributions reach both parties.
 
 **What cuts against it.** Figures use one contribution across Schedule A and B and preserve separately identified same-schedule lines. The Arnold & Porter partners' PAC is a lobbying firm's PAC shown for the dates the firm lobbied for Open Philanthropy Action Fund, Feb. 22 to Aug. 1, 2021. A contribution is not a vote.
 
@@ -128,7 +128,7 @@ Each entry below is the project's own verdict for the figure, word for word as i
 
 [`congress-13-hard-money-by-vehicle-and-recipient.jpg`](figures/congress-13-hard-money-by-vehicle-and-recipient.jpg) · [`.png`](figures/congress-13-hard-money-by-vehicle-and-recipient.png) · [`.html`](figures/congress-13-hard-money-by-vehicle-and-recipient.html)
 
-**What it shows.** Across all recipients, individual hard money went to joint fundraising committees ($13.7M), hybrid PACs and other recipients ($7.2M), candidate committees ($6.3M), party committees ($5.0M), leadership PACs ($892K), connected or registrant PACs ($852K), nonconnected PACs ($132K), presidential committees ($124K). Among members serving on Nov. 26, 2026, 240 received hard money. The largest totals, including single-member joint fundraising committees and leadership PACs, were Hakeem S. Jeffries (D-NY) at $950K, Jon Ossoff (D-GA) at $310K, Raphael G. Warnock (D-GA) at $259K.
+**What it shows.** Across all recipients, individual hard money went to joint fundraising committees ($13.7M), hybrid PACs and other recipients ($7.2M), candidate committees ($6.4M), party committees ($5.0M), leadership PACs ($911K), connected or registrant PACs ($849K), nonconnected PACs ($116K), presidential committees ($124K). Among members serving on Nov. 26, 2026, 241 received hard money. The largest totals, including single-member joint fundraising committees and leadership PACs, were Hakeem S. Jeffries (D-NY) at $950K, Jon Ossoff (D-GA) at $310K, Raphael G. Warnock (D-GA) at $259K.
 
 **What cuts against it.** The upper panel includes all recipient committees over the displayed cycles. The lower panel uses the dated serving roster. Earmark copies are held as context. Gifts to outside-spending groups also occur in the outside-money figures and are shown here for the vehicle breakdown.
 

@@ -5,6 +5,19 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: a forms lane that read 294 registration filings of 42 committees; a confirm review that built its own list of those filings, parsed each one in force and derived every cell again (all 231 equal; its control differs on 75), compared 62 filings with an independent archive copy, and searched every new key for a second counted record of the same gift (none); a gate that lets through only confirmed lines and repeats that search; a read-back of every applied value; the member table, every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lane and the review ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**The headline count is 457 of 533 (it was 454).** A gift to a leadership PAC is counted for the member who sponsors the PAC. Until now the sponsor was taken from the election commission's yearly files, which lag. Read from each PAC's own registration filing in force on the day of the gift, 50 more gifts name a serving member. Three members had no counted record before: Schakowsky, Biggs and Roy each have a $2,500 gift from the PAC of Americans for Responsible Innovation to their leadership PAC. Lankford has his first counted gift from an Anthropic employee, so 202 members (were 201) have a gift from Anthropic's employees or its PAC.
+
+**Money counted for members:** individuals' gifts +$18,500 on five records, PAC gifts +$11,500 on six. Thirty-nine more records are shares of joint-fundraising gifts, listed for the member and never summed.
+
+**28 committee types corrected** by the same filings; figure 13's split by kind of recipient moves with them.
+
+**Not applied:** one record whose PAC named no sponsor on the day of the gift, and three copies of gifts already counted.
+
+<a id="43960f5"></a>
+## 2026-11-30 12:55 UTC · [43960f5](https://github.com/kevinnbass/anthropic-network-money-congress/commit/43960f5)
+
 Rests on: three confirm reviews that read every line of three sets of forms against the filings themselves, each with a control that shows its rule can reject a wrong line; a gate that lets through only confirmed lines, compared with the reviewed forms byte for byte; a read-back of every applied value over all fourteen tables; the member table, every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **Outside-spending records now carry the candidate id their filing prints.** The election commission's data service reports a processed candidate id, which is not always the one on the filing. For 2,047 records a review read each filing line: 226 records that name Harris now carry her id instead of Biden's, and four records about a 2020 Senate race carry that candidate's id. On 721 further records the committee that filed them printed Biden's id beside Harris's name; those are unchanged in this release and will carry Harris's id, with the printed id noted, once a form and a second read exist. No member's count changes.
