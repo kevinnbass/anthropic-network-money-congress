@@ -5,6 +5,17 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: two lanes that read each record on its filings, and the supervisor's corrected form for four rows; a review of every line of each (the reviews confirmed 169 of 169, 26 of 30 and 8 of 8); applies that stop the run if any member's count moves other than as the reviews said; every figure's text and every story page's text compared with the published copy; the publish sequence of this release. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**Gifts reported twice.** 10 gifts from Anthropic's PAC and the PAC of Americans for Responsible Innovation were counted twice: once on the PAC's report and again on the recipient's. The recipient's copy is set aside. Eight members' PAC-gift sums fall by $16,000 in all, Mike Rogers's by $6,500. Anthropic's PAC gave $225,750 to today's members' committees (it read $232,250). Its first gift to a member now serving is dated June 29, 2026, the date on the PAC's own report.
+
+**Receipts and notices.** 27 receipts that were held twice and 9 notices of spending whose payment is already counted are set aside. 22 lines of outside spending return to the count. They, and Anthropic's announcement of Reed Hastings's board seat, now counted too, wait for an independent audit against their filings; until it reports, the check that every drawn record has been audited reads 42,077 of 42,100.
+
+**State gifts.** Sydney Kamlager-Dove's three gifts to her earlier state committees now count for her: 3 records, $6,000. Seventeen other cells of state gifts, and the dates and prior post of one revolving-door record, were corrected from the filings.
+
+<a id="5a7c299"></a>
+## 2026-11-30 18:46 UTC · [5a7c299](https://github.com/kevinnbass/anthropic-network-money-congress/commit/5a7c299)
+
 Rests on: the independent audit of the record returned to the count on November 30, and two corrections built by script from its findings; each apply's checks, which stop the run if any table count, member sum or figure moves; the publish sequence of this release, which now includes a gate for each correction.
 
 **Outside spending filed under the right claim.** 1,395 records of outside spending had been filed under the claim for direct contributions. They are now filed under the claim for spending by committees, as 20,583 such records already were. No count changes.
