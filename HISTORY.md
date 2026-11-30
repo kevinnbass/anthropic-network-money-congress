@@ -3,7 +3,22 @@
 These entries keep the account published with each release. Present-tense wording is relative to the dated entry. Some sentences cover more than one release. A note marks a claim that could be checked only in part or for which the dated record could not be recovered.
 
 <a id="latest"></a>
-## 2026-11-28 · this release
+## 2026-11-30 · this release
+
+Rests on: an independent audit of the published story, element by element against the tables (3,163 findings, each error and qualification with a written disposition); the supervisor's own reading of the rows behind the two corrections it applied; a read-back of every applied value; the member table compared by member before and after; every figure's text compared with the published copy; three passes of readers who did not build the story; the publish sequence of this release (every check exit 0). The audit and the readers ran on Claude Opus because the engine that usually runs them was at its usage limit. The corrections were made on Nov. 28 and are published on Nov. 30; no table changed in between.
+
+**Gifts filed under a legal first name were missing from one figure.** Figure 3 matches a giver to the roster by name. Three people on the roster file their gifts under a legal first name (Thomas for Tom Brown, Michel for Mike Krieger, Christopher for Chris Liddell), each with Anthropic as employer, and eleven such gifts ($40,000) to sitting members were not drawn. The roster now records those names. Figure 3 draws 480 gifts from 23 donors; its 2024 total reads $805K (it read $800K) and its 2026 total $914K (it read $879K); Tom Brown's bar reads $103K (it read $75K). The check was run for all 61 people on that roster: these three.
+
+**One expenditure was counted twice.** A committee's report and its later filing both list the same $125.26 expenditure for Greg Casar, and both lines were counted, so his outside spending read $251. One line is now set aside. Of 23,139 counted outside-spending lines it was the only one marked as a copy. No member's count changed.
+
+**The story was audited and corrected.** The audit of the published story found 7 distinct errors and 30 qualifications. Besides the two above: three sums of same-race spending had left out lines with no candidate id on the row ($857K, $1.1M and $472K; they read $854K, $961K and $428K); one amount was rounded differently from the figure it comes from; a label called five event records trips; and a sentence said a fellowship's host directs the fellow's work, which no saved page says. Each is corrected.
+
+**The story: the cover and the chapters changed; the ending is still being rebuilt.** The cover's seats with no record are now its quietest mark, its key adds up in one line (338 filled and 116 hollow make the 454), and it says plainly that a record can be money for a member, money spent against one, or the member's own public statement. A new last slide was built three times and read by six readers who had not seen the story: it tightens the cover's count step by step, from 454 members with any record to 201 with a gift from Anthropic's own employees or its PAC. The readers found it clear and did not find it an ending, so by the rule fixed before they read it is not published yet; neither is a redrawn outside-money slide, whose example they could not interpret. Both go into the next round.
+
+**Still open from the audit.** One lobbyist's gift may be classed too narrowly, so all 518 gifts of that class are being rechecked. Fifteen gift records name a leadership PAC under another committee type; no printed number depends on it. The count leaves out 560 memo and conduit lines; counted, the cover's 454 could be as high as 458. Whether to count them is undecided.
+
+<a id="b85aae9"></a>
+## 2026-11-28 11:10 UTC · [b85aae9](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b85aae9)
 
 Rests on: a check of every pair of counted state gifts that share donor, recipient, date and amount, each pair decided on the saved registry record; an independent review that opened both records of every row set aside and searched the whole table again with its own script; the member table compared by member before and after (no cell differs); every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The lane and the review ran on Claude Opus because the engine that usually does this work was at its usage limit.
 

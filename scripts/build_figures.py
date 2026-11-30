@@ -313,7 +313,7 @@ def fig02():
     rec = [r for r in SP if ev(r) and r["payee_id"] in PF and r["money_type"] in ("outside_receipt", "transfer")]
     # AUDIT-A1 finding 3-5: the same Schedule A line was promoted from more than one lane pull; count one transaction per
     # (payer, payee, date, amount); and print only organisations and PLAN §1.1 principals by name, folding other individuals
-    principals = {norm_name(r["name"]) for r in EN if r["tier"] in ("T1", "T2", "T3") and r["entity_type"] == "person" and ev(r)}
+    principals = set(principal_names())
     uniq = {}
     for r in rec:
         key = (re.sub(r"[^A-Z0-9]", "", (r["payer"] or "").upper()), r["payee_id"], (r["date"] or "").strip(), round(amt(r["amount_usd"]), 2))
@@ -363,9 +363,23 @@ def norm_name(s: str) -> tuple[str, str]:
     return (last.lower(), first.split()[0].lower() if first.split() else "")
 
 
+def principal_names() -> dict:
+    """(surname, first token) -> (roster name, tier) for every T1-T3 person on the roster with a counted roster row: under the roster
+    name and under each alias the roster records for that person. Audit X97-3151 (2026-11-28): gifts filed under a legal first name
+    ('BROWN, THOMAS' for Tom Brown, 'LIDDELL, CHRISTOPHER', 'KRIEGER, MICHEL') missed the name-only rule: 11 rows, $40,000, three of
+    61 principals. A roster name always wins over another person's alias."""
+    people = [r for r in EN if r["tier"] in ("T1", "T2", "T3") and r["entity_type"] == "person" and ev(r)]
+    out = {norm_name(r["name"]): (r["name"], r["tier"]) for r in people}
+    for r in people:
+        for alias in (r.get("aliases") or "").split(";"):
+            if alias.strip() and norm_name(alias) != ("", ""):
+                out.setdefault(norm_name(alias), (r["name"], r["tier"]))
+    return out
+
+
 def fig03():
     stem = "congress-03-principals-hard-money-by-party-and-cycle"
-    principals = {norm_name(r["name"]): (r["name"], r["tier"]) for r in EN if r["tier"] in ("T1", "T2", "T3") and r["entity_type"] == "person" and ev(r)}
+    principals = principal_names()
     sitting = {m["member_bioguide"] for m in SITTING}
     rows = [r for r in HM if ev(r) and r["money_type"] == "hard_money" and r["payer_type"] == "individual" and r["hop"] != "2" and norm_name(r["payer"]) in principals and r["member_bioguide"] in sitting]  # AUDIT-A1 finding 8; X33-002: hop-2 LD-203 copies of an FEC line are type 4b
     cells = collections.defaultdict(float); cnt = collections.Counter(); ids = []
