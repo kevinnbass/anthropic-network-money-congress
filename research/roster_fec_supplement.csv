@@ -22,3 +22,5 @@ S8MT00234,R000103,"ROSENDALE, MATT MR.",MT,S,00,2024,HELENA,lake.fec_cn_split at
 S8NM00168,W000789,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
 S8TX00285,O000170,"O'ROURKE, ROBERT (BETO)",TX,S,00,2018,EL PASO,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
 S8VA00214,A000121,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+H6MS02014,E000218,"ESPY, ALPHONSO MICHAEL",MS,H,02,1992,,OpenFEC candidate record research/agents-2026-11-30-r271/primary/candidate_H6MS02014_20261130T214830Z.json (election years 1986-1992); not in lake.fec_cn_split,R271 left-out
+S8MS00287,E000218,"ESPY, MICHAEL",MS,S,00,2020,JACKSON,lake.fec_cn_split at 2026-11-30T22:38:00Z,R271 left-out

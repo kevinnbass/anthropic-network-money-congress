@@ -5,6 +5,19 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: two reviews that read every line of the forms applied here against the saved filings; an apply that stops if any member's count moves other than as measured before the write; the publish sequence of this release. The reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**Spending held twice, counted once.** 34 notices of outside spending that the record also holds as a counted line in a later report ($656,462 in all) are now kept for reference and not counted. Two members' counts move: Catherine Cortez Masto and Ilhan Omar, one record each.
+
+**Mike Espy.** His two FEC candidate ids, read on the FEC's records, now key 2 records; he enters the member table with $252.20 counted.
+
+**Quotes from the pages themselves.** 6,392 records of outside spending now quote the saved FEC page word for word; before, they quoted a re-written copy of it.
+
+**Readable record panels.** On the story's pages, a record quoted from a filing's data now reads as field and value instead of raw code.
+
+<a id="6ba1e7b"></a>
+## 2026-11-30 22:13 UTC · [6ba1e7b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/6ba1e7b)
+
 Rests on: a review that read each added candidate id on the FEC's own candidate records and every key the rule wrote, with a test for spending already counted on another record; an apply that stops if any member's count moves other than as the review measured; the publish sequence of this release. The review ran on Claude Opus because the engine that usually runs it was at its usage limit.
 
 **Outside spending counted for 11 more former members.** The FEC candidate ids that the saved rosters lacked were read on the FEC's records: 23 belong to the people they were listed for; 3 appear on no FEC record and are withdrawn. With the confirmed ids, 471 records of outside spending carry a member key, and 113 of them count, $5,795,070 in all (Matthew M. Rosendale, Sr.: $1,905,755); no serving member's count changes. One more was held back: a notice of an estimate whose payment is counted, so keying it would count the money twice.
