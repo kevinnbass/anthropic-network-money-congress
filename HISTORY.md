@@ -5,6 +5,17 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: a confirm review that found each recipient's own receipt again with its own queries of the state's bulk export and confirmed all 274 lines (control: with the ids shuffled among the lines, none of those that moved confirms); a gate that lets through only confirmed lines, compared with the reviewed form byte for byte, on cells that were blank; a read-back of every applied value; the member table, every figure's text and every story page's text compared with the published copy (no difference); the publish sequence of this release (every check exit 0). The review ran on Claude Opus because the engine that usually runs reviews was at its usage limit.
+
+**Recipient ids on 274 more California records.** These records are a donor's own filing line, which prints no committee id. Each now carries the id of the committee whose own filing books the gift. With the 428 of the last release, 691 of the 871 counted California gifts name their recipient by id. No money moves and no figure changes.
+
+**Still held: 180 records.** For seven the review found the receipt after all, filed under a misspelling of the donor's name; the rest are booked on other dates or in other splits, are refunds, postdate the copy of the state's export, or have no receipt in it. They are with a forms lane.
+
+**Under review, not applied.** Three more sets of forms came back: the lines the last reviews returned; the candidate id on 2,047 outside-spending records (the election commission's data service reports a processed id that is not always the one the filing prints; a new lane now reads the filed id for every other counted record of that kind); and 187 payee names that an earlier review had cut to one or two letters.
+
+<a id="c6fe22f"></a>
+## 2026-11-30 11:32 UTC · [c6fe22f](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c6fe22f)
+
 Rests on: two confirm reviews that read every line of a third set of correction forms against the saved filings (997 lines; 976 confirmed); for each of twelve records set aside, both saved records of the gift read, the donor's and the recipient's; for 208 recipient ids, the recipient's own receipt found a second time, independently, in the state's bulk export; a gate that lets through only confirmed lines on records with no open question, compared with the reviewed forms byte for byte, and requires that each gift set aside stays counted once on the recipient's record; a read-back of every applied value against all fourteen tables; the member table compared by member before and after; every figure's and story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The reviews ran on Claude Opus because the engine that usually runs reviews was at its usage limit.
 
 **Twelve state records set aside: $912,900 leaves the counted state gifts.** California gifts were collected from both sides, the donor's filings and the recipients'. For twelve gifts both sides were being counted. The donor's copy is now set aside and the recipient's receipt stays: nine gifts by Reed Hastings of Aug. 13, 2026 ($14,600 together), Anthropic's own $850,000 gift of Aug. 5, 2026 to the California Democratic Party (the party reports it as two receipts, $49,000 and $801,000), and two gifts by Mike Krieger ($39,200 and $9,100). Counted state gifts are now 921 records, $55,528,015.02 (they were 933 records, $56,440,915.02).
