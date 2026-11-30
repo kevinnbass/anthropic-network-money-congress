@@ -5,6 +5,19 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: a forms lane that read the candidate id on 21,557 counted outside-spending records against the election commission's bulk file and the filings; a review that read every line again by its own scripts (22,055 lines: 21,513 confirmed, 546 wrong, 1 unverifiable, 5 left out); a second review that confirmed 64 California recipient ids against the recipients' own receipts; the apply sequence's gate; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**Applied: 304 corrected cells on 173 records.** 109 outside-spending records now carry the candidate id their own filing prints. Eight of them name a serving member and were not counted for that member before: $2,884.56 of supporting spending across five members (Alsobrooks, Vasquez, Summer Lee, Gonzalez, Susie Lee). 64 California gifts now carry the id of the committee whose own filing books the receipt. No member's place in the headline count changed, and no story page changed.
+
+**Refused by the review: 17 member keys that would have counted an expenditure twice.** A committee reports an independent expenditure on a 24-hour notice and again on its periodic report. Keying the report's copy to the member as well would have added $1,384,163 of opposing spending to one member a second time. Those keys were not applied.
+
+**The same review found the problem already inside the counts.** Over all outside-spending records keyed to a member, 18 records ($2,125,727) share committee, member, transaction id and amount with another counted record, and 102 ($1,340,433) share committee, member, amount and date across a notice and a report. The two sets may overlap. Each pair is now being read on its filings; until then the outside-spending sums of the members concerned are too high by these copies.
+
+**Not applied:** 308 records where a committee printed Biden's candidate id beside Harris's name already hold Harris's id and stay as they are; 74 California ids that rest on a committee's registered name alone wait for a form that states that plainly.
+
+<a id="82a793a"></a>
+## 2026-11-30 13:46 UTC · [82a793a](https://github.com/kevinnbass/anthropic-network-money-congress/commit/82a793a)
+
 Rests on: the audit of the story build of round 20 (3,279 checks against the tables: 3,239 right, 6 errors, 34 qualifications; 3 and 24 once phone copies and summary lines are folded), one written answer to each finding, the corrected slides built and checked (five checks and the looks at both sizes), every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The audit ran on Claude Opus because the engine that usually runs it was at its usage limit. No table changed.
 
 **Three errors on the story's slides, corrected.** The chapter on trips said the Institute for Progress had $23.8M in grants on file from Good Ventures and Coefficient Giving. That added award announcements to tax-return lines, which can be two records of the same money. It now says $21.5M in grant awards from Coefficient Giving, and a new check stops any slide from adding the two kinds. The last slide counted a Defense Department advisory board among the employers former congressional people went to; it is out, and the 64 people are unchanged. One sentence on the outside-spending chapter miscounted which committees two lines came from.
