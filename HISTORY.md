@@ -5,6 +5,19 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: four forms lanes that read 1,835 records on their filings, receipts and registrations; four reviews that read every line again by their own scripts (2,777 lines: 2,611 confirmed, 166 wrong, with 11 more lines the reviews say are missing); the apply sequence's gate, run before anything was written and again inside the sequence; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**Outside spending that was counted twice: 118 records set aside.** A committee reports one independent expenditure on a 24-hour notice and again on its periodic report. Where both lines were counted for a member, the notice's line is now kept for reference and the report's line counts. $2,110,656 comes off the outside-spending sums of 16 sitting members; the largest is one $1,791,729 media buy for John Fetterman. No member enters or leaves a count, and the headline stays 457 of 533.
+
+**The same defect is larger than that, and the rest is not yet removed.** A review found a second kind of copy: the notice printed an estimate and the report the final amount, so the two lines differ in dollars and the first tests could not see them. 137 such pairs are counted twice today: $10,727,666 under 22 sitting members. Every pair is now being read on its filings. Until those lines are reviewed and applied, outside-spending sums for those members, and the dollar examples on the story's first page, are too high.
+
+**Also applied.** 639 outside-spending records carry the id of the candidate their own filing names; one record ($12,000 opposing Mark Harris in 2018) is newly counted for him; 98 California gifts carry the recipient committee's id, each with a note saying whether it rests on a receipt the committee booked (17) or on the committee's registration alone (81); one employer that is a Defense Department advisory board is no longer treated as part of the network.
+
+**Also found, not yet corrected.** A lobbyist's contribution report can restate a PAC gift the election commission's own record already counts: 13 such copies add $35,500 to the PAC-gift sums of 12 members.
+
+<a id="0662dff"></a>
+## 2026-11-30 14:01 UTC · [0662dff](https://github.com/kevinnbass/anthropic-network-money-congress/commit/0662dff)
+
 Rests on: a forms lane that read the candidate id on 21,557 counted outside-spending records against the election commission's bulk file and the filings; a review that read every line again by its own scripts (22,055 lines: 21,513 confirmed, 546 wrong, 1 unverifiable, 5 left out); a second review that confirmed 64 California recipient ids against the recipients' own receipts; the apply sequence's gate; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **Applied: 304 corrected cells on 173 records.** 109 outside-spending records now carry the candidate id their own filing prints. Eight of them name a serving member and were not counted for that member before: $2,884.56 of supporting spending across five members (Alsobrooks, Vasquez, Summer Lee, Gonzalez, Susie Lee). 64 California gifts now carry the id of the committee whose own filing books the receipt. No member's place in the headline count changed, and no story page changed.
