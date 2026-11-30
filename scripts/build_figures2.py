@@ -11,6 +11,7 @@ import collections, json, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_figures import registration_client as _bf_registration_client  # noqa: E402
 from build_figures import (load, ROLE, ev, amt, party_colour, txt, bar_chart, figure, norm_name, client_label,  # noqa: E402
                            MB, HM, SP, LB, RD, FG, EN, TL, SITTING, PAL, DEM, REP, IND, GREY, INK, MUTED, NOW, TYPE_LABEL)
 from casework.figures.common import money, legend, flow, esc  # noqa: E402
@@ -1098,6 +1099,8 @@ def fig22():
             k = by_id.get((r.get("entity_id") or "").strip())
             if not k:
                 v = r.get(col) or ""
+                if tab == "LB":  # a registration is one client: a filing that prints another name counts with its registration (client_label_gate.py)
+                    v = _bf_registration_client(v)
                 k = by_name.get(norm_name(v)) or by_name.get(re.sub(r"[^A-Z0-9]", "", v.upper())) or by_name.get(org_key(v))
                 if not k and tab == "LB":
                     k = by_name.get(org_key(client_label(v).split(" (")[0]))

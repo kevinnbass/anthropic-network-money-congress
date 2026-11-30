@@ -429,7 +429,7 @@ def fig03():
            legend_html='<div class="legend">' + legend([(DEM, "to Democrats"), (REP, "to Republicans"), (IND, "to independents")]) + "</div>")
 
 
-def client_label(name: str) -> str:
+def _client_label_raw(name: str) -> str:
     n = (name or "?").upper()
     if "ANTHROPIC" in n:
         return "ANTHROPIC PBC (in-house and its outside lobbying firms)"
@@ -443,6 +443,42 @@ def client_label(name: str) -> str:
         return "AMERICANS FOR RESPONSIBLE INNOVATION"
     n = re.sub(r",?\s*(INC\.?|LLC|CORPORATION)$", "", n).strip(" ,.")
     return n[:44]
+
+
+_REGISTRATION_ALIASES = None
+
+
+def registration_aliases() -> dict:
+    """A registration (registrant id + client id) is one client. Where its filings print more than one client name (LB312, LB316:
+    the 2023 registration and its amendment name 'Open Philanthropy', every later report 'Open Philanthropy Action Fund'), every
+    filing is labelled with the name most of the registration's filings print. A name that is another registration's usual name is
+    never relabelled: the build stops instead. 2026-11-30, after lane PG18 set those two client cells to the name as filed."""
+    global _REGISTRATION_ALIASES
+    if _REGISTRATION_ALIASES is None:
+        by = collections.defaultdict(collections.Counter)
+        for r in LB:
+            if (r.get("registrant_id") or "").strip() and (r.get("client_id") or "").strip() and (r.get("client") or "").strip():
+                by[r["registrant_id"], r["client_id"]][_client_label_raw(r["client"])] += 1
+        usual = {k: max(c, key=lambda n: (c[n], n)) for k, c in by.items()}
+        out = {}
+        for k, c in sorted(by.items()):
+            for name in sorted(c):
+                if name != usual[k]:
+                    assert name not in usual.values() and out.get(name, usual[k]) == usual[k], ("a client name of two registrations", k, name)
+                    out[name] = usual[k]
+        _REGISTRATION_ALIASES = out
+    return _REGISTRATION_ALIASES
+
+
+def client_label(name: str) -> str:
+    n = _client_label_raw(name)
+    return registration_aliases().get(n, n)
+
+
+def registration_client(name: str) -> str:
+    """The client name to match a lobbying row by: the registration's usual name where the filing prints another (see
+    registration_aliases); otherwise the name unchanged."""
+    return registration_aliases().get(_client_label_raw(name), name)
 
 
 def fig04():
