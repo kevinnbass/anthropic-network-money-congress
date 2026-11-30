@@ -5,6 +5,23 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: six readers who had not built the slides (three at desk size, three at phone size), each shown the new and the published version of every changed main slide without being told which was which, and scored by a rule written before any slide changed; looks at every slide at both sizes; the story's checks (links, names, dates, wording, acronyms, sums of grants); every story page's text and every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The readers ran on Claude Opus because the engine that usually runs them was at its usage limit. The new slides have not been audited yet.
+
+**The cover says what a hollow seat is.** Its key now says that outside spending can be for or against a member, and the 11 seats whose only record is spending against the member are drawn apart. All six readers preferred it to the published cover.
+
+**The outside-money slide draws the chain.** $40.0M announced; $30.3M on file as paid to six committees; $32.9M those committees spent on candidates, from all their donors; $6.7M of that on seven members now serving. It says where each remainder is. From the slide it replaces, none of the six readers could say how much is on file as paid.
+
+**The last slide says what each employer is:** Anthropic, a lobbying firm, or a group the network backs.
+
+**A chapter slide on scale replaces the one on bills.** The network's clients reported 0.5% of 2025's lobbying on AI issues. The detail on bills is now a sheet under the lobbying slide.
+
+**Not installed.** Putting the fellowship first in its chapter: none of the six readers found that its first line says why it matters. A new slide that compares two PACs passed and is held, because its dollars include the lobbyist-report copies of PAC gifts described in the release below.
+
+**Still too high.** The two dollar examples on the cover, by the double-counted outside spending described in the release below.
+
+<a id="58bff16"></a>
+## 2026-11-30 15:03 UTC · [58bff16](https://github.com/kevinnbass/anthropic-network-money-congress/commit/58bff16)
+
 Rests on: four forms lanes that read 1,835 records on their filings, receipts and registrations; four reviews that read every line again by their own scripts (2,777 lines: 2,611 confirmed, 166 wrong, with 11 more lines the reviews say are missing); the apply sequence's gate, run before anything was written and again inside the sequence; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **Outside spending that was counted twice: 118 records set aside.** A committee reports one independent expenditure on a 24-hour notice and again on its periodic report. Where both lines were counted for a member, the notice's line is now kept for reference and the report's line counts. $2,110,656 comes off the outside-spending sums of 16 sitting members; the largest is one $1,791,729 media buy for John Fetterman. No member enters or leaves a count, and the headline stays 457 of 533.
