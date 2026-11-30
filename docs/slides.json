@@ -3,7 +3,7 @@
   "id": "start",
   "act": "Anthropic&#8217;s network and Congress",
   "head": "<em>457</em> of 533 <span class=\"cover-sub\">sitting members appear in a record tied to Anthropic’s network</span>",
-  "deck": "<span class=\"cover-scope cover-groups\">Kinds of record · a member can have several</span><span class=\"cover-route\"><span data-m=\"f14f4e107d\">419 members</span> with gifts from network people, PACs or lobbyists to their federal or state committees</span><span class=\"cover-route\">Outside spending for <span data-m=\"db965e659e\">114</span> members, against <span data-m=\"5fb2c567f7\">76</span></span><span class=\"cover-scope\">By committees that took network money, from all their donors.</span><span class=\"cover-route\"><span data-m=\"4401f1e385\">167 members</span> with other public records</span><span class=\"cover-scope\"><span data-m=\"33ce0e515d\">A member’s criticism of Anthropic counts as a record too.</span></span><span class=\"cover-scope cover-network\">The network: Anthropic, its staff, PAC, directors and funders, other AI-safety funders, groups they back, and their lobbyists.</span>",
+  "deck": "<span class=\"cover-scope cover-network\">The network: Anthropic, its staff, PAC, directors and funders, other AI-safety funders, groups they back, and their lobbyists.</span>",
   "note": "A record can be money for a member, money spent against one, the member’s own public statement, or a tie such as a trip, a staff move or a bill named in a lobbying report. The records leave any effect on votes open.",
   "bridge": "First, gifts from Anthropic’s employees and PAC.",
   "how": "",
@@ -22,12 +22,12 @@
  {
   "id": "forty",
   "act": "II &#183; The bigger money",
-  "head": "Anthropic announced $40.0M for a nonprofit. The nonprofit gave <em data-m=\"c82efdef14\">$500K</em> to a PAC that had already made most of its payments against Seth Moulton.",
-  "deck": "",
+  "head": "Anthropic announced $40.0M for a nonprofit. Committees the nonprofit paid spent <em data-m=\"a154151de3\">$6.7M</em> for 6 members now serving and against 1.",
+  "deck": "The nonprofit’s payments on file come to $30.3M, to 6 committees. What the committees spent is from all their donors.",
   "note": "The filings leave donor gifts unlinked to specific expenditures.",
   "bridge": "Anthropic’s lobbying reports name bills. How many of their sponsors had gifts from its employees or PAC on file?",
   "how": "",
-  "source": "Sources · Anthropic’s announcement pages and the PAC’s FEC filings"
+  "source": "Sources · Anthropic’s announcement pages and the committees’ FEC filings"
  },
  {
   "id": "sponsors",
