@@ -5,6 +5,17 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: an independent audit's class corrections, read row by row by a lane with a check of what they would exclude, and a review of every line; a second lane and its review; an apply that stops if any member's count moves other than as measured; the publish sequence of this release. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**Records filed where their documents fit.** 690 records no longer count as evidence for claims their documents do not support, among them namesakes in members' financial disclosures, lobbying reports that list no contributions (now recorded as searches that found nothing), trips with no network sponsor, and totals that their own line records already count. The lane kept what the audit would have dropped wrongly, and three senators' trips to the Aspen Institute's conference on AI in Bellagio now count: Richard J. Durbin, John R. Curtis and Patty Murray. No member's dollars change.
+
+**Outside spending counted once.** Nine House Majority PAC expenditures against Thomas H. Kean, Jr. were drawn twice in figure 14, as notices and as the report lines that restate them; the 2022 outside spending falls by $1.4M. Other notices beside their report lines or payments are set aside the same way. No member's count changes.
+
+**The vendor payments are checked.** An independent audit read the 26 vendor payments returned to the count on their filings. Two had been moved by an amended report from the committee's payments to its outside spending, and are set aside; the rest are confirmed. Every record drawn as evidence again has a document check on file.
+
+<a id="8e5344d"></a>
+## 2026-11-30 20:22 UTC · [8e5344d](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8e5344d)
+
 Rests on: an independent audit of the 7 records the previous release returned to the count; an apply that stops if any member's count moves other than as measured; the publish sequence of this release. The audit ran on Claude Opus because the engine that usually runs it was at its usage limit.
 
 **The 7 payments returned last release are checked.** An independent audit read each on its filings: each is counted once. One lacked the key of the former member it supports, Cori Bush, and another's date was changed by an amended report; both are corrected. The outside spending counted in Cori Bush's support rises by $6,652. Every record drawn as evidence now has a document check on file.
