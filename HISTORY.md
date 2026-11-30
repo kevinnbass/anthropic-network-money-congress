@@ -5,6 +5,19 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: three confirm reviews that read every line of three sets of forms against the filings themselves, each with a control that shows its rule can reject a wrong line; a gate that lets through only confirmed lines, compared with the reviewed forms byte for byte; a read-back of every applied value over all fourteen tables; the member table, every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**Outside-spending records now carry the candidate id their filing prints.** The election commission's data service reports a processed candidate id, which is not always the one on the filing. For 2,047 records a review read each filing line: 226 records that name Harris now carry her id instead of Biden's, and four records about a 2020 Senate race carry that candidate's id. On 721 further records the committee that filed them printed Biden's id beside Harris's name; those are unchanged in this release and will carry Harris's id, with the printed id noted, once a form and a second read exist. No member's count changes.
+
+**183 payee names restored.** An earlier review had cut these names to one or two letters. They are on records held for reference, so no count moves.
+
+**Four records leave the count.** Three entries of the grants table recorded no election filing and repeated a fact another counted record holds; one was a payment processor's copy of a gift already counted on the candidate's own report. The count of confirmed records is 42,971 (it was 42,975). Figure 07's 2026 bar reads 7,679; figure 13 reads leadership PACs $892K and nonconnected PACs $132K after three gifts were typed by the receiving committees' own registration filings.
+
+**Held back.** Lines the reviews did not confirm, lines whose correction is only half formed (a committee's type without its sponsor, an id without the member key), and values the reviews supplied themselves, which need a form and a second read.
+
+<a id="0b20c6d"></a>
+## 2026-11-30 12:37 UTC · [0b20c6d](https://github.com/kevinnbass/anthropic-network-money-congress/commit/0b20c6d)
+
 Rests on: a comparison of three versions of the story's last slide under a rule written before anyone read them, six readers who did not build the slides, the story's five checks and a look at every changed slide at desk and phone size, and the publish sequence of this release (every check exit 0). No table and no figure changed. The readers ran on Claude Opus because the engine that usually runs them was at its usage limit. An independent audit of this build follows.
 
 **The story's last slide is now about people.** 64 people went from congressional offices to the network's organisations and the lobbying firms it hires, 13 of them to Anthropic itself; 26 fellows went the other way. It replaces a slide about how records are counted, whose content stays in the member lookup. Two other candidates, the party split of the money and the network's small share of lobbying on AI, were each ranked among the two weakest main slides by one of their two readers and were not installed.

@@ -5427,9 +5427,9 @@ FG2018,context
 GR001,negative
 GR002,evidence
 GR003,evidence
-GR004,evidence
-GR005,evidence
-GR006,evidence
+GR004,context
+GR005,context
+GR006,context
 GR007,context
 GR008,negative
 GR009,evidence
@@ -13515,7 +13515,7 @@ HM5007,evidence
 HM5008,context
 HM5009,evidence
 HM5010,context
-HM5011,evidence
+HM5011,context
 HM5012,evidence
 HM5013,context
 HM5014,context
