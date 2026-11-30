@@ -1,0 +1,27 @@
+fec_id,bioguide,fec_name,office_state,office,district,election_year,city,checked_on,found_by
+H0PA04154,H001033,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+H2IN03111,C001052,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+H6VA02198,L000591,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+H6VA05217,P000600,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+H8AZ02151,K000368,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+H8NC09131,H001102,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+H8NV03200,L000590,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+S0NH00227,H001043,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+S0PA00434,S001169,"SESTAK, JOSEPH A JR",PA,S,00,2016,MEDIA,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S2FL00631,D000627,"DEMINGS, VAL",FL,S,00,2022,ORLANDO,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S2NV00209,B001231,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+S2OH00402,R000577,"RYAN, TIMOTHY",OH,S,00,2022,NILES,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S4FL00611,M001207,"MUCARSEL-POWELL, DEBBIE",FL,S,00,2024,SOUTH MIAMI,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S4MD00319,T000483,"TRONE, DAVID",MD,S,00,2024,GAITHERSBURG,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S4MI00595,R000572,"ROGERS, MICHAEL J",MI,S,00,2024,SAINT JOSEPH,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S4TX00722,A000376,"ALLRED, COLIN",TX,S,00,2024,DALLAS,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S6AK00276,P000619,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+S6FL00319,M001191,"MURPHY, PATRICK E",FL,S,00,2016,PALM BEACH GARDENS,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S6MT00097,R000571,"REHBERG, DENNIS RAY",MT,S,00,2012,BILLINGS,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S6NH00208,S001078,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+S6NV00218,H001055,"HECK, JOE",NV,S,00,2016,LAS VEGAS,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S8AL00381,B001274,"BROOKS, MO",AL,S,00,2022,HUNTSVILLE,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S8MT00234,R000103,"ROSENDALE, MATT MR.",MT,S,00,2024,HELENA,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S8NM00168,W000789,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
+S8TX00285,O000170,"O'ROURKE, ROBERT (BETO)",TX,S,00,2018,EL PASO,lake.fec_cn_split at 2026-11-30T21:10:57Z,R267
+S8VA00214,A000121,,,,,,,R267 S3 (lake candidate master and summary tables); not in lake.fec_cn_split,R267
