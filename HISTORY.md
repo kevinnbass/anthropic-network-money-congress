@@ -5,6 +5,17 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: the independent audit of the record returned to the count on November 30, and two corrections built by script from its findings; each apply's checks, which stop the run if any table count, member sum or figure moves; the publish sequence of this release, which now includes a gate for each correction.
+
+**Outside spending filed under the right claim.** 1,395 records of outside spending had been filed under the claim for direct contributions. They are now filed under the claim for spending by committees, as 20,583 such records already were. No count changes.
+
+**Quotes that are the source's own text.** 11,319 records quoted their source with spacing the source does not have. Each now quotes 300 characters of the saved page itself.
+
+**Every drawn record checked.** With these corrections, every record a figure or the story draws has been compared with a saved original by an independent audit again.
+
+<a id="8ce90b2"></a>
+## 2026-11-30 18:25 UTC · [8ce90b2](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8ce90b2)
+
 Rests on: a lane that read each California committee's own cover pages; a review that read every line again on those pages (606 of 615 confirmed); the apply's gate, run before anything was written and again after; an independent audit of the one record returned to the count the release before; every figure's text and every story page's text compared with the published copy; the publish sequence of this release. The lane, the review and the audit ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **The office each California gift went to.** 603 cells now say which office the receiving candidate sought on the date of the gift, as the committee's own filing prints it, or what kind of committee it is. In figure 20 the bars keep their totals; the money drawn as "office not recorded" falls to $16.0M (from $17.2M), and the State Assembly segment reads $872K (it read $156K). No member's count changes.
