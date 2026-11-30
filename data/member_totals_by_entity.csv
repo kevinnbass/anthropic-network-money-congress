@@ -22,6 +22,7 @@ Andrea Salinas,D,House,OR,6,S001226,Anthropic employees,25500.00
 Andrew R. Garbarino,R,House,NY,2,G000597,ARI PAC,1000.00
 Andrew R. Garbarino,R,House,NY,2,G000597,Anthropic employees,47000.00
 Andrew S. Clyde,R,House,GA,9,C001116,ARI PAC,2500.00
+Andy Biggs,R,House,AZ,5,B001302,ARI PAC,2500.00
 Andy Harris,R,House,MD,1,H001052,Anthropic employees,17000.00
 Andy Kim,D,Senate,NJ,,K000394,ARI PAC,1000.00
 Andy Kim,D,Senate,NJ,,K000394,Anthropic employees,500.00
@@ -54,7 +55,7 @@ Ben Ray Luján,D,Senate,NM,,L000570,Anthropic employees,58500.00
 Ben Ray Luján,D,Senate,NM,,L000570,other network people,8500.00
 Bernie Moreno,R,Senate,OH,,M001242,ANTHROPAC (Anthropic's PAC),3500.00
 Bill Cassidy,R,Senate,LA,,C001075,Anthropic employees,3500.00
-Bill Foster,D,House,IL,11,F000454,Anthropic employees,14000.00
+Bill Foster,D,House,IL,11,F000454,Anthropic employees,19000.00
 Bill Foster,D,House,IL,11,F000454,Eric Schmidt,6600.00
 Bill Hagerty,R,Senate,TN,,H000601,ANTHROPAC (Anthropic's PAC),2000.00
 Bill Hagerty,R,Senate,TN,,H000601,ARI PAC,1000.00
@@ -91,6 +92,7 @@ Celeste Maloy,R,House,UT,2,M001228,Anthropic employees,35000.00
 Celeste Maloy,R,House,UT,2,M001228,other network people,10500.00
 Charles E. Schumer,D,Senate,NY,,S000148,ANTHROPAC (Anthropic's PAC),3500.00
 "Charles J. ""Chuck"" Fleischmann",R,House,TN,3,F000459,Anthropic employees,3500.00
+Chip Roy,R,House,TX,21,R000614,ARI PAC,2500.00
 Chris Pappas,D,House,NH,1,P000614,ARI PAC,2500.00
 Chris Pappas,D,House,NH,1,P000614,Anthropic employees,74150.00
 Chris Pappas,D,House,NH,1,P000614,Coefficient Giving / Open Philanthropy staff,3500.00
@@ -224,6 +226,7 @@ Haley M. Stevens,D,House,MI,11,S001215,Coefficient Giving / Open Philanthropy st
 Haley M. Stevens,D,House,MI,11,S001215,Eric Schmidt,7000.00
 "Henry C. ""Hank"" Johnson, Jr.",D,House,GA,4,J000288,ARI PAC,2500.00
 Henry Cuellar,D,House,TX,28,C001063,ANTHROPAC (Anthropic's PAC),1250.00
+Henry Cuellar,D,House,TX,28,C001063,ARI PAC,1000.00
 Henry Cuellar,D,House,TX,28,C001063,Anthropic employees,6000.00
 Henry Cuellar,D,House,TX,28,C001063,Coefficient Giving / Open Philanthropy staff,500.00
 Henry Cuellar,D,House,TX,28,C001063,other network people,1000.00
@@ -248,10 +251,12 @@ James A. Himes,D,House,CT,4,H001047,ARI PAC,1000.00
 James A. Himes,D,House,CT,4,H001047,Anthropic employees,29000.00
 James E. Risch,R,Senate,ID,,R000584,ANTHROPAC (Anthropic's PAC),5000.00
 James E. Risch,R,Senate,ID,,R000584,Anthropic employees,54500.00
-James Lankford,R,Senate,OK,,L000575,ARI PAC,1500.00
+James Lankford,R,Senate,OK,,L000575,ARI PAC,3000.00
+James Lankford,R,Senate,OK,,L000575,Anthropic employees,3000.00
 Janelle S. Bynum,D,House,OR,5,B001326,Eric Schmidt,3300.00
 Janelle S. Bynum,D,House,OR,5,B001326,James McClave,3300.00
 Janelle S. Bynum,D,House,OR,5,B001326,Wendy Schmidt,3300.00
+Janice D. Schakowsky,D,House,IL,9,S001145,ARI PAC,2500.00
 Jared F. Golden,D,House,ME,2,G000592,James McClave,3300.00
 Jared F. Golden,D,House,ME,2,G000592,Wendy Schmidt,7000.00
 Jared Moskowitz,D,House,FL,23,M001217,ARI PAC,2500.00
@@ -294,7 +299,7 @@ John W. Hickenlooper,D,Senate,CO,,H000273,Reed Hastings,22000.00
 John W. Mannion,D,House,NY,22,M001231,Eric Schmidt,3300.00
 John W. Mannion,D,House,NY,22,M001231,James McClave,3300.00
 Jon Husted,R,Senate,OH,,H001104,ANTHROPAC (Anthropic's PAC),2500.00
-Jon Husted,R,Senate,OH,,H001104,ARI PAC,3000.00
+Jon Husted,R,Senate,OH,,H001104,ARI PAC,4500.00
 Jon Husted,R,Senate,OH,,H001104,Anthropic employees,49000.00
 Jon Ossoff,D,Senate,GA,,O000174,Anthropic employees,218499.00
 Jon Ossoff,D,Senate,GA,,O000174,Coefficient Giving / Open Philanthropy staff,5500.00
@@ -446,7 +451,7 @@ Peter Welch,D,Senate,VT,,W000800,Anthropic employees,5000.00
 Pramila Jayapal,D,House,WA,7,J000298,ARI PAC,5000.00
 Pramila Jayapal,D,House,WA,7,J000298,Anthropic employees,21500.00
 Raja Krishnamoorthi,D,House,IL,8,K000391,ARI PAC,1000.00
-Raja Krishnamoorthi,D,House,IL,8,K000391,Anthropic employees,37000.00
+Raja Krishnamoorthi,D,House,IL,8,K000391,Anthropic employees,47500.00
 Raja Krishnamoorthi,D,House,IL,8,K000391,Coefficient Giving / Open Philanthropy staff,7000.00
 Raja Krishnamoorthi,D,House,IL,8,K000391,other network people,3500.00
 Raphael G. Warnock,D,Senate,GA,,W000790,ANTHROPAC (Anthropic's PAC),2500.00
