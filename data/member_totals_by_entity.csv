@@ -1,6 +1,6 @@
 member,party,chamber,state,district,bioguide_id,entity_group,total_usd
 Aaron Bean,R,House,FL,4,B001314,ARI PAC,2000.00
-Abraham J. Hamadeh,R,House,AZ,8,H001098,ARI PAC,5000.00
+Abraham J. Hamadeh,R,House,AZ,8,H001098,ARI PAC,2500.00
 Adam B. Schiff,D,Senate,CA,,S001150,ANTHROPAC (Anthropic's PAC),3500.00
 Adam B. Schiff,D,Senate,CA,,S001150,Anthropic employees,94500.00
 Adam B. Schiff,D,Senate,CA,,S001150,Coefficient Giving / Open Philanthropy staff,3500.00
@@ -79,13 +79,13 @@ Brian J. Mast,R,House,FL,21,M001199,ARI PAC,2500.00
 Brian J. Mast,R,House,FL,21,M001199,Anthropic employees,57000.00
 Brian J. Mast,R,House,FL,21,M001199,other network people,7000.00
 Brian Jack,R,House,GA,3,J000311,other network people,1541.02
-Brian K. Fitzpatrick,R,House,PA,1,F000466,ARI PAC,9000.00
+Brian K. Fitzpatrick,R,House,PA,1,F000466,ARI PAC,6500.00
 Brian K. Fitzpatrick,R,House,PA,1,F000466,Anthropic employees,3500.00
 Brian Schatz,D,Senate,HI,,S001194,ANTHROPAC (Anthropic's PAC),3500.00
 Brian Schatz,D,Senate,HI,,S001194,ARI PAC,1000.00
 Brian Schatz,D,Senate,HI,,S001194,Anthropic employees,62500.00
 Brian Schatz,D,Senate,HI,,S001194,Coefficient Giving / Open Philanthropy staff,1500.00
-Bruce Westerman,R,House,AR,4,W000821,ARI PAC,10000.00
+Bruce Westerman,R,House,AR,4,W000821,ARI PAC,5000.00
 Bryan Steil,R,House,WI,1,S001213,ARI PAC,1000.00
 Catherine Cortez Masto,D,Senate,NV,,C001113,Anthropic employees,10000.00
 Celeste Maloy,R,House,UT,2,M001228,Anthropic employees,35000.00
@@ -134,7 +134,7 @@ David McCormick,R,Senate,PA,,M001243,ANTHROPAC (Anthropic's PAC),2000.00
 David McCormick,R,Senate,PA,,M001243,ARI PAC,5000.00
 David McCormick,R,Senate,PA,,M001243,Anthropic employees,91000.00
 Deb Fischer,R,Senate,NE,,F000463,Anthropic employees,60000.00
-Debbie Dingell,D,House,MI,6,D000624,ARI PAC,7500.00
+Debbie Dingell,D,House,MI,6,D000624,ARI PAC,5000.00
 Debbie Dingell,D,House,MI,6,D000624,Anthropic employees,34000.00
 Deborah K. Ross,D,House,NC,2,R000305,Anthropic employees,35000.00
 Derek Tran,D,House,CA,45,T000491,ANTHROPAC (Anthropic's PAC),1500.00
@@ -143,7 +143,7 @@ Derek Tran,D,House,CA,45,T000491,Eric Schmidt,3300.00
 Derek Tran,D,House,CA,45,T000491,James McClave,3300.00
 Derek Tran,D,House,CA,45,T000491,Wendy Schmidt,7000.00
 Derrick Van Orden,R,House,WI,3,V000135,ARI PAC,1000.00
-Diana DeGette,D,House,CO,1,D000197,ARI PAC,10000.00
+Diana DeGette,D,House,CO,1,D000197,ARI PAC,5000.00
 Diana DeGette,D,House,CO,1,D000197,Anthropic employees,19000.00
 Dina Titus,D,House,NV,1,T000468,Eric Schmidt,3300.00
 Donald G. Davis,D,House,NC,1,D000230,ANTHROPAC (Anthropic's PAC),1250.00
@@ -202,7 +202,7 @@ Grace Meng,D,House,NY,6,M001188,Anthropic employees,17000.00
 Grace Meng,D,House,NY,6,M001188,other network people,7000.00
 Greg Casar,D,House,TX,35,C001131,Anthropic employees,28000.00
 Greg Casar,D,House,TX,35,C001131,other network people,7000.00
-Greg Landsman,D,House,OH,1,L000601,ARI PAC,9000.00
+Greg Landsman,D,House,OH,1,L000601,ARI PAC,8000.00
 Greg Landsman,D,House,OH,1,L000601,Anthropic employees,32111.11
 Greg Stanton,D,House,AZ,4,S001211,ARI PAC,2500.00
 Greg Stanton,D,House,AZ,4,S001211,Anthropic employees,2500.00
@@ -287,7 +287,7 @@ John Cornyn,R,Senate,TX,,C001056,Anthropic employees,7000.00
 John James,R,House,MI,10,J000307,Schmidt organisations / Hillspire staff,500.00
 John Joyce,R,House,PA,13,J000302,ARI PAC,1000.00
 John R. Carter,R,House,TX,31,C001051,ARI PAC,2500.00
-John R. Curtis,R,Senate,UT,,C001114,ARI PAC,15500.00
+John R. Curtis,R,Senate,UT,,C001114,ARI PAC,10500.00
 John R. Moolenaar,R,House,MI,2,M001194,ARI PAC,2500.00
 John R. Moolenaar,R,House,MI,2,M001194,Anthropic employees,28000.00
 John R. Moolenaar,R,House,MI,2,M001194,other network people,7000.00
@@ -329,7 +329,7 @@ Katherine M. Clark,D,House,MA,5,C001101,other network people,5000.00
 Kathy Castor,D,House,FL,14,C001066,ARI PAC,1500.00
 Kathy Castor,D,House,FL,14,C001066,Anthropic employees,12000.00
 Katie Boyd Britt,R,Senate,AL,,B001319,ANTHROPAC (Anthropic's PAC),3500.00
-Katie Boyd Britt,R,Senate,AL,,B001319,ARI PAC,6000.00
+Katie Boyd Britt,R,Senate,AL,,B001319,ARI PAC,4000.00
 Katie Boyd Britt,R,Senate,AL,,B001319,Anthropic employees,69500.00
 Katie Boyd Britt,R,Senate,AL,,B001319,other network people,10000.00
 Kevin Cramer,R,Senate,ND,,C001096,ANTHROPAC (Anthropic's PAC),1000.00
@@ -338,7 +338,7 @@ Kevin Hern,R,House,OK,1,H001082,ANTHROPAC (Anthropic's PAC),1000.00
 Kevin Hern,R,House,OK,1,H001082,Anthropic employees,50000.00
 Kevin Mullin,D,House,CA,15,M001225,ANTHROPAC (Anthropic's PAC),2000.00
 Kevin Mullin,D,House,CA,15,M001225,Anthropic employees,39000.00
-Kim Schrier,D,House,WA,8,S001216,ARI PAC,7000.00
+Kim Schrier,D,House,WA,8,S001216,ARI PAC,6000.00
 Kim Schrier,D,House,WA,8,S001216,Wendy Schmidt,6600.00
 Kirsten E. Gillibrand,D,Senate,NY,,G000555,Anthropic employees,55000.00
 Kirsten E. Gillibrand,D,Senate,NY,,G000555,Eric Schmidt,5800.00
@@ -397,7 +397,7 @@ Mark Kelly,D,Senate,AZ,,K000377,ANTHROPAC (Anthropic's PAC),3500.00
 Mark Kelly,D,Senate,AZ,,K000377,Anthropic employees,19000.00
 Mark Kelly,D,Senate,AZ,,K000377,Schmidt organisations / Hillspire staff,500.00
 Mark R. Warner,D,Senate,VA,,W000805,ANTHROPAC (Anthropic's PAC),2500.00
-Mark R. Warner,D,Senate,VA,,W000805,ARI PAC,7500.00
+Mark R. Warner,D,Senate,VA,,W000805,ARI PAC,5000.00
 Mark R. Warner,D,Senate,VA,,W000805,Anthropic employees,114500.00
 Mark R. Warner,D,Senate,VA,,W000805,Coefficient Giving / Open Philanthropy staff,300.00
 Mark R. Warner,D,Senate,VA,,W000805,Eric Schmidt,7000.00
@@ -448,7 +448,7 @@ Pete Ricketts,R,Senate,NE,,R000618,Anthropic employees,100000.00
 Pete Sessions,R,House,TX,17,S000250,ARI PAC,2500.00
 Pete Stauber,R,House,MN,8,S001212,ARI PAC,4000.00
 Peter Welch,D,Senate,VT,,W000800,Anthropic employees,5000.00
-Pramila Jayapal,D,House,WA,7,J000298,ARI PAC,5000.00
+Pramila Jayapal,D,House,WA,7,J000298,ARI PAC,2500.00
 Pramila Jayapal,D,House,WA,7,J000298,Anthropic employees,21500.00
 Raja Krishnamoorthi,D,House,IL,8,K000391,ARI PAC,1000.00
 Raja Krishnamoorthi,D,House,IL,8,K000391,Anthropic employees,47500.00
@@ -581,7 +581,7 @@ W. Gregory Steube,R,House,FL,17,S001214,Anthropic employees,3500.00
 William R. Keating,D,House,MA,9,K000375,ARI PAC,2500.00
 Young Kim,R,House,CA,40,K000397,ARI PAC,1000.00
 Young Kim,R,House,CA,40,K000397,Coefficient Giving / Open Philanthropy staff,3500.00
-Yvette D. Clarke,D,House,NY,9,C001067,ARI PAC,13000.00
+Yvette D. Clarke,D,House,NY,9,C001067,ARI PAC,9000.00
 Yvette D. Clarke,D,House,NY,9,C001067,Anthropic employees,14000.00
 Yvette D. Clarke,D,House,NY,9,C001067,other network people,2500.00
 Zachary Nunn,R,House,IA,3,N000193,ANTHROPAC (Anthropic's PAC),2500.00

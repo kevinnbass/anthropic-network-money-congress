@@ -5,6 +5,17 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: a forms lane that read all 38 counted records of this kind against the election commission's own lines; a review that read each again by its own parse (38 lines, all confirmed, and three missing member names it pointed out); the apply's gate, run before anything was written and again after; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0), which now includes a gate for this kind of copy. The lane and the review ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**PAC gifts that were counted twice: 16 records set aside.** A PAC reports its gift to the election commission, and the lobbying organisation behind the PAC restates the same gift on its lobbyist contribution report. Both records were counted. The restatement is now kept for reference and the commission's record counts. $35,500 comes off the PAC-gift sums of 12 members (Westerman, Curtis and DeGette $5,000 each; Clarke $4,000; Warner, Fitzpatrick, Jayapal, Hamadeh and Dingell $2,500 each; Britt $2,000; Landsman and Schrier $1,000 each). No member enters or leaves a count, and the headline stays 457 of 533.
+
+**Figure 11 named the wrong member at the top.** With the copies gone, the largest total from these PACs to one member is Mike Rogers's $13K, from Anthropic's PAC; the figure had shown John Curtis at $16K. The bar for the PAC of Americans for Responsible Innovation reads $384K (it read $424K).
+
+**Not yet corrected.** Three records of another PAC's gifts carry no member name though their filings name one (one sitting member, $1,000; two former members); the names wait for a second read.
+
+<a id="8542356"></a>
+## 2026-11-30 15:47 UTC · [8542356](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8542356)
+
 Rests on: two forms lanes that read 945 records in 507 sets on their filings; two reviews that read every set again by their own parse (951 lines: 940 confirmed, 11 wrong or missing, none of them among the lines applied); the apply's gate, run before anything was written and again after, when it compared every member's change with the lanes' and the reviews' own recounts; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **Outside spending that was counted twice: 415 more records set aside.** These are the copies the first tests could not see: the 24-hour notice printed an estimate and the periodic report the final amount (144 records), or the two lines carry equal dollars and no shared id (271 records). In each case the notice's line is now kept for reference and the report's line counts. $11,459,080 comes off the outside-spending sums of 27 sitting members: John Fetterman $2,824,951, Joni Ernst $2,485,855, Susan Collins $2,052,774, Thom Tillis $1,875,052, Mark Kelly $459,828, and 22 others under $320,000 each. No member enters or leaves a count, and the headline stays 457 of 533. With this morning's 118, 533 copies are set aside and $13,569,736 is off the sums of 33 sitting members.
