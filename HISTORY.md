@@ -5,6 +5,19 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: two lanes that read each record on its filings and the reviews of every line of them; an independent audit's class corrections and the review that re-derived each class; an independent audit of the 23 records the previous release returned to the count; applies that stop if any member's count or any figure moves other than as measured; the publish sequence of this release. The lanes, reviews and audits ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**The office of 80 more California recipients.** Read from their covers and registrations. In figure 20 the money drawn as "office not recorded" falls to $15.8M (from $16.0M); Lieutenant Governor and Secretary of State now appear among its offices. No member's count changes.
+
+**Expenditures reported only as memo lines stay out.** 32 records that a committee reported only in memo lines are not counted, as the rule since October; the author may revise it. 7 payments that no record held now count, and two notices whose payments are counted are set aside. No member's count changes.
+
+**Records filed under the claim that fits them.** Thousands of records were moved, by script, to the parts of the case whose wording fits them; nothing counted changes.
+
+**The 23 records returned last release are checked.** An independent audit read each on its filing and found no error. The same audit has read the 7 records returned in this release; its corrections wait for the next release.
+
+<a id="3ddd8e6"></a>
+## 2026-11-30 19:20 UTC · [3ddd8e6](https://github.com/kevinnbass/anthropic-network-money-congress/commit/3ddd8e6)
+
 Rests on: two lanes that read each record on its filings, and the supervisor's corrected form for four rows; a review of every line of each (the reviews confirmed 169 of 169, 26 of 30 and 8 of 8); applies that stop the run if any member's count moves other than as the reviews said; every figure's text and every story page's text compared with the published copy; the publish sequence of this release. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **Gifts reported twice.** 10 gifts from Anthropic's PAC and the PAC of Americans for Responsible Innovation were counted twice: once on the PAC's report and again on the recipient's. The recipient's copy is set aside. Eight members' PAC-gift sums fall by $16,000 in all, Mike Rogers's by $6,500. Anthropic's PAC gave $225,750 to today's members' committees (it read $232,250). Its first gift to a member now serving is dated June 29, 2026, the date on the PAC's own report.
