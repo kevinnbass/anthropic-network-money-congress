@@ -35,16 +35,16 @@
   "head": "Anthropic employee or PAC gifts reached <em>19 of the 23</em> sitting sponsors of stand-alone bills named in its lobbying reports.",
   "deck": "These are federal lobbying reports filed for Anthropic by the company and its outside firms.",
   "note": "The filings leave open Anthropic’s position on the bills and any link between bill mentions and gifts.",
-  "bridge": "How do different records count toward the same seat tally?",
+  "bridge": "Last: the people who moved between Congress and the network.",
   "how": "Stand-alone bills are individual proposals. The count leaves out broad packages such as spending bills.",
   "source": "Federal lobbying and campaign contribution filings, and Congress.gov"
  },
  {
   "id": "limits",
-  "act": "IV &#183; The sum",
-  "head": "Public criticism <em>counts, too</em>.",
-  "deck": "A statement naming a network group puts a seat in the count, as a gift does.",
-  "note": "The records leave any effect on votes open.",
+  "act": "IV &#183; The people",
+  "head": "64 people went from congressional offices to the network. <em>13 went to Anthropic itself</em>.",
+  "deck": "The rest went to groups the network backs and to lobbying firms it hires. 26 fellows went the other way, 25 of them into congressional offices and committees.",
+  "note": "<span class=\"closing-line\">Across all these kinds of record, 454 of 533 sitting members appear at least once.</span> A job history is not evidence that it was used. The records leave any effect on votes open.",
   "bridge": "",
   "how": "",
   "source": ""

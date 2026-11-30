@@ -5,6 +5,19 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: a comparison of three versions of the story's last slide under a rule written before anyone read them, six readers who did not build the slides, the story's five checks and a look at every changed slide at desk and phone size, and the publish sequence of this release (every check exit 0). No table and no figure changed. The readers ran on Claude Opus because the engine that usually runs them was at its usage limit. An independent audit of this build follows.
+
+**The story's last slide is now about people.** 64 people went from congressional offices to the network's organisations and the lobbying firms it hires, 13 of them to Anthropic itself; 26 fellows went the other way. It replaces a slide about how records are counted, whose content stays in the member lookup. Two other candidates, the party split of the money and the network's small share of lobbying on AI, were each ranked among the two weakest main slides by one of their two readers and were not installed.
+
+**The lobbying slide says what the bills are.** The bills Anthropic's reports name most are about chips and their export, and the slide now prints the Senate's and the House's sponsor counts side by side.
+
+**Two chapter slides redrawn.** The trips slide leads with one sponsored trip: in August 2023 staff from nine offices went to Stanford, and every filing names the Institute for Progress as a sponsor. The lobbyists' gifts slide is a table by firm.
+
+**Not installed.** A new cover and a new outside-money slide failed the readers' rule and the published ones stay. The rule itself was flawed, and that is on record: it forced a ranking that those two slides could hardly pass. The next round judges each slide on its own.
+
+<a id="cb8c1bb"></a>
+## 2026-11-30 12:04 UTC · [cb8c1bb](https://github.com/kevinnbass/anthropic-network-money-congress/commit/cb8c1bb)
+
 Rests on: a confirm review that found each recipient's own receipt again with its own queries of the state's bulk export and confirmed all 274 lines (control: with the ids shuffled among the lines, none of those that moved confirms); a gate that lets through only confirmed lines, compared with the reviewed form byte for byte, on cells that were blank; a read-back of every applied value; the member table, every figure's text and every story page's text compared with the published copy (no difference); the publish sequence of this release (every check exit 0). The review ran on Claude Opus because the engine that usually runs reviews was at its usage limit.
 
 **Recipient ids on 274 more California records.** These records are a donor's own filing line, which prints no committee id. Each now carries the id of the committee whose own filing books the gift. With the 428 of the last release, 691 of the 871 counted California gifts name their recipient by id. No money moves and no figure changes.
