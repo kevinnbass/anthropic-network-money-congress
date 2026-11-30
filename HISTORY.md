@@ -5,6 +5,17 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: a lane that read each California committee's own cover pages; a review that read every line again on those pages (606 of 615 confirmed); the apply's gate, run before anything was written and again after; an independent audit of the one record returned to the count the release before; every figure's text and every story page's text compared with the published copy; the publish sequence of this release. The lane, the review and the audit ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**The office each California gift went to.** 603 cells now say which office the receiving candidate sought on the date of the gift, as the committee's own filing prints it, or what kind of committee it is. In figure 20 the bars keep their totals; the money drawn as "office not recorded" falls to $16.0M (from $17.2M), and the State Assembly segment reads $872K (it read $156K). No member's count changes.
+
+**Held back.** Twelve lines wait for a second lane: five on accounts an officeholder keeps for the office held, four on committees formed for a ballot measure or a recall (which take no office), and three on gifts to Sydney Kamlager-Dove's state committees. The same lane corrects four committees formed to back a candidate, which are not the candidate's own.
+
+**The returned record checked.** The independent audit of the record returned to the count found every value right. It also found that 1,395 records of outside spending, this one among them, are filed under the claim for direct contributions instead of the one for outside spending; that filing is corrected next and changes no count.
+
+<a id="d91fa3a"></a>
+## 2026-11-30 17:52 UTC · [d91fa3a](https://github.com/kevinnbass/anthropic-network-money-congress/commit/d91fa3a)
+
 Rests on: two lanes that read pairs of filing lines, two reviews that read each line again on its filing (all 301 role lines of the first confirmed; 73 of 83 lines of the second); each apply's gate, run before anything was written and again after, where it compared the member sums with the review's own recount; the audit of the published story and an answer to each of its findings; every figure's text and every story page's text compared with the published copy; the publish sequence of this release, which now includes a gate for outside spending counted twice under one transaction id. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **289 more double counts of outside spending set aside.** A committee reports an independent expenditure on a 48-hour notice and again on its periodic report; for some filers the two lines share no id, and for some the notice gives an estimate that a later payment line replaces. Seven members' sums fall, $75,189 in all (Tillis $26,746.34, Daines $15,000.00, Evans $11,250.00, Yadira Caraveo (former) $11,250.00, Gallego $10,582.51, Warnock $252.39, McCormick $108.00); the rest of the $4,239,128 was in no member's sum. The US Chamber of Commerce leaves figure 9's list of the 22 largest committees; its Form 5 notices ($1,605,000) had been counted beside its reports.
