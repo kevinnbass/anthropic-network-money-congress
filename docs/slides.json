@@ -4,7 +4,7 @@
   "act": "Anthropic&#8217;s network and Congress",
   "head": "<em>457</em> of 533 <span class=\"cover-sub\">sitting members appear in a record tied to Anthropic’s network</span>",
   "deck": "<span class=\"cover-scope cover-groups\">Kinds of record · a member can have several</span><span class=\"cover-route\"><span data-m=\"f14f4e107d\">419 members</span> with gifts from network people, PACs or lobbyists to their federal or state committees</span><span class=\"cover-route\">Outside spending for <span data-m=\"a7e0019c04\">114</span> members, against <span data-m=\"04d4175a7b\">76</span></span><span class=\"cover-scope\">By committees that took network money, from all their donors.</span><span class=\"cover-route\"><span data-m=\"4401f1e385\">167 members</span> with other public records</span><span class=\"cover-scope\"><span data-m=\"33ce0e515d\">A member’s criticism of Anthropic counts as a record too.</span></span><span class=\"cover-scope cover-network\">The network: Anthropic, its staff, PAC, directors and funders, other AI-safety funders, groups they back, and their lobbyists.</span>",
-  "note": "A record can be money for a member, money spent against one, or the member’s own public statement. The records leave any effect on votes open.",
+  "note": "A record can be money for a member, money spent against one, the member’s own public statement, or a tie such as a trip, a staff move or a bill named in a lobbying report. The records leave any effect on votes open.",
   "bridge": "First, gifts from Anthropic’s employees and PAC.",
   "how": "",
   "source": ""
@@ -42,8 +42,8 @@
  {
   "id": "limits",
   "act": "IV &#183; The people",
-  "head": "64 people went from congressional offices to the network. <em>13 went to Anthropic itself</em>.",
-  "deck": "The rest went to groups the network backs and to lobbying firms it hires. 26 fellows went the other way, 25 of them into congressional offices and committees.",
+  "head": "64 people went from Congress to the network. <em>13 went to Anthropic itself</em>.",
+  "deck": "Five of the 13 hold a seat on its advisory council or its trust. The other 51 went to groups the network backs and to lobbying firms it hires. A fellowship on the network’s roster placed 26 fellows with Congress.",
   "note": "<span class=\"closing-line\">Across all these kinds of record, 457 of 533 sitting members appear at least once.</span> A job history is not evidence that it was used. The records leave any effect on votes open.",
   "bridge": "",
   "how": "",

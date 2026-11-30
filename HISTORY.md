@@ -5,6 +5,19 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: the audit of the story build of round 20 (3,279 checks against the tables: 3,239 right, 6 errors, 34 qualifications; 3 and 24 once phone copies and summary lines are folded), one written answer to each finding, the corrected slides built and checked (five checks and the looks at both sizes), every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The audit ran on Claude Opus because the engine that usually runs it was at its usage limit. No table changed.
+
+**Three errors on the story's slides, corrected.** The chapter on trips said the Institute for Progress had $23.8M in grants on file from Good Ventures and Coefficient Giving. That added award announcements to tax-return lines, which can be two records of the same money. It now says $21.5M in grant awards from Coefficient Giving, and a new check stops any slide from adding the two kinds. The last slide counted a Defense Department advisory board among the employers former congressional people went to; it is out, and the 64 people are unchanged. One sentence on the outside-spending chapter miscounted which committees two lines came from.
+
+**Wording made exact.** The last slide now reads "64 people went from Congress to the network. 13 went to Anthropic itself", and says that five of the 13 hold a seat on its advisory council or its trust. It draws every employer with four or more people (eight bars, with Public First and RAND). The fellowship's 26 fellows are given as 23 in offices and committees, 2 at a commission and 1 at the Government Accountability Office. The trip slide says what every filing prints (one sponsor, one week) and adds that the filings show who paid for the travel, not what was discussed.
+
+**The conformance gate that failed at the last release passes again:** every error and qualification on file has a written answer.
+
+**Still open:** four records the audit pointed at wait for a reviewed form (a joint committee's participants, the advisory board's record, one former senator's earlier post, the date of a board announcement). The corrected slides have not been audited yet, so the series stays marked a draft.
+
+<a id="735f88e"></a>
+## 2026-11-30 13:14 UTC · [735f88e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/735f88e)
+
 Rests on: a forms lane that read 294 registration filings of 42 committees; a confirm review that built its own list of those filings, parsed each one in force and derived every cell again (all 231 equal; its control differs on 75), compared 62 filings with an independent archive copy, and searched every new key for a second counted record of the same gift (none); a gate that lets through only confirmed lines and repeats that search; a read-back of every applied value; the member table, every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lane and the review ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **The headline count is 457 of 533 (it was 454).** A gift to a leadership PAC is counted for the member who sponsors the PAC. Until now the sponsor was taken from the election commission's yearly files, which lag. Read from each PAC's own registration filing in force on the day of the gift, 50 more gifts name a serving member. Three members had no counted record before: Schakowsky, Biggs and Roy each have a $2,500 gift from the PAC of Americans for Responsible Innovation to their leadership PAC. Lankford has his first counted gift from an Anthropic employee, so 202 members (were 201) have a gift from Anthropic's employees or its PAC.
