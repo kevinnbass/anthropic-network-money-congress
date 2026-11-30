@@ -941,7 +941,8 @@ def fig20():
         return public_name(r["payer"], r.get("payer_type", "")).replace("other individuals (not named)", "other network individuals (employees; not named)")
     def office(r):
         o = (r["office"] or "").strip()
-        o = {"Member of Assembly": "State Assembly", "State Senate": "State Senate", "State Senator": "State Senate"}.get(o, o)
+        # R265 item 4 (2026-11-30): New York's lobbying reports spell the same seat "State Assembly member" (2 counted rows, $12,290); one bucket
+        o = {"Member of Assembly": "State Assembly", "State Assembly member": "State Assembly", "State Senate": "State Senate", "State Senator": "State Senate"}.get(o, o)
         return o or ("ballot measure / party / PAC" if re.search(r"PAC|FUND|COMMITTEE|PARTY|YES ON|NO ON|ACTBLUE", (r["payee"] or "").upper()) else "office not recorded")
     cells = collections.defaultdict(float)
     for r in rows:

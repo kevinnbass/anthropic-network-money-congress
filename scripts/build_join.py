@@ -144,7 +144,9 @@ def main() -> int:
             continue
     for b, (nm, party, chamber) in sorted(seen_names.items()):
         lg = legis.get(b, {})
-        members[b] = {"key": b, "member_bioguide": b, "member_name": nm or lg.get("name", ""), "party": party or lg.get("party", ""), "chamber": chamber or lg.get("chamber", ""),
+        # 2026-11-30 (supervising session 20ebc9cb, gap G90): a former member's name, party and chamber come from the roster where it knows the person;
+        # the first record read (often a race for another office, e.g. a House member's Senate run) is only the fallback
+        members[b] = {"key": b, "member_bioguide": b, "member_name": lg.get("name") or nm, "party": lg.get("party") or party, "chamber": lg.get("chamber") or chamber,
                       "state": lg.get("state", ""), "district": "", "cohort": "former_or_other", "fec_candidate_id": ""}
     # candidates: entity rows with an FEC candidate id and no bioguide
     cand_committees: dict[str, set[str]] = collections.defaultdict(set)

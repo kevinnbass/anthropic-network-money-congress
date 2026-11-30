@@ -18,7 +18,7 @@ Fifteen tables hold the record; each row has a `row_id` whose letters name its t
 | `member_statements.csv` | MS | 9,439 | statements and record mentions naming the network (11) |
 | `state_government.csv` | SG | 3,100 | state-level contributions and lobbying (12) |
 | `timeline.csv` | TL | 1,066 | dated events |
-| `members_network.csv` | MB | 1,080 | the join: one row per member, and per connection type a count, a sum and the row ids behind them; written by scripts/build_join.py |
+| `members_network.csv` | MB | 1,084 | the join: one row per member, and per connection type a count, a sum and the row ids behind them; written by scripts/build_join.py |
 | `timeline_all.csv` |  | 109,700 | every dated row of every table on one line each; written by scripts/build_join.py |
 | `lb_4b_measures.csv` |  | 13,128 | for each LD-203 item, which of figure 10's two counts it falls in |
 | `lb_network_windows.csv` |  | 38 | the dates each lobbying firm was registered for a network client |

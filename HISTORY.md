@@ -5,6 +5,17 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: a review that read each added candidate id on the FEC's own candidate records and every key the rule wrote, with a test for spending already counted on another record; an apply that stops if any member's count moves other than as the review measured; the publish sequence of this release. The review ran on Claude Opus because the engine that usually runs it was at its usage limit.
+
+**Outside spending counted for 11 more former members.** The FEC candidate ids that the saved rosters lacked were read on the FEC's records: 23 belong to the people they were listed for; 3 appear on no FEC record and are withdrawn. With the confirmed ids, 471 records of outside spending carry a member key, and 113 of them count, $5,795,070 in all (Matthew M. Rosendale, Sr.: $1,905,755); no serving member's count changes. One more was held back: a notice of an estimate whose payment is counted, so keying it would count the money twice.
+
+**Former members as the roster lists them.** The member table now takes a former member's name, party and chamber from the official rosters of members, not from the first filing it read; some House members who later ran for the Senate had been listed under the Senate. No count changes.
+
+**Figure 20.** New York's spelling of a state assembly seat is now counted with the other state assembly seats; no printed number changes.
+
+<a id="a069d8a"></a>
+## 2026-11-30 21:35 UTC · [a069d8a](https://github.com/kevinnbass/anthropic-network-money-congress/commit/a069d8a)
+
 Rests on: one rule for the member a record of outside spending is counted for; a review of every line it wrote, with a test for spending already counted on another record; an apply that stops if any member's count moves other than as the review measured; the publish sequence of this release. The review ran on Claude Opus because the engine that usually runs it was at its usage limit.
 
 **Outside spending counted for the members it names.** 126 records of outside spending that named a member's FEC candidate id but carried no member key now carry it. 57 of them count toward a member's sum, $712,202 in all, for 7 former members (Donna F. Edwards: $650,572); no serving member's count changes. 8 more were held back: each is a notice whose report line already counts for the same member, so keying it would count the money twice.
