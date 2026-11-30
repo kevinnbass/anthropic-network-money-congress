@@ -5,6 +5,19 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-11-30 · this release
 
+Rests on: two forms lanes that read 945 records in 507 sets on their filings; two reviews that read every set again by their own parse (951 lines: 940 confirmed, 11 wrong or missing, none of them among the lines applied); the apply's gate, run before anything was written and again after, when it compared every member's change with the lanes' and the reviews' own recounts; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**Outside spending that was counted twice: 415 more records set aside.** These are the copies the first tests could not see: the 24-hour notice printed an estimate and the periodic report the final amount (144 records), or the two lines carry equal dollars and no shared id (271 records). In each case the notice's line is now kept for reference and the report's line counts. $11,459,080 comes off the outside-spending sums of 27 sitting members: John Fetterman $2,824,951, Joni Ernst $2,485,855, Susan Collins $2,052,774, Thom Tillis $1,875,052, Mark Kelly $459,828, and 22 others under $320,000 each. No member enters or leaves a count, and the headline stays 457 of 533. With this morning's 118, 533 copies are set aside and $13,569,736 is off the sums of 33 sitting members.
+
+**The story's first page is corrected.** Its two dollar examples now read $8.3M for John Fetterman by Priorities USA Action (it read $8.7M) and $37.7M against Thom Tillis (it read $39.6M). Figure 1's total of outside spending reads $476M (it read $488M).
+
+**Still counted twice, and not yet removed.** One class is left that no lane has read: filers who report on Form 5 (a 48-hour report and a periodic report with no shared id). Up to $3.2M on 227 notice lines, almost all for two senators, Ben Ray Luján and Martin Heinrich; their outside-spending sums are too high by the part that proves to be copies. Every pair is being read. Smaller cases the reviews found ($52,329 across three members, an $800 pair, a $252 line and four pairs from 2016) wait for a form and a second read.
+
+**Also found, not yet corrected.** The lobbyist-report copies of PAC gifts named in the release below have been read (16 copies, $40,500); their review is running.
+
+<a id="2be4791"></a>
+## 2026-11-30 15:27 UTC · [2be4791](https://github.com/kevinnbass/anthropic-network-money-congress/commit/2be4791)
+
 Rests on: six readers who had not built the slides (three at desk size, three at phone size), each shown the new and the published version of every changed main slide without being told which was which, and scored by a rule written before any slide changed; looks at every slide at both sizes; the story's checks (links, names, dates, wording, acronyms, sums of grants); every story page's text and every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The readers ran on Claude Opus because the engine that usually runs them was at its usage limit. The new slides have not been audited yet.
 
 **The cover says what a hollow seat is.** Its key now says that outside spending can be for or against a member, and the 11 seats whose only record is spending against the member are drawn apart. All six readers preferred it to the published cover.
