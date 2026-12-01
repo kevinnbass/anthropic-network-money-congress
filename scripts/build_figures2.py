@@ -85,8 +85,25 @@ def member_label(b: str) -> str:
     return f"{m['member_name'][:34]} ({(m['party'] or '?')[:1]}-{m['state']})"
 
 
-def stacked_bars(cells, xs, ys, x0, y0, w, h, colours, label_w=520, fmt=money, val_label=True, cap=None):
-    """cells[(x_key, y_key)] -> value; one horizontal stacked bar per y in ys, segments per x in xs."""
+PARTY_SEG = {"D": "Democrat", "R": "Republican", "I": "independent", "?": "party not recorded"}
+
+
+def seg_attr(name) -> str:
+    """2026-12-01: the segment's name on its own mark; research/audits/X64-dispositions/figure_text_fit_gate.py --legend wants it beside its colour in a key."""
+    return f'data-seg="{esc(PARTY_SEG.get(name, name)).replace(chr(34), "&quot;")}"'
+
+
+def seg_key(items, x, y):
+    """A colour key drawn beside a panel heading, for a panel whose colours are not the page legend's: (colour, name) pairs, left to right."""
+    out = []
+    for c, lab in items:
+        out.append(f'<rect x="{x}" y="{y-14}" width="16" height="16" fill="{c}" data-key="{esc(lab)}"/>'); out.append(txt(x + 24, y, lab, 15, fill=MUTED))
+        x += 60 + 8 * len(lab)
+    return "\n".join(out)
+
+
+def stacked_bars(cells, xs, ys, x0, y0, w, h, colours, label_w=520, fmt=money, val_label=True, cap=None, names=None):
+    """cells[(x_key, y_key)] -> value; one horizontal stacked bar per y in ys, segments per x in xs (names: what the key calls a segment, where that differs)."""
     out = []
     tot = {y: sum(cells.get((x, y), 0.0) for x in xs) for y in ys}
     mx = max(list(tot.values()) + [1])
@@ -100,7 +117,7 @@ def stacked_bars(cells, xs, ys, x0, y0, w, h, colours, label_w=520, fmt=money, v
             if not v:
                 continue
             bw = (w - label_w - 220) * v / mx
-            out.append(f'<rect x="{xx:.1f}" y="{yy+3}" width="{max(1,bw):.1f}" height="{bh-7:.1f}" fill="{colours[j % len(colours)]}"/>')
+            out.append(f'<rect x="{xx:.1f}" y="{yy+3}" width="{max(1,bw):.1f}" height="{bh-7:.1f}" fill="{colours[j % len(colours)]}" {seg_attr((names or {}).get(x, x))}/>')
             xx += bw
         if val_label:
             out.append(txt(xx + 8, yy + bh * 0.7, fmt(tot[y]), 15, fill=MUTED))
@@ -114,7 +131,7 @@ def party_key(x, y):
     """X39-0505/0719: a party-colour key drawn beside each panel that colours bars by party."""
     out = []
     for k, (c, lab) in enumerate([(DEM, "Democrat"), (REP, "Republican"), (IND, "independent")]):
-        out.append(f'<rect x="{x + k*190}" y="{y-14}" width="16" height="16" fill="{c}"/>'); out.append(txt(x + k*190 + 24, y, lab, 15, fill=MUTED))
+        out.append(f'<rect x="{x + k*190}" y="{y-14}" width="16" height="16" fill="{c}" data-key="{lab}"/>'); out.append(txt(x + k*190 + 24, y, lab, 15, fill=MUTED))
     return "\n".join(out)
 
 
@@ -142,7 +159,7 @@ def fig08():
     for i, m in enumerate(members):
         y = y0 + i * rh
         if i % 2 == 0:
-            svg.append(f'<rect x="{x0}" y="{y}" width="{520 + len(cols)*cw + 200}" height="{rh}" fill="#efece4"/>')
+            svg.append(f'<rect x="{x0}" y="{y}" width="{520 + len(cols)*cw + 176}" height="{rh}" fill="#efece4"/>')
         svg.append(f'<rect x="{x0}" y="{y+4}" width="8" height="{rh-8}" fill="{party_colour(m["party"])}"/>')
         svg.append(txt(x0 + 16, y + 15, f"{m['member_name'][:30]} ({(m['party'] or '?')[:1]}-{m['state']}, {m['chamber'][:1]})", 15))
         for j, t in enumerate(cols):
@@ -316,7 +333,7 @@ def fig10():
     ids += [k for k, _ in top]
     subtitle = ("Sources: lobbyists' semi-annual contribution reports to Congress, for lobbyists whose firm was registered for a network client, counting only gifts dated while that registration ran (count A); count B also requires the lobbyist to be named for the network client on its registration or quarterly reports. The firm is as printed on the report; the money is the lobbyist's own.")
     footnote = ("<b>What the record does not show.</b> The client did not direct the lobbyist's personal gift, and most of these lobbyists also serve clients outside the network. A contribution is not a vote. A gift that an organisation's own registered lobbyist reported is counted here and not again among its employees' gifts (figure 13). A lobbyist who left the firm still appears under it for the period reported. Gifts dated before the firm took a network client, or after it stopped, are held but not drawn. Count B follows the filings, not each person's work: a registration lists lobbyists from its effective date, a quarterly report names who lobbied that quarter, and B runs to 90 days after the last quarter that names the lobbyist; the filings do not date when a person started or stopped working for the client. Some re-checks could not be completed and are left out.")
-    figure(stem, "Lobbyists' own money, by firm, cycle and recipient", subtitle, "\n".join(svg), footnote, ids, height=2100 + OFF,
+    figure(stem, "Lobbyists' own money, by firm, cycle and recipient", subtitle, "\n".join(svg), footnote, ids, height=2150 + OFF,  # 2026-12-01: 2100 cut the last bar off
            legend_html=legend([(DEM, "to Democrats"), (REP, "to Republicans"), (IND, "to independents")]))
 
 
@@ -501,7 +518,7 @@ def fig14():
     pw, ph = 1000, 300
     for i, (title, rows, col) in enumerate(panels):
         rr, c = divmod(i, 2)
-        x0 = 40 + c * (pw + 80); y0 = 90 + rr * (ph + 40)
+        x0 = 40 + c * (pw + 70); y0 = 90 + rr * (ph + 40)  # 2026-12-01: a gap of 80 pushed the right-hand bars past the drawing's edge
         cells = collections.defaultdict(float); n = 0
         for r in rows:
             cy = r.get("cycle") or cycle_of(r.get("date") or r.get("fiscal_year") or "")
@@ -652,7 +669,7 @@ def fig16():
         x = 120 + i * 160; yy = 380
         for j, s in enumerate(stances):
             v = cells.get((s, y), 0); h = 280 * v / mx
-            svg.append(f'<rect x="{x}" y="{yy-h:.1f}" width="100" height="{h:.1f}" fill="{SPAL[j % len(SPAL)]}"/>'); yy -= h
+            svg.append(f'<rect x="{x}" y="{yy-h:.1f}" width="100" height="{h:.1f}" fill="{SPAL[j % len(SPAL)]}" {seg_attr(s)}/>'); yy -= h
         svg.append(txt(x + 50, 404, y, 15, anchor="middle", fill=MUTED)); svg.append(txt(x + 50, yy - 6, str(int(sum(cells.get((s, y), 0) for s in stances))), 13, anchor="middle"))
     svg.append(txt(40, 460, "By the first entity named in each statement, split by the speaker's party", 22, weight="bold")); svg.append(party_key(KEY_X, 460))
     ce = collections.defaultdict(float)
@@ -938,12 +955,14 @@ def fig20():
             return "Future of Life Institute"
         if "ENCODE" in n:  # X33-023: one client under two spellings
             return "Encode AI Corporation"
+        if "OPEN PHILANTHROPY ACTION FUND" in n:  # review R277 (2026-12-01): its committees' filed names carry a comma, which public_name reads as a person's
+            return "Open Philanthropy Action Fund"
         return public_name(r["payer"], r.get("payer_type", "")).replace("other individuals (not named)", "other network individuals (employees; not named)")
     def office(r):
         o = (r["office"] or "").strip()
         # R265 item 4 (2026-11-30): New York's lobbying reports spell the same seat "State Assembly member" (2 counted rows, $12,290); one bucket
         o = {"Member of Assembly": "State Assembly", "State Assembly member": "State Assembly", "State Senate": "State Senate", "State Senator": "State Senate"}.get(o, o)
-        return o or ("ballot measure / party / PAC" if re.search(r"PAC|FUND|COMMITTEE|PARTY|YES ON|NO ON|ACTBLUE", (r["payee"] or "").upper()) else "office not recorded")
+        return o or ("ballot measure / party / PAC / 527 group" if re.search(r"PAC|FUND|COMMITTEE|PARTY|YES ON|NO ON|ACTBLUE|GOVERNORS ASSOCIATION|ATTORNEYS GENERAL ASSOCIATION", (r["payee"] or "").upper()) else "office not recorded")
     cells = collections.defaultdict(float)
     for r in rows:
         cells[(office(r), payer(r))] += amt(r["amount_usd"])
@@ -956,31 +975,35 @@ def fig20():
             folded[(o if o in offices else "other offices", p_)] += v
         cells = folded; offices = offices + ["other offices"]
     n_givers = len({p_ for (_, p_) in cells})
-    svg = [txt(40, 40, f"State contributions and lobbying spend by network principals, Anthropic and its employees, by giver ({len(payers)} of {n_givers}) and the kind of office (the eight largest, then the rest together)", 24, weight="bold")]  # X40-1932
+    svg = [txt(40, 40, f"State contributions and lobbying spend by network principals and organisations, Anthropic and its employees, by giver ({len(payers)} of {n_givers}) and the kind of office (the eight largest, then the rest together)", 22, weight="bold")]  # X40-1932; 22 since 2026-12-01: at 24 the end was cut off
     svg.append(stacked_bars(cells, offices, payers, 40, 60, 2000, 360, PAL, label_w=620))
     cy = collections.defaultdict(float)
+    NATIONAL = "national groups (no state)"  # ruling G89a (2026-12-01): section 527 groups that report to the IRS, such as the governors' associations
     for r in rows:
         # 2026-09-27 (Codex X25-038): a lobbying report's year is the period it covers, not the date it was filed
         yr = r["period"][:4] if r["money_type"] == "lobbying_spend" and re.match(r"\d{4}", r.get("period") or "") else (r["date"] or "")[:4]
-        cy[(r["state"] or "?", yr)] += amt(r["amount_usd"])
-    years = sorted({y for (_, y) in cy if y}); states = [s for s, _ in collections.Counter({s: sum(v for (ss, _), v in cy.items() if ss == s) for (s, _) in cy}).most_common(5)]
-    if any(s_ not in states for (s_, _) in cy):  # X40-1933 (2026-10-11): the smaller states are one segment, so each year bar is the whole year
+        cy[(r["state"] or NATIONAL, yr)] += amt(r["amount_usd"])
+    years = sorted({y for (_, y) in cy if y}); states = [s for s, _ in collections.Counter({s: sum(v for (ss, _), v in cy.items() if ss == s) for (s, _) in cy if s != NATIONAL}).most_common(5)]
+    if any(s_ not in states for (s_, _) in cy if s_ != NATIONAL):  # X40-1933 (2026-10-11): the smaller states are one segment, so each year bar is the whole year
         _f = collections.defaultdict(float)
         for (s_, y_), v in cy.items():
-            _f[(s_ if s_ in states else "other states", y_)] += v
+            _f[(s_ if s_ in states or s_ == NATIONAL else "other states", y_)] += v
         cy = _f; states = states + ["other states"]
+    if any(s_ == NATIONAL for (s_, _) in cy):
+        states = states + [NATIONAL]
     svg.append(txt(40, 450, "By year and state", 22, weight="bold"))
+    svg.append(seg_key([(PAL[i % len(PAL)], s_) for i, s_ in enumerate(states)], 300, 450))  # 2026-12-01: the page legend names the offices; these colours are the states
     svg.append(stacked_bars({(s, y): cy.get((s, y), 0.0) for s in states for y in years}, states, years, 40, 470, 2000, 300, PAL, label_w=200))
     bp = collections.Counter(); first = {}
     for r in rows:
         k = re.sub(r"[^A-Z0-9]", "", (r["payee"] or "?").upper())
         first.setdefault(k, re.sub(r"\s+", " ", (r["payee"] or "?").upper())[:50]); bp[first[k]] += amt(r["amount_usd"])
-    svg.append(txt(40, 800, f"Recipients receiving the most (the {min(16, len(bp))} largest of {len(bp)}; committees and candidates as named on the state filing)", 22, weight="bold"))  # X40-1932
+    svg.append(txt(40, 800, f"Recipients receiving the most (the {min(16, len(bp))} largest of {len(bp)}; committees and candidates as named on the filing)", 22, weight="bold"))  # X40-1932
     svg.append(bar_chart([(k, v, None) for k, v in bp.most_common(16)], 40, 820, 2000, 600, label_w=760, colour=lambda r: PAL[6]))
-    subtitle = ('Sources: California Secretary of State, New York State Board of Elections and other state records. Reed Hastings is shown as an Anthropic board member; employees are grouped into one line.')
+    subtitle = ('Sources: California Secretary of State, New York State Board of Elections and other state records; and the IRS, for national political groups that report to it (Form 8872). Reed Hastings is shown as an Anthropic board member; employees are grouped into one line.')
     # X84-117 (2026-11-27): the count of sitting members state money reaches is computed from the join (it was typed as three)
     # X93-26 (2026-11-28): 'later won a seat' left out sitting members who ran for state office; X93-28: figure 23's vendor label; X93-30: figure 25's heading
-    footnote = ('<b>What the record does not show.</b> State giving goes to state officials and ballot campaigns, not to Congress; it links to a member only where the person in the state record serves in Congress on the roster date, whether a state official who later won a seat or a sitting member running for state office (' + f'{sum(1 for m in SITTING if float(m.get("t12_n") or 0) > 0)} sitting members' + '). ActBlue California passes money through; it is not a recipient. A contribution is not a vote. Coverage is mostly California; other states were sampled.')
+    footnote = ('<b>What the record does not show.</b> State giving goes to state officials, the national groups that back them and ballot campaigns, not to Congress; it links to a member only where the person in the state record serves in Congress on the roster date, whether a state official who later won a seat or a sitting member running for state office (' + f'{sum(1 for m in SITTING if float(m.get("t12_n") or 0) > 0)} sitting members' + '). ActBlue California passes money through; it is not a recipient. A contribution is not a vote. Coverage is mostly California; other states were sampled.')
     figure(stem, "State money", subtitle, "\n".join(svg), footnote, ids, height=1900, legend_html=legend([(PAL[i], o) for i, o in enumerate(offices)]))
 
 
@@ -1035,10 +1058,10 @@ def fig21():
             ocells[(cause_of(r), yr(r))] += amt(r["amount_usd"])
     causes = [c for c in causes if any(ocells.get((c, y)) for y in years)]
     svg.append(txt(40, 510, "Grants from all funders in the record to other causes, by cause and year", 22, weight="bold"))
-    svg.append(stacked_bars({(c, y): ocells.get((c, y), 0.0) for c in causes for y in years}, causes, years, 40, 530, 2000, 420, ocols, label_w=200))
+    svg.append(stacked_bars({(c, y): ocells.get((c, y), 0.0) for c in causes for y in years}, causes, years, 40, 530, 2000, 420, ocols, label_w=200, names=CAUSE_LABEL))
     for i, c in enumerate(causes):  # four legend entries per row
         lx, ly = 240 + (i % 4) * 470, 962 + (i // 4) * 28
-        svg.append(f'<rect x="{lx}" y="{ly}" width="16" height="16" fill="{ocols[i % len(ocols)]}"/>')
+        svg.append(f'<rect x="{lx}" y="{ly}" width="16" height="16" fill="{ocols[i % len(ocols)]}" data-key="{esc(CAUSE_LABEL[c])}"/>')
         svg.append(txt(lx + 22, ly + 14, CAUSE_LABEL[c], 15))
     _gh = len(svg); svg.append("")  # heading filled once the grantee count is known (X40-2978)
     bg = collections.Counter(); gfirst = {}
@@ -1131,7 +1154,7 @@ def fig22():
     for i, e in enumerate(shown):
         y = y0 + i * rh
         if i % 2 == 0:
-            svg.append(f'<rect x="{x0}" y="{y}" width="2060" height="{rh}" fill="#efece4"/>')
+            svg.append(f'<rect x="{x0}" y="{y}" width="2040" height="{rh}" fill="#efece4"/>')
         svg.append(txt(x0 + 6, y + 16, e["tier"], 14, weight="bold", fill=PAL[order[e["tier"]]]))
         svg.append(txt(x0 + 50, y + 16, f"{e['name'][:60]}", 15)); svg.append(txt(x0 + 600, y + 16, e["type"], 13, fill=MUTED))
         for j, t in enumerate(tabs):
@@ -1182,7 +1205,8 @@ def fig23():
             cells[(k, PLAIN[name])] = float(v); tot[k] += v
     roles = ["evidence", "context", "negative", "unbound"]
     svg = [txt(40, 40, "Every row of the study's fourteen source tables, by table and how it was classified (counts)", 24, weight="bold")]
-    svg.append(stacked_bars(cells, roles, [PLAIN[n] for n, _ in tabs], 40, 60, 2000, 560, [DEM, GREY, REP, "#e3dfd5"], label_w=420, fmt=lambda v: f"{int(v):,}"))
+    svg.append(stacked_bars(cells, roles, [PLAIN[n] for n, _ in tabs], 40, 60, 2000, 560, [DEM, GREY, REP, "#e3dfd5"], label_w=420, fmt=lambda v: f"{int(v):,}",
+                            names={"evidence": "confirmed", "context": "held but not counted", "negative": "searched, nothing found", "unbound": "not yet classified"}))
     svg.append(txt(40, 660, "What the classes mean", 22, weight="bold"))
     lines = [f"confirmed ({tot['evidence']:,} records): rows a reviewer accepted as evidence after reading the source; the connection and money figures use only these. Independent audits re-read them against saved originals (the README gives the share).",
              f"held but not counted ({tot['context']:,}): a duplicate copy of a record already held, a restatement, a namesake, or a record that could not be tied to a person; kept for reference, never counted.",
@@ -1208,7 +1232,7 @@ def fig23():
             # 2026-12-01 (review R276): a path is not a statement about the search; the saved folder ...fec-rate-limit-repull... cited by the
             # new notes of SP6247 and SP6253 would have counted two notices as searches that could not be completed. Each research/ path is cut
             # up to the next separator, so a statement that follows it without a space is still read
-            n = re.sub(r"\bresearch/[^\s;|,()\[\]'\"]+", "", re.sub(r"lane=research/grok-out/\S+", "", r.get("note") or ""))
+            n = re.sub(r"(https?://[^\s;|,()\[\]'\"]+)|\bresearch/[^\s;|,()\[\]'\"]+", lambda m: m[1] or "", re.sub(r"lane=research/grok-out/\S+", "", r.get("note") or ""))
             if r["row_id"] in closed:
                 continue  # a later re-pull row carries closes=<table>#<row_id>
             if gap_source_retrieved(r, n):
@@ -1294,8 +1318,8 @@ def fig25():
         tot[("support", p)] += float(m["t3b_support_usd"] or 0); tot[("oppose", p)] += float(m["t3b_oppose_usd"] or 0)
         if float(m["t3b_support_usd"] or 0) > 0: n[("support", p)] += 1
         if float(m["t3b_oppose_usd"] or 0) > 0: n[("oppose", p)] += 1
-    svg = [txt(40, 40, "Outside spending for and against sitting members, by groups that received network money (each group's counted spending on that member, from its first network receipt on record)", 24, weight="bold")]
-    svg.append(txt(40, 80, "  ".join(f"{'for' if s == 'support' else 'against'} {'Democrats' if p == 'D' else 'Republicans' if p == 'R' else 'independents'}: {money(tot[(s, p)])} across {n[(s, p)]} members" for s in ("support", "oppose") for p in ("D", "R", "I") if tot[(s, p)]), 16, fill=MUTED))
+    svg = [txt(40, 40, "Outside spending for and against sitting members, by groups that received network money (each group's counted spending on that member, from its first network receipt on record)", 23, weight="bold")]  # 23 since 2026-12-01: at 24 the closing bracket was cut off
+    svg.append(txt(40, 80, " · ".join(f"{'for' if s == 'support' else 'against'} {'Democrats' if p == 'D' else 'Republicans' if p == 'R' else 'independents'}: {money(tot[(s, p)])} across {n[(s, p)]} members" for s in ("support", "oppose") for p in ("D", "R", "I") if tot[(s, p)]), 16, fill=MUTED))
     svg.append(txt(40, 130, f"Most spent in support (the {len(sup)} largest of {sum(1 for m in SITTING if float(m['t3b_support_usd'] or 0) > 0)} members)", 22, weight="bold"))  # X40-2619
     svg.append(bar_chart([(member_label(m["member_bioguide"]), float(m["t3b_support_usd"]), m) for m in sup], 40, 150, 1000, 700, label_w=440, colour=lambda m: party_colour(m["party"])))
     svg.append(txt(1080, 130, f"Most spent against (the {len(opp)} largest of {sum(1 for m in SITTING if float(m['t3b_oppose_usd'] or 0) > 0)} members)", 22, weight="bold"))
