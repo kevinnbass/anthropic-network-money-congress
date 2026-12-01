@@ -3,7 +3,18 @@
 These entries keep the account published with each release. Present-tense wording is relative to the dated entry. Some sentences cover more than one release. A note marks a claim that could be checked only in part or for which the dated record could not be recovered.
 
 <a id="latest"></a>
-## 2026-11-30 · this release
+## 2026-12-01 · this release
+
+Rests on: two reviews that read every line applied here against the saved filings; an apply that stops if any member's count moves; the publish sequence of this release. The reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**More spending held twice, now counted once.** 29 more notices of outside spending ($1,379.49 in all) repeat a line of a later report that is counted, so they are kept for reference and not counted. For 12 of them, the filer's own report says so. No member's total changes.
+
+**Quotes.** 89 more records now quote the saved FEC page word for word.
+
+**Found and not yet fixed.** The notes on 677 records point to a record that is no longer counted; corrected notes are being reviewed. 9 records of 2012 spending by LCV Victory Fund ($7,090.00) appear to be counted along with the payments that settled them; this is being reviewed. 435 more quotes may not match their source word for word and are being checked. A $750,000 payment in 2019 from Open Philanthropy Action Fund to Real Justice PAC is missing from the record and is being added through review.
+
+<a id="fd668d5"></a>
+## 2026-11-30 23:35 UTC · [fd668d5](https://github.com/kevinnbass/anthropic-network-money-congress/commit/fd668d5)
 
 Rests on: two reviews that read every line of the forms applied here against the saved filings; an apply that stops if any member's count moves other than as measured before the write; the publish sequence of this release. The reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
