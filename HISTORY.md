@@ -5,6 +5,21 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-12-01 · this release
 
+Rests on: reviews that read the corrections applied here against the saved filings; an independent audit of the added records that count, whose own exact changes are applied as it wrote them; an apply that stops if any member's count moves; the publish sequence of this release. Reviews and audit ran on Claude Opus because the engine that usually runs them was at its usage limit.
+
+**Payments added.** 10 payments that no record held now count ($3,025,500): Anthropic's $250,000 to the Democratic Governors Association (March 2026), 4 gifts by Encode to national governors' and attorneys general associations ($95,500), and 5 payments by Open Philanthropy Action Fund ($2,680,000). An independent audit read all 10 and found no error. 9 more ($14,280,000) are kept but not counted: 7 pass on gifts that are already counted, and 2 are a lobbying firm's PAC gifts to party committees. No member's total changes.
+
+**Second copies.** 21 records repeated an FEC record that is already counted and are set aside. 20 are receipts of the Public First committees ($7,723,400 on the copies). No dollar in a chart changes, because the charts already counted each once.
+
+**Quotes and notes.** 370 quotes and 111 notes are corrected. The pair of $69,820.32 records that the last release said might be one payment is two.
+
+**Figures.** The end of a heading (figure 25), the last bar (figure 10) and the right edge of four bars (figure 14) were cut off in the last release, and row stripes ran over in figures 8 and 22. Figure 20's chart by year and state had no key. All are redrawn. A new check looks at every figure as drawn. The README's figure 20 row said that state money reaches 9 serving members; it is 10.
+
+**Known and not yet fixed.** Figure 14 shows one grant ($7,200,000) both as a grant and as a receipt, and figures 14 and 21 add a $750,000 payment to the award it pays. A review has confirmed both fixes, for the next release. Outside-spending totals are incomplete: 37 committees have more lines in the FEC files from their first network receipt on than this record has, and 27 of those have none here from that day; lines repeat, so the missing dollars are not known. The national associations' IRS lines end in March 2026. The main California search starts in 2018. New quotes for 4,857 more records are proposed and not yet applied.
+
+<a id="46f72b6"></a>
+## 2026-12-01 01:17 UTC · [46f72b6](https://github.com/kevinnbass/anthropic-network-money-congress/commit/46f72b6)
+
 Rests on: a review that read every line applied here against the saved filings; an apply that stops if any member's count moves; the publish sequence of this release. The review ran on Claude Opus because the engine that usually runs it was at its usage limit.
 
 **Estimates counted along with their payments.** 9 records of LCV Victory Fund's 2012 spending ($7,090.00) were estimates that later, counted payments settled. The estimates are kept for reference and no longer counted. No member's total changes; one committee's bar in figure 9 is $2,165.00 smaller.
