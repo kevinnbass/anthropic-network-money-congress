@@ -1205,7 +1205,10 @@ def fig23():
         for r in rows:
             if ROLE.get(r["row_id"]) not in ("negative", "context"):
                 continue
-            n = re.sub(r"lane=research/grok-out/\S+", "", r.get("note") or "")
+            # 2026-12-01 (review R276): a path is not a statement about the search; the saved folder ...fec-rate-limit-repull... cited by the
+            # new notes of SP6247 and SP6253 would have counted two notices as searches that could not be completed. Each research/ path is cut
+            # up to the next separator, so a statement that follows it without a space is still read
+            n = re.sub(r"\bresearch/[^\s;|,()\[\]'\"]+", "", re.sub(r"lane=research/grok-out/\S+", "", r.get("note") or ""))
             if r["row_id"] in closed:
                 continue  # a later re-pull row carries closes=<table>#<row_id>
             if gap_source_retrieved(r, n):

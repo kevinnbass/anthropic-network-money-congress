@@ -5,6 +5,17 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-12-01 · this release
 
+Rests on: a review that read every line applied here against the saved filings; an apply that stops if any member's count moves; the publish sequence of this release. The review ran on Claude Opus because the engine that usually runs it was at its usage limit.
+
+**Estimates counted along with their payments.** 9 records of LCV Victory Fund's 2012 spending ($7,090.00) were estimates that later, counted payments settled. The estimates are kept for reference and no longer counted. No member's total changes; one committee's bar in figure 9 is $2,165.00 smaller.
+
+**Notes that pointed to the wrong record.** 622 records now say which record counts, or that none does. The review rejected 55 more new notes; they have been reworded and are being read again.
+
+**Found and not yet fixed.** The notes on those 55 records still point to a record that is not counted. Two counted records of $69,820.32 each may be one payment; their filings are being read. New quotes for 301 records are in review, and a sample found the same kinds of quote problem in other tables. 19 payments by network organisations appear to be missing from the record and go to review before any is added. Among them, as their filings show: $250,000 from Anthropic to the Democratic Governors Association (March 2026), and $750,000 each from Open Philanthropy Action Fund to Real Justice PAC (2019) and Floridians for a Fair Democracy (2018). 7 of the 19 ($14,250,000) match gifts already counted and may be the same money.
+
+<a id="3a709d2"></a>
+## 2026-12-01 00:39 UTC · [3a709d2](https://github.com/kevinnbass/anthropic-network-money-congress/commit/3a709d2)
+
 Rests on: two reviews that read every line applied here against the saved filings; an apply that stops if any member's count moves; the publish sequence of this release. The reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
 **More spending held twice, now counted once.** 29 more notices of outside spending ($1,379.49 in all) repeat a line of a later report that is counted, so they are kept for reference and not counted. For 12 of them, the filer's own report says so. No member's total changes.
