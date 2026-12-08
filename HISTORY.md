@@ -3,7 +3,18 @@
 These entries keep the account published with each release. Present-tense wording is relative to the dated entry. Some sentences cover more than one release. A note marks a claim that could be checked only in part or for which the dated record could not be recovered.
 
 <a id="latest"></a>
-## 2026-12-01 · this release
+## 2026-12-08 · this release
+
+Rests on: a read of both saved pages for every pair set aside here, in which six planted pairs that do not match had to be refused and were; an apply that reads back every changed role and compares every member's counts before and after; the publish sequence of this release. The read ran on Claude Opus. No person checked it.
+
+**Grants counted twice.** 95 recommendations on the Survival and Flourishing Fund's page that name Jaan Tallinn as funder are the same money as payments already counted from his own ledger, and are set aside ($27,790,000). For each, the ledger lists payments to the same recipient that add exactly to the recommended amount (172 ledger lines in all, which stay counted). Neither page says the two are the same money: it is inferred from the recipient and the exact sums. 7 more recommendations that looked like repeats ($1,831,000) were not confirmed and stay counted: for 5 the ledger's words name another project or recipient, and for 2 another set of payments fits as well.
+
+**Figures.** Figure 21's total for AI, technology, biosecurity and catastrophic-risk work is $916M (it was $931M), and its total for other causes is $453M (it was $466M). Its yearly bars for that work read $137M for 2023 (it was $141M) and $141M for 2024 (it was $150M). The grant panels of figure 14 and the counts of figure 22 change with them. No member's count changes.
+
+**Still counted, and not decided.** 218 recommendations with no payment record on file ($65.6M) stay counted until the author rules; before this release the figure was 313 ($93.3M), which included the 95.
+
+<a id="011a615"></a>
+## 2026-12-01 04:01 UTC · [011a615](https://github.com/kevinnbass/anthropic-network-money-congress/commit/011a615)
 
 Rests on: reviews that read the corrections applied here against the saved filings; an independent audit of the added records that count, whose own exact changes are applied as it wrote them; an apply that stops if any member's count moves; the publish sequence of this release. Reviews and audit ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
