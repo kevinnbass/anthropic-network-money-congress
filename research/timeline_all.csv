@@ -1,4 +1,4 @@
-# congress derived timeline_all.csv written by scripts/build_join.py 2026-12-08T17:33:39Z (PLAN.md §4): every dated row from every table, 2016-2026, one line per row; not a promoted table (TL holds the curated events); rebuilt in place
+# congress derived timeline_all.csv written by scripts/build_join.py 2026-12-17T20:04:35Z (PLAN.md §4): every dated row from every table, 2016-2026, one line per row; not a promoted table (TL holds the curated events); rebuilt in place
 row_id,table,conn_type,date,actor,counterparty,member_bioguide,money_type,hop,amount_usd,role,note_120
 HM19564,hard_money,1/2,2016,Luke Muehlhauser,,,,,,negative,query=https://api.open.fec.gov/v1/schedules/schedule_a/?contributor_name=Muehlhauser%2C+Luke&two_year_transaction_period
 HM19570,hard_money,1/2,2016,Luke Muehlhauser,,,,,,context,person=Luke Muehlhauser; en=EN209; source=api.open.fec.gov/v1/schedules/schedule_a/; exact_query=https://api.open.fec.go
@@ -39684,8 +39684,8 @@ MS7814,member_statements,11,2022-05-11,,,,,,,context,speaker=not_named_in_granul
 MS7816,member_statements,11,2022-05-11,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=AMODEI; venue=hearing; stance=names; packageId=CHRG-117hh
 MS7819,member_statements,11,2022-05-11,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=AMODEI; venue=hearing; stance=names; packageId=CHRG-117hh
 MS7828,member_statements,11,2022-05-11,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=AMODEI; venue=hearing; stance=names; packageId=CHRG-117hh
-MS8257,member_statements,11,2022-05-11,Bill Foster,RAND Corporation,F000454,,,,evidence,speaker=Chairman FOSTER; member_bioguide=not_extracted; entity=RAND; entity_as_printed=RAND; venue=hearing; stance=names
-MS8258,member_statements,11,2022-05-11,Bill Foster,CSET,F000454,,,,evidence,speaker=Chairman FOSTER; member_bioguide=not_extracted; entity=CSET; entity_as_printed=CSET; venue=hearing; stance=names
+MS8257,member_statements,11,2022-05-11,Bill Foster,RAND Corporation;CSET,F000454,,,,evidence,speaker=Chairman FOSTER; member_bioguide=not_extracted; entity=RAND; entity_as_printed=RAND; venue=hearing; stance=names
+MS8258,member_statements,11,2022-05-11,Bill Foster,CSET,F000454,,,,context,speaker=Chairman FOSTER; member_bioguide=not_extracted; entity=CSET; entity_as_printed=CSET; venue=hearing; stance=names
 MS8333,member_statements,11,2022-05-11,,CSET,,,,,context,speaker=not_named_in_granule; entity=CSET; entity_as_printed=CSET; venue=hearing; stance=names; packageId=CHRG-117shrg47
 MS9400,member_statements,11,2022-05-11,Andrew Lohn,CSET,,,,,evidence,"C189-S5. CHRG-117hhrg47494. Securing the Digital Commons: Open-Source Software Cybersecurity. Oral testimony, p. 50 carr"
 RD971,revolving_door,5,2022-05-11,Genevieve Fried,Office of Rep. KATHY CASTOR,C001066,,,,context,record=payroll_stint; person=Genevieve Fried; last=FRIED; first=GENEVIEVE; office=2022 HON. KATHY CASTOR; dates_as_print
@@ -40434,8 +40434,8 @@ MS4017,member_statements,11,2022-06-22,Anna Eshoo,,E000215,,,,context,speaker=Mr
 MS4018,member_statements,11,2022-06-22,David Cicilline,,C001084,,,,context,speaker=Mr. Cicilline; member_bioguide=C001084|David N. Cicilline|House-RI; entity=Amodei; entity_as_printed=Amodei; ven
 MS4019,member_statements,11,2022-06-22,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
 MS4020,member_statements,11,2022-06-22,Michael Burgess,,B001248,,,,context,speaker=Mr. BURGESS; member_bioguide=B001248|Michael C. Burgess|House-TX; entity=Amodei; entity_as_printed=Amodei; venue
-MS8247,member_statements,11,2022-06-22,Yvette D. Clarke,RAND Corporation,C001067,,,,evidence,speaker=Ms. CLARKE; member_bioguide=C001067|Yvette D. Clarke|House-NY; entity=RAND; entity_as_printed=RAND; venue=hearin
-MS8248,member_statements,11,2022-06-22,Yvette D. Clarke,CSET,C001067,,,,evidence,speaker=Ms. CLARKE; member_bioguide=C001067|Yvette D. Clarke|House-NY; entity=CSET; entity_as_printed=CSET; venue=hearin
+MS8247,member_statements,11,2022-06-22,Yvette D. Clarke,RAND Corporation;CSET,C001067,,,,evidence,speaker=Ms. CLARKE; member_bioguide=C001067|Yvette D. Clarke|House-NY; entity=RAND; entity_as_printed=RAND; venue=hearin
+MS8248,member_statements,11,2022-06-22,Yvette D. Clarke,CSET,C001067,,,,context,speaker=Ms. CLARKE; member_bioguide=C001067|Yvette D. Clarke|House-NY; entity=CSET; entity_as_printed=CSET; venue=hearin
 MS9401,member_statements,11,2022-06-22,Andrew Lohn,CSET,,,,,evidence,C189-S5. CHRG-117hhrg48856. Securing the Future: Harnessing the Potential of Emerging Technologies While Mitigating Secu
 GR1355,grants,6,2022-06-23,Jaan Tallinn,Association for the Advancement of Artificial Intelligence,,award,2,38000,evidence,Task A award; funder=Jaan Tallinn; via=FP-US; recipient_org=Association for the Advancement of Artificial Intelligence; 
 GR1356,grants,6,2022-06-23,Jaan Tallinn,Center for Innovative Governance Research,,award,2,261000,evidence,"Task A award; funder=Jaan Tallinn; via=FP-US; recipient_org=Center for Innovative Governance Research; amount=261,000; v"
@@ -50340,8 +50340,8 @@ MS270,member_statements,11,2023-07-12,Benjamin Zycher,S02,,,,,,source_row_id=W-3
 MS271,member_statements,11,2023-07-12,Dr. Biggs,S02,,,,,,source_row_id=W-4a9f0dc56f; seed; re-verify; source=[local copy: citations.csv]; source_sha256=8df1e4de62d401a6b6c118ea5
 MS3429,member_statements,11,2023-07-12,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
 MS3430,member_statements,11,2023-07-12,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
-MS7679,member_statements,11,2023-07-12,Nancy Mace,Anthropic,M000194,,,,evidence,speaker=Ms. Mace; member_bioguide=M000194|Nancy Mace|House-SC; entity=Anthropic; entity_as_printed=Anthropic; venue=hear
-MS7680,member_statements,11,2023-07-12,Nancy Mace,Dario Amodei,M000194,,,,evidence,speaker=Ms. Mace; member_bioguide=M000194|Nancy Mace|House-SC; entity=Amodei; entity_as_printed=Amodei; venue=hearing; s
+MS7679,member_statements,11,2023-07-12,Nancy Mace,Anthropic;Dario Amodei,M000194,,,,evidence,speaker=Ms. Mace; member_bioguide=M000194|Nancy Mace|House-SC; entity=Anthropic; entity_as_printed=Anthropic; venue=hear
+MS7680,member_statements,11,2023-07-12,Nancy Mace,Dario Amodei,M000194,,,,context,speaker=Ms. Mace; member_bioguide=M000194|Nancy Mace|House-SC; entity=Amodei; entity_as_printed=Amodei; venue=hearing; s
 MS8026,member_statements,11,2023-07-12,Roger F. Wicker,RAND Corporation,W000437,,,,context,speaker=Senator WICKER; member_bioguide=W000437|Roger F. Wicker|Senate-MS; entity=RAND; entity_as_printed=RAND; venue=he
 MS8371,member_statements,11,2023-07-12,committee report,,,,,,context,task=C; entity=Amodei; entity_as_printed=Amodei; packageId=CRPT-118hrpt141; granuleId=CRPT-118hrpt141; title=PROVIDING F
 MS9202,member_statements,11,2023-07-12,,,,,,,negative,packageId=CHRG-118hhrg54814; granuleId=CHRG-118hhrg54814; entity_named=Encode; query_pair=CHRG-encode; exact_query=colle
@@ -50755,6 +50755,16 @@ TV1231,travel,9,2023-08-07,"Stanford University, Good Ventures Foundation, and I
 TV1802,travel,9,2023-08-07,Institute for Progress,Andrew Wood Smith,B001305,travel,1,,evidence,read=vision; page_png=research/primary/C128b2-senate-gift-travel-vision-read/2023_9xJXp3NsIEaxIG5vCmbMw_p001.png; travel
 TV1808,travel,9,2023-08-07,Institute for Progress,Calli Shapiro,L000570,travel,1,,evidence,read=vision; page_png=research/primary/C128b2-senate-gift-travel-vision-read/2023_Wumo6834KE2MTDqFkYL1rQ_p001.png; trave
 TV1811,travel,9,2023-08-07,Institute for Progress,Katie Mertens,L000570,travel,1,,evidence,read=vision; page_png=research/primary/C128b2-senate-gift-travel-vision-read/2023_gwNPXvEb80eOiFGzatO4Mg_p001.png; trave
+TV2023,travel,9,2023-08-07,Institute for Progress,Hannah King,H001052,travel,1,,evidence,"DocID=500026725; the Clerk's index prints the sponsor as 'Institute for Progress' with 'Stanford University', the approv"
+TV2024,travel,9,2023-08-07,Institute for Progress,Deepa Patel,T000483,travel,1,,evidence,"DocID=500026776; the Clerk's index prints the sponsor as 'Institute for Progress' with 'Stanford University', the approv"
+TV2025,travel,9,2023-08-07,Institute for Progress,Blake Thelander,M001215,travel,1,,evidence,"DocID=500027034; amendment of 500026780, which is the same trip and is not entered twice; two days at personal expense; "
+TV2026,travel,9,2023-08-07,Institute for Progress,Molly Martin,G000558,travel,1,,evidence,"DocID=500026798; the Clerk's index prints the sponsor as 'Institute for Progress' with 'Stanford University', the approv"
+TV2027,travel,9,2023-08-07,Institute for Progress,Nimit Jindal,D000197,travel,1,,evidence,"DocID=500026800; the Clerk's index prints the sponsor as 'Institute for Progress' with 'Stanford University', the approv"
+TV2028,travel,9,2023-08-07,Institute for Progress,Andrew Murray,Y000064,travel,1,,evidence,"read=page image (no text layer), form RE-2 page 1, signed 9/5/23; saved=research/primary/C228-ifp-stanford-trips-2023/se"
+TV2029,travel,9,2023-08-07,Institute for Progress,Andrew Doris,C001070,travel,1,,evidence,"read=page image (no text layer), form RE-2 page 1, signed 8/22/23; saved=research/primary/C228-ifp-stanford-trips-2023/s"
+TV2030,travel,9,2023-08-07,Stanford Institute for Economic Policy Research; grantmaking organization: Good ,Beth Nelson,Y000064,travel,1,,evidence,"read=page image (no text layer), form RE-2 page 1, signed 8.17.23; saved=research/primary/C228-ifp-stanford-trips-2023/s"
+TV2031,travel,9,2023-08-07,Stanford Institute for Economic Policy Research; grantmaking organization: Good ,Jose Villalvazo,P000145,travel,1,,evidence,"The signed post-travel form (page 1) gives Aug. 7 to 10, 2023. Page 4 of the same file is a request of July 25, 2023 to "
+TV2032,travel,9,2023-08-07,Stanford Institute for Economic Policy Research; grantmaking organization: Good ,Claire Wengrod,H001046,travel,1,,evidence,"read=page image (no text layer), form RE-2 page 1, signed 8/24/2023; saved=research/primary/C228-ifp-stanford-trips-2023"
 TV551,travel,9,2023-08-07,"Aspen Institute, Inc., Bill & Melinda Gates Foundation",Lloyd Doggett,D000399,travel,1,,context,Task A record_kind=house_gift_travel_filing money_type=travel hop=1 DocID=500026911 filing_type=Original year=2023 trave
 TV552,travel,9,2023-08-07,"Aspen Institute, Inc., Bill & Melinda Gates Foundation",Lloyd Doggett,D000399,travel,1,,context,Task B record_kind=house_gift_travel_filing money_type=travel hop=1 DocID=500026911 filing_type=Original year=2023 trave
 TV553,travel,9,2023-08-07,"Aspen Institute, Inc., Bill & Melinda Gates Foundation",Lloyd Doggett,D000399,travel,1,,context,Task C approval_or_disclosure DocID=500026911 filing_type=Original ethics_approval_quote=clerk-gift-travel-filing; recor
@@ -51086,7 +51096,7 @@ MS277,member_statements,11,2023-09-12,Max Eden,S02,,,,,,source_row_id=W-583b0ae6
 MS3353,member_statements,11,2023-09-12,Michael T. McCaul,,M001157,,,,context,speaker=Mr. McCaul; member_bioguide=M001157|Michael T. McCaul|House-TX; entity=Amodei; entity_as_printed=Amodei; venue=c
 MS3354,member_statements,11,2023-09-12,Michael T. McCaul,,M001157,,,,context,speaker=Mr. McCaul; member_bioguide=M001157|Michael T. McCaul|House-TX; entity=Amodei; entity_as_printed=Amodei; venue=c
 MS3355,member_statements,11,2023-09-12,Michael T. McCaul,,M001157,,,,context,speaker=Mr. McCaul; member_bioguide=M001157|Michael T. McCaul|House-TX; entity=Amodei; entity_as_printed=Amodei; venue=c
-MS8121,member_statements,11,2023-09-12,Chair SMITH,RAND Corporation,,,,,evidence,speaker=Chair SMITH; member_bioguide=not_extracted; entity=RAND; entity_as_printed=RAND; venue=hearing; stance=names; pa
+MS8121,member_statements,11,2023-09-12,"David E. Sanger and Steven Lee Myers, New York Times",RAND Corporation,,,,,context,speaker=Chair SMITH; member_bioguide=not_extracted; entity=RAND; entity_as_printed=RAND; venue=hearing; stance=names; pa
 MS962,member_statements,11,2023-09-12,John W. Hickenlooper,Anthropic,H000273,,,,evidence,connection_type=11 found; member press release names ['Anthropic']. Public member in a public role. A statement is not a
 VN1183,vendors,10,2023-09-12,2023 HON. DONALD G. DAVIS,CITIBANK -CHATGPT SUBSCRIPTION,D000230,vendor,1,21.2,evidence,House SOD detail-grid office subscription line naming Anthropic/Claude/OpenAI/ChatGPT as filed. Payer/payee/amount/purpo
 FG1154,federal_money,7,2023-09-13,Department of Homeland Security,THE RAND CORPORATION,,federal_award,1,2898528.55,evidence,n_transactions=3; last_action_date=2024-09-12; award_type=DELIVERY ORDER; lake=lake.usaspending_contracts_2023|lake.usas
@@ -53974,7 +53984,7 @@ MS7673,member_statements,11,2024-02-06,Chairman Collins,Anthropic,,,,,context,ci
 MS7674,member_statements,11,2024-02-06,Jay Obernolte,Anthropic,O000019,,,,evidence,speaker=Mr. Obernolte; member_bioguide=O000019|Jay Obernolte|House-CA; entity=Anthropic; entity_as_printed=Anthropic; ve
 MS7675,member_statements,11,2024-02-06,Valerie P. Foushee,Anthropic,F000477,,,,evidence,speaker=Mrs. Foushee; member_bioguide=F000477|Valerie P. Foushee|House-NC; entity=Anthropic; entity_as_printed=Anthropic
 MS7676,member_statements,11,2024-02-06,Ms. Lee,Anthropic,,,,,context,speaker=Ms. Lee; member_bioguide=unbound; two_or_more_roster_candidates=L000597|Laurel M. Lee;L000590|Susie Lee;L000602|
-MS7677,member_statements,11,2024-02-06,Anna Eshoo,Anthropic,E000215,,,,evidence,speaker=Ms. Eshoo; member_bioguide=E000215|Anna Eshoo|House-CA; entity=Anthropic; entity_as_printed=anthropic; venue=hea
+MS7677,member_statements,11,2024-02-06,Anna Eshoo,,E000215,,,,context,speaker=Ms. Eshoo; member_bioguide=E000215|Anna Eshoo|House-CA; entity=Anthropic; entity_as_printed=anthropic; venue=hea
 MS7678,member_statements,11,2024-02-06,Katherine M. Clark,Anthropic,C001101,,,,context,speaker=Mr. Clark; member_bioguide=not_in_roster; C34_witness_not_member; do not bind a non-member witness to the roster
 SP13415,super_pac_c4,3a/3b,2024-02-06,,,,,,,context,sub_id=4032120241885449151; amount_usd=100000.0; expenditure_date=2024-02-06; dissemination_date=2024-02-06; support_opp
 SP17336,super_pac_c4,3a/3b,2024-02-06,MOVEON.ORG POLITICAL ACTION,"PILIP, MAZI MELESA",,independent_expenditure,2,48.00,evidence,sub_id=4031520241885103177; amount_usd=48.0; expenditure_date=2024-02-06; dissemination_date=2024-02-06; support_oppose=
@@ -68623,7 +68633,7 @@ MS2573,member_statements,11,2024-11-19,Mr. Grijalva,,,,,,context,"speaker=Mr. Gr
 MS2574,member_statements,11,2024-11-19,Melanie A. Stansbury,,S001218,,,,context,speaker=Ms. STANSBURY; member_bioguide=S001218|Melanie A. Stansbury|House-NM; entity=Amodei; entity_as_printed=Amodei; v
 MS2575,member_statements,11,2024-11-19,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
 MS2576,member_statements,11,2024-11-19,Brittany Pettersen,,P000620,,,,context,speaker=Ms. PETTERSEN; member_bioguide=P000620|Brittany Pettersen|House-CO; entity=Amodei; entity_as_printed=Amodei; ven
-MS7652,member_statements,11,2024-11-19,John Hickenlooper,Anthropic,,,,,evidence,speaker=not_named_in_granule; entity=Anthropic; entity_as_printed=Anthropic; venue=hearing; stance=names; packageId=CHRG
+MS7652,member_statements,11,2024-11-19,John Hickenlooper,Anthropic,H000273,,,,evidence,speaker=not_named_in_granule; entity=Anthropic; entity_as_printed=Anthropic; venue=hearing; stance=names; packageId=CHRG
 MS964,member_statements,11,2024-11-19,John W. Hickenlooper,Anthropic,H000273,,,,evidence,connection_type=11 found; member press release names ['Anthropic']. Public member in a public role. A statement is not a
 SP3120,super_pac_c4,3a/3b,2024-11-19,HOUSE MAJORITY PAC,"VINDMAN, YEVGENY",V000138,independent_expenditure,2,7534.18,evidence,"amount_usd=7534.18; support_oppose=S (support); candidate_id=H4VA07234; candidate_name=VINDMAN, YEVGENY; member_bioguide"
 VN2860,vendors,10,2024-11-19,AB PAC,OPENAI,,vendor,1,37.65,evidence,FEC Schedule B payer=C00492140 (committee_type=V) payee=OPENAI amount=37.65 purpose=SOFTWARE date=2024-11-19. server-sid
@@ -69883,7 +69893,7 @@ MS2515,member_statements,11,2025-02-05,,,,,,,context,speaker=not_named_in_granul
 MS300,member_statements,11,2025-02-05,Dr. Preston Cooper,S02,,,,,,source_row_id=W-694c5355a4; seed; re-verify; source=[local copy: citations.csv]; source_sha256=8df1e4de62d401a6b6c118ea5
 MS301,member_statements,11,2025-02-05,Preston Cooper,S02,,,,,,source_row_id=W-f8a49cbefd; seed; re-verify; source=[local copy: citations.csv]; source_sha256=8df1e4de62d401a6b6c118ea5
 MS765,member_statements,11,2025-02-05,,,,,,,context,term='Public First'; collection=CREC; granuleId=CREC-2025-02-05-pt1-PgS635-2; speaker=not_named_in_window; venue=Congres
-MS8023,member_statements,11,2025-02-05,Mr. HIGGINS,RAND Corporation,,,,,evidence,speaker=Mr. HIGGINS; member_bioguide=unbound; two_or_more_roster_candidates=H001077|Clay Higgins;H001038|Brian Higgins; 
+MS8023,member_statements,11,2025-02-05,Mr. HIGGINS,RAND Corporation,H001077,,,,evidence,speaker=Mr. HIGGINS; member_bioguide=unbound; two_or_more_roster_candidates=H001077|Clay Higgins;H001038|Brian Higgins; 
 MS825,member_statements,11,2025-02-05,,,,,,,context,verbatim window of punctuation-split public/first in CREC-2025-02-05-pt1-PgS635-2; HOMONYM unbound: govinfo quoted-phras
 MS885,member_statements,11,2025-02-05,,,,,,,context,stance=mention_only_in_quoted_text; term='Public First'; HOMONYM unbound: govinfo quoted-phrase search matched punctuati
 TV2002,travel,9,2025-02-05,"House Science, Space, and Technology",Mr. Samuel Hammond,,,1,,evidence,lake=lake.congress_committee_meeting_witnesses+lake.congress_committee_meetings; lake_key=119/house/117852/Mr. Samuel Ha
@@ -69897,7 +69907,7 @@ LC1969,lobbyist_contributions,4b,2025-02-06,PATRICK COSTELLO,150 PAC,,hard_money
 LC6929,lobbyist_contributions,4b,2025-02-06,JENNIFER B YOUNG,GUTHRIE FOR CONGRESS,,hard_money,2,5000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8318,lobbyist_contributions,4b,2025-02-06,MJ KENNY,JEFF MERKLEY FOR OREGON,M001176,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8741,lobbyist_contributions,4b,2025-02-06,PATRICK COSTELLO,150 PAC,,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
-MS2000,member_statements,11,2025-02-06,Mr. KILEY of California,Anthropic,,,,,evidence,speaker=Mr. KILEY of California; member_bioguide=K000401|Kevin Kiley|House-CA; entity=Anthropic; entity_as_printed=Anthr
+MS2000,member_statements,11,2025-02-06,Mr. KILEY of California,Anthropic,,,,,context,speaker=Mr. KILEY of California; member_bioguide=K000401|Kevin Kiley|House-CA; entity=Anthropic; entity_as_printed=Anthr
 MS2001,member_statements,11,2025-02-06,Mr. KILEY of California,Dario Amodei,,,,,context,speaker=Mr. KILEY of California; member_bioguide=K000401|Kevin Kiley|House-CA; entity=Amodei; entity_as_printed=Amodei; 
 MS2511,member_statements,11,2025-02-06,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
 MS2512,member_statements,11,2025-02-06,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
@@ -70001,7 +70011,6 @@ LC2173,lobbyist_contributions,4b,2025-02-12,ANDY KEISER,NRCC,,hard_money,2,250.0
 LC4338,lobbyist_contributions,4b,2025-02-12,ANDY KEISER,NRCC,,hard_money,2,250.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC7313,lobbyist_contributions,4b,2025-02-12,LESLIE ZELENKO,CONGRESSIONAL PROGRESSIVE CAUCUS PAC,,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 MS115,member_statements,11,2025-02-12,ROBERT B. ADERHOLT,S02,,,,,,source_row_id=C-5a9f848227; seed; re-verify; source=[local copy: citations.csv]; source_sha256=8df1e4de62d401a6b6c118ea5
-MS1809,member_statements,11,2025-02-12,Bernard Sanders,Anthropic;Dario Amodei;RAND,S000033,,,,evidence,Task A speaker=sanders.senate.gov; venue=member site/committee press; entity_named=Anthropic;Dario Amodei;RAND; stance=w
 MS2500,member_statements,11,2025-02-12,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
 MS2501,member_statements,11,2025-02-12,Sara Jacobs,,J000305,,,,context,speaker=Ms. JACOBS; member_bioguide=J000305|Sara Jacobs|House-CA; entity=Amodei; entity_as_printed=Amodei; venue=congres
 MS2502,member_statements,11,2025-02-12,Russell Fry,,F000478,,,,context,speaker=Mr. FRY; member_bioguide=F000478|Russell Fry|House-SC; entity=Amodei; entity_as_printed=Amodei; venue=congressio
@@ -70485,7 +70494,6 @@ LB1822,lobbying,4a,2025-03-12,"AQUIA GROUP, LLC",,,,,,context,"Task D per-lobbyi
 LB183,lobbying,4a,2025-03-12,"AQUIA GROUP, LLC",,,,,,evidence,Lobbyist own LD-203 while registered for Anthropic. C13 covered-position name=AUSTIN AGRELLA; LDA lobbyist=AUSTIN  AGREL
 LC2176,lobbyist_contributions,4b,2025-03-12,ANDY KEISER,NRCC,,hard_money,2,250.00,context,hop=2. The registrant's client did not direct the lobbyist's own contribution. A contribution is not a vote. An independ
 LC4341,lobbyist_contributions,4b,2025-03-12,ANDY KEISER,NRCC,,hard_money,2,250.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
-MS1787,member_statements,11,2025-03-12,Elizabeth Warren,Anthropic,W000817,,,,evidence,Task A speaker=warren.senate.gov; venue=member site/committee press; entity_named=Anthropic; stance=names; cse_query=sit
 VN1045,vendors,10,2025-03-12,FISCAL YEAR 2025 CHIEF ADMIN OFCR OF THE HOUSE,CITI PCARD-OPENAI  CHATGPT SUBSCR,,vendor,1,20,evidence,House SOD detail-grid office subscription line naming Anthropic/Claude/OpenAI/ChatGPT as filed. Payer/payee/amount/purpo
 VN1065,vendors,10,2025-03-12,2025 HON. DONALD S. BEYER  JR.,CITIBANK -OPENAI  CHATGPT SUBSCR,B001292,vendor,1,20,evidence,House SOD detail-grid office subscription line naming Anthropic/Claude/OpenAI/ChatGPT as filed. Payer/payee/amount/purpo
 VN1132,vendors,10,2025-03-12,2025 HON. ANDREA SALINAS,CITIBANK -OPENAI  CHATGPT SUBSCR,S001226,vendor,1,21.2,evidence,House SOD detail-grid office subscription line naming Anthropic/Claude/OpenAI/ChatGPT as filed. Payer/payee/amount/purpo
@@ -71371,10 +71379,12 @@ LC0400,lobbyist_contributions,4b,2025-04-07,ED PAGANO,TROY CARTER FOR CONGRESS,C
 LC0710,lobbyist_contributions,4b,2025-04-07,STONEY BURKE,COTTON MAJORITY,C001095,hard_money,2,1000.00,evidence,hop=2. The registrant's client did not direct the lobbyist's own contribution. A contribution is not a vote. An independ
 LC6019,lobbyist_contributions,4b,2025-04-07,ED PAGANO,TROY CARTER FOR CONGRESS,,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC9713,lobbyist_contributions,4b,2025-04-07,STONEY BURKE,COTTON MAJORITY,,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
+MS1787,member_statements,11,2025-04-07,Elizabeth Warren,Anthropic,W000817,,,,evidence,Task A speaker=warren.senate.gov; venue=member site/committee press; entity_named=Anthropic; stance=names; cse_query=sit
 MS2426,member_statements,11,2025-04-07,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
 MS2427,member_statements,11,2025-04-07,Mike Bost,,B001295,,,,context,speaker=Mr. Bost; member_bioguide=B001295|Mike Bost|House-IL; entity=Amodei; entity_as_printed=Amodei; venue=congression
 MS2428,member_statements,11,2025-04-07,Mike Bost,,B001295,,,,context,speaker=Mr. Bost; member_bioguide=B001295|Mike Bost|House-IL; entity=Amodei; entity_as_printed=Amodei; venue=congression
 MS9433,member_statements,11,2025-04-07,Ron Wyden,Anthropic,W000779,,,,evidence,With Sen. Warren he asks Dario Amodei and Google’s CEO about the terms of their partnership.; proposed_role=evidence; me
+MS9441,member_statements,11,2025-04-07,Ron Wyden,Anthropic,W000779,,,,evidence,"The letter names Anthropic in its own text on page 3: 'For example, Anthropic used Google’s proprietary Tensor Processin"
 VN107,vendors,10,2025-04-07,HON. DONALD S. BEYER JR.,CITIBANK -OPENAI CHATGPT SUBSCR,B001292,vendor,1,21.20,context,type=10; held_citation lane=research/grok-out/C30-vendor-relationships.csv#158; overlapping held id names this office. P
 VN261,vendors,10,2025-04-07,2025 HON. DONALD S. BEYER  JR.,CITIBANK -OPENAI  CHATGPT SUBSCR,B001292,vendor,1,21.2,evidence,House SOD detail-grid office subscription line naming Anthropic/Claude/OpenAI/ChatGPT as filed. Payer/payee/amount/purpo
 HM7101,hard_money,4b,2025-04-08,ANDY KEISER,NRSC,,hard_money,2,1250.00,context,"LD-203 contribution item; hop=2; lobbyist=ANDY KEISER; registrant=NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC); a"
@@ -72274,7 +72284,6 @@ VN9367,vendors,10,2025-05-22,FOUSHEE FOR CONGRESS,INTUIT,F000477,vendor,1,99,con
 LC0540,lobbyist_contributions,4b,2025-05-23,SCOTT WEATHERS,MANNY RUTINEL FOR CONGRESS,,hard_money,2,500.00,evidence,hop=2. The registrant's client did not direct the lobbyist's own contribution. A contribution is not a vote. An independ
 LC3197,lobbyist_contributions,4b,2025-05-23,,,,,,,context,hop=2; the registrant's client did not direct the lobbyist's own contribution. A contribution is not a vote. An independ
 LC9660,lobbyist_contributions,4b,2025-05-23,SCOTT WEATHERS,MANNY RUTINEL FOR CONGRESS,,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
-MS1784,member_statements,11,2025-05-23,Elizabeth Warren,Anthropic,W000817,,,,evidence,Task A speaker=warren.senate.gov; venue=member site/committee press; entity_named=Anthropic; stance=names; cse_query=sit
 TV088,travel,9,2025-05-23,"Aspen Institute, Inc., and Center for Responsible Innovation",Ted Lieu,L000582,travel,1,,evidence,type=9 privately funded travel. Held cite lane=C33-privately-funded-travel-and-gifts.csv#811 DocID=500031250. Not re-fet
 TV1238,travel,9,2025-05-23,"Aspen Institute, Inc., and Center for Responsible Innovation",Ted Lieu,L000582,,,,context,Task A itinerary speaker record_kind=itinerary_speaker money_type=travel hop=1 DocID=500031250 speaker=Jack Clark speake
 TV1239,travel,9,2025-05-23,"Aspen Institute, Inc., and Center for Responsible Innovation",Ted Lieu,L000582,,,,context,Task B itinerary event/speaker record_kind=itinerary_speaker money_type=travel hop=1 DocID=500031250 speaker=Jack Clark 
@@ -72558,8 +72567,8 @@ MS2347,member_statements,11,2025-06-05,Ms. VELAZQUEZ,,,,,,context,speaker=Ms. VE
 MS2348,member_statements,11,2025-06-05,Mr. Cisneros,,,,,,context,speaker=Mr. Cisneros; member_bioguide=not_in_roster; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record
 MS2349,member_statements,11,2025-06-05,Ms. VELAZQUEZ,,,,,,context,speaker=Ms. VELAZQUEZ; member_bioguide=not_in_roster; entity=Amodei; entity_as_printed=Amodei; venue=congressional_recor
 MS7643,member_statements,11,2025-06-05,Scott Perry,Anthropic,P000605,,,,evidence,speaker=Mr. Perry; member_bioguide=P000605|Scott Perry|House-PA; entity=Anthropic; entity_as_printed=Anthropic; venue=he
-MS7644,member_statements,11,2025-06-05,Elijah Crane,Anthropic,C001132,,,,evidence,speaker=Mr. Crane; member_bioguide=C001132|Elijah Crane|House-AZ; entity=Anthropic; entity_as_printed=Anthropic; venue=h
-MS7645,member_statements,11,2025-06-05,Elijah Crane,Dario Amodei,C001132,,,,evidence,speaker=Mr. Crane; member_bioguide=C001132|Elijah Crane|House-AZ; entity=Amodei; entity_as_printed=Amodei; venue=hearing
+MS7644,member_statements,11,2025-06-05,Elijah Crane,Anthropic;Dario Amodei,C001132,,,,evidence,speaker=Mr. Crane; member_bioguide=C001132|Elijah Crane|House-AZ; entity=Anthropic; entity_as_printed=Anthropic; venue=h
+MS7645,member_statements,11,2025-06-05,Elijah Crane,Dario Amodei,C001132,,,,context,speaker=Mr. Crane; member_bioguide=C001132|Elijah Crane|House-AZ; entity=Amodei; entity_as_printed=Amodei; venue=hearing
 MS7646,member_statements,11,2025-06-05,Beth Van Duyne,Anthropic,V000134,,,,context,speaker=Chairwoman VAN DUYNE; member_bioguide=not_extracted; entity=Anthropic; entity_as_printed=anthropic; venue=hearin
 MS7686,member_statements,11,2025-06-05,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=AMODEI; venue=hearing; stance=names; packageId=CHRG-119hh
 MS8003,member_statements,11,2025-06-05,,,,,,,context,speaker=not_named_in_granule; entity=RAND; entity_as_printed=RAND; venue=hearing; stance=names; packageId=CHRG-119shrg60
@@ -75238,7 +75247,7 @@ LC4876,lobbyist_contributions,4b,2025-09-05,BRIAN BALLARD,FEELY FOR CONGRESS,,ha
 LC4879,lobbyist_contributions,4b,2025-09-05,BRIAN BALLARD,FEELY FOR CONGRESS,,hard_money,2,3500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC5428,lobbyist_contributions,4b,2025-09-05,CHRISTOPHER C COX,NRSC,,hard_money,2,1291.32,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8719,lobbyist_contributions,4b,2025-09-05,PATRICK CLIFTON,TEAM HAGERTY,H000601,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
-MS1204,member_statements,11,2025-09-05,Rob Bonta,Anthropic,,,,,evidence,connection_type=11. POINTER NY Assembly RAISE A06453 memorandum names Anthropic among labs tested. official_key=Rob Bont
+MS1204,member_statements,11,2025-09-05,Rob Bonta,Anthropic,,,,,context,connection_type=11. POINTER NY Assembly RAISE A06453 memorandum names Anthropic among labs tested. official_key=Rob Bont
 MS1774,member_statements,11,2025-09-05,Sam T. Liccardo,Anthropic,L000607,,,,context,Task A speaker=Innovation; venue=member site/committee press; entity_named=Anthropic; stance=calls_for_action; cse_query
 MS629,member_statements,11,2025-09-05,Rob Bonta,Anthropic PBC,,,,,evidence,"official_key=Rob Bonta, Attorney General of California; Kathleen Jennings, Attorney General of Delaware. term=Anthropic."
 HM13954,hard_money,1/2,2025-09-06,"GARG, KUMAR",MOLDER FOR CONGRESS,,conduit_earmark,1,100.00,evidence,"sub_id=4042220261444033897; amount=100.0; date=2025-09-06; contributor_name=GARG, KUMAR; contributor_employer=SCHMIDT FU"
@@ -75361,6 +75370,7 @@ LC1896,lobbyist_contributions,4b,2025-09-10,MJ KENNY,NIKKI FOR CONGRESS,B001315,
 LC6035,lobbyist_contributions,4b,2025-09-10,ED PAGANO,BECCA BALINT FOR VERMONT,,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8201,lobbyist_contributions,4b,2025-09-10,MICHAEL MILLER,SALAZAR FOR CONGRESS,,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8330,lobbyist_contributions,4b,2025-09-10,MJ KENNY,NIKKI FOR CONGRESS,,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
+MS1784,member_statements,11,2025-09-10,Elizabeth Warren,Anthropic,W000817,,,,evidence,Task A speaker=warren.senate.gov; venue=member site/committee press; entity_named=Anthropic; stance=names; cse_query=sit
 MS7968,member_statements,11,2025-09-10,,,,,,,context,speaker=not_named_in_granule; entity=RAND; entity_as_printed=RAND; venue=hearing; stance=names; packageId=CHRG-119shrg61
 MS9177,member_statements,11,2025-09-10,,,,,,,negative,packageId=CHRG-119shrg61658; granuleId=CHRG-119shrg61658; entity_named=Encode; query_pair=CHRG-encode; exact_query=colle
 SG324,state_government,12,2025-09-10,"LEWENSTEIN, JOEL",ActBlue California,,state_contribution,1,79,evidence,"Power Search (SOS/MapLight) POST https://powersearch.sos.ca.gov/advanced.php contributor='Anthropic'. date=Sep 10, 2025 "
@@ -76353,6 +76363,7 @@ LC5652,lobbyist_contributions,4b,2025-10-06,DOUG SCHWARTZ,HUSTED FOR SENATE,H001
 LC6041,lobbyist_contributions,4b,2025-10-06,ED PAGANO,KAINE FOR VIRGINIA,,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC6605,lobbyist_contributions,4b,2025-10-06,JED NICHOLAS BHUTA,SERVING OUR COUNTRY PAC,C001112,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 PD175,member_disclosures,8,2025-10-06,"Hickenlooper, John W",,H000273,,,,evidence,connection_type=8 Senate eFD PTR listing copied from C31 primary listings/row-ptr-8a808088-5410-434a-a082-cf86637ba3d7.j
+MS1809,member_statements,11,2025-10-06,"Senate Committee on Health, Education, Labor, and Pensions, Minority Staff",Anthropic;Dario Amodei;RAND,,,,,evidence,Task A speaker=sanders.senate.gov; venue=member site/committee press; entity_named=Anthropic;Dario Amodei;RAND; stance=w
 MS1878,member_statements,11,2025-10-06,Bernard Sanders,Anthropic,S000033,,,,evidence,Task C speaker=Sen. Bernie Sanders; speaker_role=Senator; member_bioguide=S000033; venue=member site; entity_named=Anthr
 MS2240,member_statements,11,2025-10-06,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
 VN1623,vendors,10,2025-10-06,2025 HON. VERN BUCHANAN,CITIBANK -OPENAI  CHATGPT SUBSCR,B001260,vendor,1,21.2,evidence,House SOD detail-grid office subscription line naming Anthropic/Claude/OpenAI/ChatGPT as filed. Payer/payee/amount/purpo
@@ -80030,7 +80041,7 @@ MS431,member_statements,11,2025-12-17,Rep. Andy Ogles,Anthropic,O000175,,,,conte
 MS432,member_statements,11,2025-12-17,Rep. Andy Ogles,Anthropic,O000175,,,,context,Task C stance=names grounded only in quoted text (no motive asserted); entity_named=Anthropic; identity=official_listing
 MS7635,member_statements,11,2025-12-17,,Anthropic,,,,,context,speaker=not_named_in_granule; entity=Anthropic; entity_as_printed=Anthropic; venue=hearing; stance=names; packageId=CHRG
 MS7636,member_statements,11,2025-12-17,Josh Brecheen,Anthropic,B001317,,,,evidence,speaker=Mr. BRECHEEN; member_bioguide=B001317|Josh Brecheen|House-OK; entity=Anthropic; entity_as_printed=Anthropic; ven
-MS7637,member_statements,11,2025-12-17,Andrew Ogles,Anthropic,O000175,,,,evidence,speaker=Mr. OGLES; member_bioguide=O000175|Andrew Ogles|House-TN; entity=Anthropic; entity_as_printed=Anthropic; venue=h
+MS7637,member_statements,11,2025-12-17,Bennie G. Thompson,Anthropic,T000193,,,,evidence,speaker=Mr. OGLES; member_bioguide=O000175|Andrew Ogles|House-TN; entity=Anthropic; entity_as_printed=Anthropic; venue=h
 MS7638,member_statements,11,2025-12-17,Mr. GRAHAM,Anthropic,,,,,evidence,speaker=Mr. GRAHAM; member_bioguide=unbound; two_or_more_roster_candidates=G000359|Lindsey Graham;G000575|Gwen Graham; b
 MS7639,member_statements,11,2025-12-17,Mr. HANSEN,Anthropic,,,,,evidence,speaker=Mr. HANSEN; member_bioguide=not_in_roster; entity=Anthropic; entity_as_printed=Anthropic; venue=hearing; stance=
 MS7640,member_statements,11,2025-12-17,Seth Magaziner,Anthropic,M001223,,,,evidence,speaker=Mr. MAGAZINER; member_bioguide=M001223|Seth Magaziner|House-RI; entity=Anthropic; entity_as_printed=Anthropic; v
@@ -81701,7 +81712,7 @@ LC2756,lobbyist_contributions,4b,2026-01-21,PAMELA SMITH,MODERATE DEMOCRATS PAC,
 LC3036,lobbyist_contributions,4b,2026-01-21,JED NICHOLAS BHUTA,LINDA SANCHEZ FOR CONGRESS,S001156,hard_money,2,1000.00,evidence,hop=2. The registrant's client did not direct the lobbyist's own contribution. A contribution is not a vote. An independ
 LC6609,lobbyist_contributions,4b,2026-01-21,JED NICHOLAS BHUTA,LINDA SANCHEZ FOR CONGRESS,,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8685,lobbyist_contributions,4b,2026-01-21,PAMELA SMITH,CATHERINE CORTEZ MASTO FOR SENATE,,hard_money,2,2000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
-MS1789,member_statements,11,2026-01-21,Jamie Raskin,Anthropic,,,,,evidence,Task A speaker=Ranking Member Raskin’s Opening Statement at Subcommittee Hearing on Trump’s Disregard for America’s Cybe
+MS1789,member_statements,11,2026-01-21,Jamie Raskin,Anthropic,R000606,,,,evidence,Task A speaker=Ranking Member Raskin’s Opening Statement at Subcommittee Hearing on Trump’s Disregard for America’s Cybe
 MS7641,member_statements,11,2026-01-21,Jamie Raskin,Anthropic,R000606,,,,evidence,speaker=Mr. RASKIN; member_bioguide=R000606|Jamie Raskin|House-MD; entity=Anthropic; entity_as_printed=Anthropic; venue=
 SP54772,super_pac_c4,3a/3b,2026-01-21,SENATE CONSERVATIVES FUND,"HAWLEY, JOSHUA DAVID",H001089,independent_expenditure,2,1.25,evidence,"closes=super_pac_c4#SP7402; sub_id=4022420261312368077; committee_id=C00448696; candidate_id=S8MO00160; name=HAWLEY, JOS"
 SP56042,super_pac_c4,3a/3b,2026-01-21,VoteVets,"VINDMAN, YEVGENY 'EUGENE'",V000138,independent_expenditure,2,40000.00,evidence,source_file=research/refresh-20261126-c/primary/20261126T090419Z-1934883.fec; sha256=9de99611450fb96c5c01ab86d3499863b70
@@ -82080,7 +82091,6 @@ LC2759,lobbyist_contributions,4b,2026-01-28,PAMELA SMITH,"FISH, FAMILY, FREEDOM 
 LC7324,lobbyist_contributions,4b,2026-01-28,LESLIE ZELENKO,PEOPLE'S VOICE PAC,B001230,hard_money,2,2000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8688,lobbyist_contributions,4b,2026-01-28,PAMELA SMITH,"FISH, FAMILY, FREEDOM PAC",,hard_money,2,1500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 MS1064,member_statements,11,2026-01-28,,,,,,,negative,connection_type=11. none found as a body quote naming this member AND a network entity as of 2026-09-16: exact query=GET
-MS1823,member_statements,11,2026-01-28,Max Fenkell,Anthropic,,,,,evidence,Task A speaker=homeland.house.gov; venue=member site/committee press; entity_named=Anthropic; stance=warns; cse_query=si
 MS7626,member_statements,11,2026-01-28,Lisa Blunt Rochester,Anthropic,B001303,,,,evidence,speaker=Senator CANTWELL; member_bioguide=C000127|Maria Cantwell|Senate-WA; entity=Anthropic; entity_as_printed=Anthropi
 SG020,state_government,12,2026-01-28,James McClave,Friends for Kathy Hochul,,state_contribution,1,18000,evidence,Task B state contribution. payer=James McClave payee='Friends for Kathy Hochul' filer_id=16851 date=2026-01-28 amount_us
 SP54771,super_pac_c4,3a/3b,2026-01-28,SENATE CONSERVATIVES FUND,"HAWLEY, JOSHUA DAVID",H001089,independent_expenditure,2,3.50,evidence,"closes=super_pac_c4#SP7402; sub_id=4022420261312368083; committee_id=C00448696; candidate_id=S8MO00160; name=HAWLEY, JOS"
@@ -83865,9 +83875,10 @@ LC9643,lobbyist_contributions,4b,2026-02-25,SARAH (BEATTY) ROGERS,ANDREW GARBARI
 PD592,member_disclosures,8,2026-02-25,Hon. Scott H. Peters,,P000608,,,,context,DocID=20034010; filer=Hon. Scott H. Peters; clerk_last=Peters; clerk_first=Scott H.; StateDst=CA50; FilingType=P; kind=P
 MS137,member_statements,11,2026-02-25,,S02,,,,,,source_row_id=C-e9be52a33a; seed; re-verify; source=[local copy: citations.csv]; source_sha256=8df1e4de62d401a6b6c118ea5
 MS138,member_statements,11,2026-02-25,,S02,,,,,,source_row_id=C-f4693e1a90; seed; re-verify; source=[local copy: citations.csv]; source_sha256=8df1e4de62d401a6b6c118ea5
-MS1764,member_statements,11,2026-02-25,Elizabeth Warren and Andy Kim,Anthropic;Dario Amodei,,,,,evidence,"Task A speaker=Warren, Kim Statement on Reports Secretary Hegseth May Use DPA to Force American Company to Remove Guardr"
+MS1764,member_statements,11,2026-02-25,Elizabeth Warren,Anthropic;Dario Amodei,W000817,,,,evidence,"Task A speaker=Warren, Kim Statement on Reports Secretary Hegseth May Use DPA to Force American Company to Remove Guardr"
 MS8345,member_statements,11,2026-02-25,committee report,,,,,,context,task=C; entity=Amodei; entity_as_printed=Amodei; packageId=CRPT-119hrpt522; granuleId=CRPT-119hrpt522; title=PROTECTING 
 MS8530,member_statements,11,2026-02-25,,,,,,,context,task=C; entity=Amodei; entity_as_printed=Amodei; packageId=BILLS-119hr1181rh; granuleId=BILLS-119hr1181rh; title=Protect
+MS9440,member_statements,11,2026-02-25,Andy Kim,Anthropic;Dario Amodei,K000394,,,,evidence,"second signer of the joint statement held as MS1764 (Elizabeth Warren and Andy Kim); one row per member, the same page a"
 SP12360,super_pac_c4,3a/3b,2026-02-25,,,,,,,context,sub_id=4042820261483886225; amount_usd=20500.0; expenditure_date=2026-02-25; dissemination_date=2026-02-26; support_oppo
 SP12361,super_pac_c4,3a/3b,2026-02-25,,,,,,,context,sub_id=4042820261483886224; amount_usd=129426.0; expenditure_date=2026-02-25; dissemination_date=2026-02-26; support_opp
 SP188,super_pac_c4,3a/3b,2026-02-25,JOBS AND DEMOCRACY PAC,"ALLRED, COLIN",A000376,independent_expenditure,2,20500.00,evidence,"amount_usd=20500.0; support_oppose=S (support); candidate_id=H6TX33082; candidate_name=ALLRED, COLIN; member_bioguide=no"
@@ -85151,6 +85162,7 @@ LC2520,lobbyist_contributions,4b,2026-03-17,ELIZABETH T MURRAY,MIKE THOMPSON FOR
 LC3238,lobbyist_contributions,4b,2026-03-17,ADAM HECHAVARRIA,HUSTED FOR SENATE,H001104,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC6197,lobbyist_contributions,4b,2026-03-17,ELIZABETH T MURRAY,MIKE THOMPSON FOR CONGRESS,T000460,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC7328,lobbyist_contributions,4b,2026-03-17,LESLIE ZELENKO,DEMOCRATIC CONGRESSIONAL CAMPAIGN COMMITTEE,,hard_money,2,1250.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
+MS1823,member_statements,11,2026-03-17,Michael Robbins,Anthropic,,,,,evidence,Task A speaker=homeland.house.gov; venue=member site/committee press; entity_named=Anthropic; stance=warns; cse_query=si
 MS7631,member_statements,11,2026-03-17,Vince Fong,Anthropic,F000480,,,,evidence,speaker=Mr. FONG; member_bioguide=F000480|Vince Fong|House-CA; entity=Anthropic; entity_as_printed=Anthropic; venue=hear
 TL429,timeline,TL,2026-03-17,Jay Obernolte,H.R. 7968 Small AI Innovators Empowerment Act cosponsored by Jay Obernolte; pack,,,,,evidence,AI bill cosponsored (not a §1.3 money type); bill_id=H.R. 7968; title=Small AI Innovators Empowerment Act; final_class=O
 TV2022,travel,9,2026-03-17,House Appropriations Subcommittee on Legislative Branch,Mr. Dan Lips,,,1,,evidence,lake=lake.congress_committee_meeting_witnesses+lake.congress_committee_meetings; lake_key=119/house/119053/Mr. Dan Lips;
@@ -85603,7 +85615,7 @@ MS1998,member_statements,11,2026-03-24,Bernie Sanders,Dario Amodei,,,,,context,s
 MS1999,member_statements,11,2026-03-24,,Anthropic,,,,,context,speaker=not_named_in_granule; entity=Anthropic; entity_as_printed=Anthropic; venue=congressional_record; stance=names; p
 MS2122,member_statements,11,2026-03-24,Mr. Taylor,,,,,,context,speaker=Mr. Taylor; member_bioguide=unbound; two_or_more_roster_candidates=T000490|David J. Taylor;T000479|Van Taylor;T0
 MS778,member_statements,11,2026-03-24,,Anthropic,,,,,context,term='Anthropic'; collection=CREC; packageId=CREC-2026-03-24; granuleId=CREC-2026-03-24-pt1-PgH2673-3; title='EXECUTIVE 
-MS779,member_statements,11,2026-03-24,Bernie Sanders,Anthropic,,,,,evidence,term='Anthropic'; collection=CREC; packageId=CREC-2026-03-24; granuleId=CREC-2026-03-24-pt1-PgS1584-6; title='ARTIFICIAL
+MS779,member_statements,11,2026-03-24,Bernie Sanders,Anthropic,,,,,context,term='Anthropic'; collection=CREC; packageId=CREC-2026-03-24; granuleId=CREC-2026-03-24-pt1-PgS1584-6; title='ARTIFICIAL
 MS7986,member_statements,11,2026-03-24,,,,,,,context,speaker=not_named_in_granule; entity=RAND; entity_as_printed=RAND; venue=hearing; stance=names; packageId=CHRG-119shrg63
 MS838,member_statements,11,2026-03-24,,Anthropic,,,,,context,verbatim window naming 'Anthropic' in CREC CREC-2026-03-24-pt1-PgH2673-3; BIND Anthropic PBC (PBC and/or Amodei in surro
 MS839,member_statements,11,2026-03-24,,Anthropic,,,,,context,verbatim window naming 'Anthropic' in CREC CREC-2026-03-24-pt1-PgS1584-6; BIND Anthropic PBC (PBC and/or Amodei in surro
@@ -85670,6 +85682,7 @@ LC3201,lobbyist_contributions,4b,2026-03-25,,,,,,,context,hop=2; the registrant'
 LC7329,lobbyist_contributions,4b,2026-03-25,LESLIE ZELENKO,ANGIE CRAIG FOR MINNESOTA,C001119,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC9663,lobbyist_contributions,4b,2026-03-25,SCOTT WEATHERS,ALEX BORES FOR CONGRESS,,hard_money,2,250.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 MS1101,member_statements,11,2026-03-25,Mark R. Warner,Anthropic,W000805,,,,evidence,connection_type=11; Task C. Official site page from CSE q='Anthropic site:warner.senate.gov' result 5/5. title=Warner Le
+MS1847,member_statements,11,2026-03-25,Bernard Sanders,Anthropic;Dario Amodei,S000033,,,,evidence,Task A speaker=sanders.senate.gov; venue=member site/committee press; entity_named=Anthropic;Dario Amodei; stance=names;
 MS1876,member_statements,11,2026-03-25,Bernard Sanders,Anthropic,S000033,,,,evidence,Task C speaker=Sen. Bernie Sanders; speaker_role=Senator; member_bioguide=S000033; venue=member site; entity_named=Anthr
 MS2119,member_statements,11,2026-03-25,Jennifer L. McClellan,,M001227,,,,context,speaker=Ms. McCLELLAN; member_bioguide=M001227|Jennifer L. McClellan|House-VA; entity=Amodei; entity_as_printed=Amodei; 
 MS2120,member_statements,11,2026-03-25,James Walkinshaw,,W000831,,,,context,speaker=Mr. WALKINSHAW; member_bioguide=W000831|James R. Walkinshaw|House-VA; entity=Amodei; entity_as_printed=Amodei; v
@@ -87674,8 +87687,8 @@ PD473,member_disclosures,8,2026-04-16,Hon. Sheri Biggs,Apollo Debt Solutions BDC
 PD474,member_disclosures,8,2026-04-16,Hon. Sheri Biggs,Apollo Debt Solutions BDC Class S [OT],B001325,,,,context,"DocID=20034346; filer=Biggs, Sheri; schedule=PTR; page=1; lineno=26; FilingType=P; Year=2026; StateDst=SC03; term=Apollo"
 MS1246,member_statements,11,2026-04-16,Rep. Mark Amodei,,A000369,,,,context,Task A speaker=Rep. Mark Amodei (@MarkAmodeiNV2) venue=X post member_bioguide=A000369 member_name=Mark E. Amodei seat=NV
 MS1760,member_statements,11,2026-04-16,Transcript of Representative André Carson’s Opening Statement from Hearing on Ch,Anthropic,C001072,,,,evidence,Task A speaker=Transcript of Representative André Carson’s Opening Statement from Hearing on China’s Campaign to Steal A
-MS1762,member_statements,11,2026-04-16,André Carson,Anthropic,,,,,evidence,Task A speaker=Ranking Member Khanna and Select Committee Democrats Question Witnesses During Hearing on China’s Campaig
-MS1765,member_statements,11,2026-04-16,John Moolenaar,Anthropic,,,,,evidence,Task A speaker=Chairman Moolenaar’s Opening Statement: China’s Chip Smuggling is a Threat to America; venue=member site/
+MS1762,member_statements,11,2026-04-16,André Carson,Anthropic,C001072,,,,evidence,Task A speaker=Ranking Member Khanna and Select Committee Democrats Question Witnesses During Hearing on China’s Campaig
+MS1765,member_statements,11,2026-04-16,John Moolenaar,Anthropic,M001194,,,,evidence,Task A speaker=Chairman Moolenaar’s Opening Statement: China’s Chip Smuggling is a Threat to America; venue=member site/
 MS1786,member_statements,11,2026-04-16,Yusuf Mahmood,Anthropic,,,,,evidence,Task A speaker=docs.house.gov; venue=member site/committee press; entity_named=Anthropic;CSET; stance=names; cse_query=s
 MS1875,member_statements,11,2026-04-16,Bernard Sanders,Anthropic,S000033,,,,evidence,Task C speaker=Sen. Bernie Sanders; speaker_role=Senator; member_bioguide=S000033; venue=member site; entity_named=Anthr
 MS2097,member_statements,11,2026-04-16,James P. McGovern,,M000312,,,,context,speaker=Mr. McGOVERN; member_bioguide=M000312|James P. McGovern|House-MA; entity=Amodei; entity_as_printed=Amodei; venue
@@ -88113,7 +88126,7 @@ MS2092,member_statements,11,2026-04-21,Rick W. Allen,,A000372,,,,context,speaker
 MS517,member_statements,11,2026-04-21,Senator Roger Wicker,Anthropic,W000437,,,,evidence,Task A speaker=Senator Roger Wicker (@SenatorWicker) venue=X post member_bioguide=W000437 member_name=Roger F. Wicker se
 MS518,member_statements,11,2026-04-21,Senator Roger Wicker,Anthropic,W000437,,,,context,Task B verbatim names Anthropic; identity=official_listing unitedstates/congress-legislators legislators-social-media.ya
 MS519,member_statements,11,2026-04-21,Senator Roger Wicker,Anthropic,W000437,,,,context,Task C stance=names grounded only in quoted text (no motive asserted); entity_named=Anthropic; identity=official_listing
-MS781,member_statements,11,2026-04-21,Mr. MOORE,Anthropic,,,,,evidence,term='Anthropic'; collection=CREC; packageId=CREC-2026-04-21; granuleId=CREC-2026-04-21-pt1-PgH3000-3; title='GRAND DIVI
+MS781,member_statements,11,2026-04-21,Blake D. Moore,Anthropic,M001213,,,,evidence,term='Anthropic'; collection=CREC; packageId=CREC-2026-04-21; granuleId=CREC-2026-04-21-pt1-PgH3000-3; title='GRAND DIVI
 MS841,member_statements,11,2026-04-21,,Anthropic,,,,,context,verbatim window naming 'Anthropic' in CREC CREC-2026-04-21-pt1-PgH3000-3; BIND Anthropic PBC (AI company / lab / Claude 
 MS901,member_statements,11,2026-04-21,,Anthropic,,,,,context,stance=mention_only_in_quoted_text; term='Anthropic'; BIND Anthropic PBC (AI company / lab / Claude in surrounding text)
 SG280,state_government,12,2026-04-21,"ZIEGLER, DANIEL","CALIFORNIANS FOR RESPONSIBLE ARTIFICIAL INTELLIGENCE, SPONSORED BY ENCODE AI COR",,state_contribution,1,9800,evidence,"Power Search (SOS/MapLight) POST https://powersearch.sos.ca.gov/advanced.php contributor='Anthropic'. date=Apr 21, 2026 "
@@ -93333,7 +93346,7 @@ LC18243,lobbyist_contributions,4b,2026-06-04,JASON M ROSENSTOCK,Nevadans for Ste
 LC1961,lobbyist_contributions,4b,2026-06-04,MICHAEL MILLER,FRIENDS OF ROSA DELAURO,D000216,hard_money,2,1000.00,context,hop=2. The registrant's client did not direct the lobbyist's own contribution. A contribution is not a vote. An independ
 LC8094,lobbyist_contributions,4b,2026-06-04,MICHAEL CHAPPELL,TANO TIJERINA FOR CONGRESS,,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8215,lobbyist_contributions,4b,2026-06-04,MICHAEL MILLER,FRIENDS OF ROSA DELAURO,,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
-MS1836,member_statements,11,2026-06-04,Sandra Joyce,Anthropic,,,,,evidence,Task A speaker=homeland.house.gov; venue=member site/committee press; entity_named=Anthropic;CSET; stance=warns; cse_que
+MS1836,member_statements,11,2026-06-04,Chris Meserole,Anthropic,,,,,evidence,Task A speaker=homeland.house.gov; venue=member site/committee press; entity_named=Anthropic;CSET; stance=warns; cse_que
 MS2060,member_statements,11,2026-06-04,Gregory W. Meeks,,M001137,,,,context,speaker=Mr. MEEKS; member_bioguide=M001137|Gregory W. Meeks|House-NY; entity=Amodei; entity_as_printed=Amodei; venue=con
 MS2061,member_statements,11,2026-06-04,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
 MS2062,member_statements,11,2026-06-04,Janelle S. Bynum,,B001326,,,,context,speaker=Ms. BYNUM; member_bioguide=B001326|Janelle S. Bynum|House-OR; entity=Amodei; entity_as_printed=Amodei; venue=con
@@ -97645,7 +97658,7 @@ LC6472,lobbyist_contributions,4b,2026-06-25,JACOBUS VREEBURG,WINNING FOR WOMEN A
 LC8216,lobbyist_contributions,4b,2026-06-25,MICHAEL MILLER,JOE WILSON FOR CONGRESS,,hard_money,2,1000.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8339,lobbyist_contributions,4b,2026-06-25,MJ KENNY,JULIANA VICTORY FUND,,hard_money,2,2500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 MS1819,member_statements,11,2026-06-25,Natalia Renta,Anthropic,,,,,evidence,Task A speaker=docs.house.gov; venue=member site/committee press; entity_named=Anthropic; stance=warns; cse_query=site:h
-MS1825,member_statements,11,2026-06-25,John Moolenaar,Anthropic,,,,,evidence,Task A speaker=docs.house.gov; venue=member site/committee press; entity_named=Anthropic; stance=names; cse_query=site:h
+MS1825,member_statements,11,2026-06-25,John Moolenaar,Anthropic,M001194,,,,evidence,Task A speaker=docs.house.gov; venue=member site/committee press; entity_named=Anthropic; stance=names; cse_query=site:h
 MS2039,member_statements,11,2026-06-25,Ann Wagner,,W000812,,,,context,speaker=Mrs. WAGNER; member_bioguide=W000812|Ann Wagner|House-MO; entity=Amodei; entity_as_printed=Amodei; venue=congres
 MS9416,member_statements,11,2026-06-25,H. Morgan Griffith,Anthropic,G000568,,,,evidence,"Citing a Washington Post test: “Anthropic, 43 percent on the left, none on the right.”; proposed_role=evidence; measure="
 SG1421,state_government,12,2026-06-25,Reed Hastings,CATHERINE BLAKESPEAR FOR SENATE 2026,,state_contribution,1,1500,evidence,PG30 2026-11-30: payee_id 1456912 rests on the registration alone (the only recipient committee filing under the payee's
@@ -98281,7 +98294,7 @@ LC7583,lobbyist_contributions,4b,2026-06-29,LISA KOUNTOUPES,CASTOR FOR CONGRESS,
 LC8088,lobbyist_contributions,4b,2026-06-29,MICHAEL CHAPPELL,NICK LANGWORTHY FOR CONGRESS,,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC8331,lobbyist_contributions,4b,2026-06-29,MJ KENNY,COLIN ALLRED FOR TEXAS,,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
 LC9648,lobbyist_contributions,4b,2026-06-29,SARAH (BEATTY) ROGERS,LALOTA FOR CONGRESS,,hard_money,2,500.00,context,hop=2; contribution_is_not_a_vote=true; independent_expenditure_is_not_coordination=true; client_did_not_direct=true; fi
-MS1195,member_statements,11,2026-06-29,Gavin Newsom,Anthropic,,,,,evidence,connection_type=11. POINTER NY Assembly RAISE A06453 memorandum names Anthropic among labs tested. official_key=Gavin Ne
+MS1195,member_statements,11,2026-06-29,Gavin Newsom,Anthropic,,,,,context,connection_type=11. POINTER NY Assembly RAISE A06453 memorandum names Anthropic among labs tested. official_key=Gavin Ne
 MS1781,member_statements,11,2026-06-29,André Carson,Anthropic;Dario Amodei,C001072,,,,evidence,Task A speaker=Carson Introduces Data Center Moratorium Bill; venue=member site/committee press; entity_named=Anthropic;
 MS2036,member_statements,11,2026-06-29,,,,,,,context,speaker=not_named_in_granule; entity=Amodei; entity_as_printed=Amodei; venue=congressional_record; stance=names; package
 MS2037,member_statements,11,2026-06-29,Mike Flood,,F000474,,,,context,speaker=Mr. Flood; member_bioguide=F000474|Mike Flood|House-NE; entity=Amodei; entity_as_printed=Amodei; venue=congressi
@@ -99801,6 +99814,7 @@ LB977,lobbying,4a,2026-07-20,AMERICANS FOR RESPONSIBLE INNOVATION,,,,,,negative,
 LB978,lobbying,4a,2026-07-20,AMERICANS FOR RESPONSIBLE INNOVATION,,,,,,evidence,LD-203 Mid-Year Report; org=ARI; hop=2; registrant=AMERICANS FOR RESPONSIBLE INNOVATION; filer_type=organization; period
 MS2019,member_statements,11,2026-07-20,Tim Walberg,,W000798,,,,context,speaker=Mr. Walberg; member_bioguide=W000798|Tim Walberg|House-MI; entity=Amodei; entity_as_printed=Amodei; venue=congre
 MS2020,member_statements,11,2026-07-20,Brett Guthrie,,G000558,,,,context,speaker=Mr. Guthrie; member_bioguide=G000558|Brett Guthrie|House-KY; entity=Amodei; entity_as_printed=Amodei; venue=cong
+RD1309,revolving_door,5,2026-07-20,James Williams,FIERCE GOVERNMENT RELATIONS,T000250,,,,evidence,client=ANTHROPIC; filing=9389667a-a5ea-4572-bf77-a71207627990; the covered position is the lobbyist's own statement on t
 RD160,revolving_door,5,2026-07-20,James Williams,FIERCE GOVERNMENT RELATIONS,,,,,evidence,person=James Williams; Task A covered official position verbatim; registrant=FIERCE GOVERNMENT RELATIONS lda_registrant_
 RD161,revolving_door,5,2026-07-20,,,,,,,negative,person=James Williams; Task B office=Sen. Roberts; surname alone never binds; candidates=Roberts=R000313; Pat Roberts=R0
 RD162,revolving_door,5,2026-07-20,,,,,,,negative,person=James Williams; Task B office=Sen. Hatch; surname alone never binds; candidates=Hatch=H000334; Orrin G. Hatch=H00
@@ -101092,7 +101106,7 @@ PD086,member_disclosures,8,2026-08-12,Hon. Jefferson Shreve,Constellation Energy
 PD087,member_disclosures,8,2026-08-12,Hon. Jefferson Shreve,Constellation Energy Corporation - Common Stock (CEG) [ST],S001229,,,,evidence,C32c Task B; last_name_range=P-Z; clerk_last=Shreve; first=Jefferson; prefix=Hon.; StateDst=IN06; FilingType=O (original
 PD1010,member_disclosures,8,2026-08-12,George Whitesides,Redwood Credit Union Checking,W000830,,,,context,"doc=9116304 filer=""Whitesides, George"" year=2025 FilingType=O StateDst=CA27 schedule=A page=3 png=research/primary/C127a"
 PD538,member_disclosures,8,2026-08-12,Hon. Lori Trahan,Jeanne D'arc Credit Union,T000482,,,,context,DocID=10081472; filer=Hon. Lori Trahan; clerk_last=Trahan; clerk_first=Lori; StateDst=MA03; FilingType=A; kind=PFD; year
-MS1197,member_statements,11,2026-08-12,Gavin Newsom,Anthropic,,,,,evidence,connection_type=11. POINTER NY Assembly RAISE A06453 memorandum names Anthropic among labs tested. official_key=Gavin Ne
+MS1197,member_statements,11,2026-08-12,Gavin Newsom,Anthropic,,,,,context,connection_type=11. POINTER NY Assembly RAISE A06453 memorandum names Anthropic among labs tested. official_key=Gavin Ne
 MS622,member_statements,11,2026-08-12,Gavin Newsom,Anthropic PBC,,,,,evidence,"official_key=Gavin Newsom, Governor of California. term=Anthropic. BIND Anthropic PBC after surrounding text (AI company"
 MS9436,member_statements,11,2026-08-12,Raphael G. Warnock,Anthropic,W000790,,,,evidence,His letter to the Fed chair: “this member (Professor Charles Jones) is currently on leave at Anthropic.”; proposed_role=
 SP54744,super_pac_c4,3a/3b,2026-08-12,SENATE CONSERVATIVES FUND,"HAWLEY, JOSHUA DAVID",H001089,independent_expenditure,2,0.25,evidence,"closes=super_pac_c4#SP7402; sub_id=4091720261598787210; committee_id=C00448696; candidate_id=S8MO00160; name=HAWLEY, JOS"
@@ -105518,7 +105532,6 @@ MS1834,member_statements,11,2026-09-16,homeland.house.gov,Anthropic,,,,,context,
 MS1841,member_statements,11,2026-09-16,Mark R. Warner,Anthropic;Dario Amodei,W000805,,,,context,Task A speaker=warner.senate.gov; venue=member site/committee press; entity_named=Anthropic;Dario Amodei; stance=warns; 
 MS1843,member_statements,11,2026-09-16,Sen. Bernie Sanders (@SenSanders) on X,Dario Amodei,,,,,context,Task A speaker=Sen. Bernie Sanders (@SenSanders) on X; venue=member site/committee press; entity_named=Dario Amodei; sta
 MS1845,member_statements,11,2026-09-16,Bernard Sanders,Anthropic;Dario Amodei,S000033,,,,context,Task A speaker=sanders.senate.gov; venue=member site/committee press; entity_named=Anthropic;Dario Amodei; stance=names;
-MS1847,member_statements,11,2026-09-16,Bernard Sanders,Anthropic;Dario Amodei,S000033,,,,evidence,Task A speaker=sanders.senate.gov; venue=member site/committee press; entity_named=Anthropic;Dario Amodei; stance=names;
 MS1848,member_statements,11,2026-09-16,Bernard Sanders,Anthropic;Dario Amodei,S000033,,,,context,Task A speaker=sanders.senate.gov; venue=member site/committee press; entity_named=Anthropic;Dario Amodei; stance=names;
 MS1850,member_statements,11,2026-09-16,U.S. Senator Bernie Sanders,Dario Amodei,,,,,context,Task A speaker=U.S. Senator Bernie Sanders; venue=member site/committee press; entity_named=Dario Amodei; stance=names; 
 MS1852,member_statements,11,2026-09-16,Bill Foster,METR,,,,,context,Task A speaker=Bill Foster; venue=member site/committee press; entity_named=METR; stance=names; cse_query=site:house.gov
@@ -108420,15 +108433,15 @@ TV1728,travel,9,2026-09-20,,,,travel,1,,context,record_kind=none_found_batch; so
 TV1730,travel,9,2026-09-20,,,,,,,negative,"record_kind=none_found_batch; source=""Senate gift-rule post-travel PDFs listed in research/grok-briefs/C128b3-targets.cs"
 TV1743,travel,9,2026-09-20,,,,,,,negative,"record_kind=none_found_batch; source=""Senate gift-rule post-travel PDFs listed in research/grok-briefs/C128b3-targets.cs"
 TV1744,travel,9,2026-09-20,,,,,,,negative,"record_kind=none_found_batch; source=""Senate gift-rule post-travel PDFs listed in research/grok-briefs/C128b3-targets.cs"
-TV1751,travel,9,2026-09-20,,,,,,,negative,"record_kind=none_found_batch; source=""Senate gift-rule post-travel PDFs listed in research/grok-briefs/C128b3-targets.cs"
+TV1751,travel,9,2026-09-20,,,,,,,negative,"Note of 2026-12-17: true of the sponsor line on page 1 only. One form of this range, Jose Villalvazo (dLk46piptUSPripKZa"
 TV1754,travel,9,2026-09-20,,,,,,,negative,"record_kind=none_found_batch; source=""Senate gift-rule post-travel PDFs listed in research/grok-briefs/C128b3-targets.cs"
 TV1757,travel,9,2026-09-20,,,,,,,negative,"record_kind=none_found_batch; source=""Senate gift-rule post-travel PDFs listed in research/grok-briefs/C128b3-targets.cs"
 TV1773,travel,9,2026-09-20,,,,,,,negative,record_kind=none_found_batch n_pdfs=100 url_first=https://giftrule-disclosure.senate.gov/media/2022/zAoxdAmpWkKS9D6kdtcP
 TV1777,travel,9,2026-09-20,,,,,,,context,record_kind=none_found_batch n_pdfs=100 url_first=https://giftrule-disclosure.senate.gov/media/2023/FYyAJbc5mEWQlsST7q0o
-TV1781,travel,9,2026-09-20,,,,,,,negative,record_kind=none_found_batch n_pdfs=100 url_first=https://giftrule-disclosure.senate.gov/media/2026/wJxyun0vZEmcuIbuWSTX
+TV1781,travel,9,2026-09-20,,,,,,,context,"Correction of 2026-12-17: two of the 100 forms in this range, Andrew Doris (59QegPoa0WRRzOn9tUeaA) and Andrew Murray (3z"
 TV1785,travel,9,2026-09-20,,,,,,,negative,record_kind=none_found_batch n_pdfs=100 url_first=https://giftrule-disclosure.senate.gov/media/2026/mKWVy3qU5E6mnAbhr8y1
 TV1803,travel,9,2026-09-20,,,,,,,negative,record_kind=none_found_batch; n_pdfs=100; url_range=https://giftrule-disclosure.senate.gov/media/2023/KcnFQ0PB1UKoqyjLvF
-TV1815,travel,9,2026-09-20,,,,,,,negative,record_kind=none_found_batch; n_pdfs=100; url_range=https://giftrule-disclosure.senate.gov/media/2023/BXhDcbWUMU24xpSeXr
+TV1815,travel,9,2026-09-20,,,,,,,negative,"Note of 2026-12-17: true of the sponsor line on page 1 only. Two forms of this range, Beth Nelson and Claire Wengrod, na"
 TV1818,travel,9,2026-09-20,,,,,,,negative,record_kind=none_found_batch; n_pdfs=100; url_range=https://giftrule-disclosure.senate.gov/media/2024/6qHf1vY3bEeRw6mwEV
 TV1822,travel,9,2026-09-20,,,,,,,negative,record_kind=none_found_batch; n_pdfs=100; url_range=https://giftrule-disclosure.senate.gov/media/2024/zmpZtGoeE2yoDL9QUR
 VN9811,vendors,10,2026-09-20,,,,,,,negative,source=FEC Schedule B; exact_query=GET /v1/schedules/schedule_b/?committee_id=C00946111&min_date=2026-09-17&per_page=100
@@ -109317,6 +109330,9 @@ LB2876,lobbying,4a,2026-10-20,KYLE HOUSE GROUP,OPEN PHILANTHROPY ACTION FUND,,,,
 LB2877,lobbying,4a,2026-10-20,RIDGE PATH STRATEGIES,SLEVIN ADVISORY LLC O/B/O THE IFP ACTION,,,,,evidence,source_file=research/refresh-20261126/primary/lda/filing-03a19622-6e61-46ef-80ad-12e35b66ba8b-20261126T065441Z.json; sha
 LB2878,lobbying,4a,2026-10-20,ACORN CONSULTING,THE FOUNDATION FOR AMERICAN INNOVATION,,,,50000.00,evidence,source_file=research/refresh-20261126/primary/lda/filing-f6d8688f-5db0-4cc6-92d6-31f79be4f05f-20261126T065447Z.json; sha
 LB2879,lobbying,4a,2026-10-20,VALCOUR LLC,"MODEL EVALUATION AND THREAT RESEARCH, INC. (METR)",,,,50000.00,evidence,filing_uuid=ecca5661-28a3-44a4-94d5-7f04554c0f1a | filing_type_code=Q3 | filed_at=2026-10-20T12:49:45-04:00 | amount_fie
+RD1306,revolving_door,5,2026-10-20,Brianne Miller,ANTHROPIC,R000584,,,,evidence,client=ANTHROPIC; filing=d0b9f104-2212-4fcc-8304-5c978c366768; the covered position is the lobbyist's own statement on t
+RD1307,revolving_door,5,2026-10-20,Holli Pandol,ANTHROPIC,B001236,,,,evidence,client=ANTHROPIC; filing=d0b9f104-2212-4fcc-8304-5c978c366768; the covered position is the lobbyist's own statement on t
+RD1308,revolving_door,5,2026-10-20,Holli Pandol,ANTHROPIC,H001072,,,,evidence,client=ANTHROPIC; filing=d0b9f104-2212-4fcc-8304-5c978c366768; the covered position is the lobbyist's own statement on t
 SP55017,super_pac_c4,3a/3b,2026-10-20,LCV Victory Fund,"MOSKOWITZ, JARED",M001217,independent_expenditure,2,5110,context,source_file=research/primary/bulk-20261126/independent_expenditure_2026.csv; sha256=4126f60f23c5f7cb80fdc834863f5d7f5650
 SP55018,super_pac_c4,3a/3b,2026-10-20,LCV Victory Fund,"EVANS, TIMOTHY",E000300,independent_expenditure,2,7295.31,context,source_file=research/primary/bulk-20261126/independent_expenditure_2026.csv; sha256=4126f60f23c5f7cb80fdc834863f5d7f5650
 SP55019,super_pac_c4,3a/3b,2026-10-20,LCV Victory Fund,"CISCOMANI, JUAN",C001133,independent_expenditure,2,25140.78,context,source_file=research/primary/bulk-20261126/independent_expenditure_2026.csv; sha256=4126f60f23c5f7cb80fdc834863f5d7f5650

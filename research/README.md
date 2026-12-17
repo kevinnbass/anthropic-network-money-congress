@@ -9,17 +9,17 @@ Fifteen tables hold the record; each row has a `row_id` whose letters name its t
 | `super_pac_c4.csv.gz` | SP | 56,162 | money into super PACs and political nonprofits (3a) and their independent expenditures (3b) |
 | `lobbying.csv` | LB | 2,879 | federal lobbying registrations and reports (4a) |
 | `lobbyist_contributions.csv` | LC | 18,323 | lobbyists' own contributions as reported on LD-203 (4b) |
-| `revolving_door.csv` | RD | 1,305 | roles on the Hill and at network organisations, one row per role (5) |
+| `revolving_door.csv` | RD | 1,309 | roles on the Hill and at network organisations, one row per role (5) |
 | `grants.csv` | GR | 3,081 | grants by network funders (6) |
 | `federal_money.csv` | FG | 2,018 | federal awards and provisions (7) |
 | `member_disclosures.csv` | PD | 1,057 | members' financial-disclosure lines (8) |
-| `travel.csv` | TV | 2,022 | privately sponsored travel, events and committee testimony (9) |
+| `travel.csv` | TV | 2,032 | privately sponsored travel, events and committee testimony (9) |
 | `vendors.csv` | VN | 9,838 | payments by committees and House offices to AI labs (10) |
-| `member_statements.csv` | MS | 9,439 | statements and record mentions naming the network (11) |
+| `member_statements.csv` | MS | 9,441 | statements and record mentions naming the network (11) |
 | `state_government.csv` | SG | 3,116 | state-level contributions and lobbying (12) |
 | `timeline.csv` | TL | 1,066 | dated events |
 | `members_network.csv` | MB | 1,085 | the join: one row per member, and per connection type a count, a sum and the row ids behind them; written by scripts/build_join.py |
-| `timeline_all.csv` |  | 109,719 | every dated row of every table on one line each; written by scripts/build_join.py |
+| `timeline_all.csv` |  | 109,735 | every dated row of every table on one line each; written by scripts/build_join.py |
 | `lb_4b_measures.csv` |  | 13,128 | for each LD-203 item, which of figure 10's two counts it falls in |
 | `lb_network_windows.csv` |  | 38 | the dates each lobbying firm was registered for a network client |
 | `lda_baseline.csv` |  | 9,651 | federal lobbying reports naming an AI issue, for figure 29 |
@@ -38,7 +38,7 @@ Also here: `bill_sponsor_keys.csv`, `grant_payment_unproven.csv`, `lb_4b_measure
 
 ## Which rows count
 
-`../case.json` binds each row to a question with a role, and `row_roles.csv` lists the same roles one row per line: **evidence** (41,237 rows; the only rows the money and connection figures draw or count), **context** (87,607; kept, never counted) and **negative** (5,351; a search of the named source that found nothing, as of its date). A row in no binding is unbound and is not counted.
+`../case.json` binds each row to a question with a role, and `row_roles.csv` lists the same roles one row per line: **evidence** (41,242 rows; the only rows the money and connection figures draw or count), **context** (87,619; kept, never counted) and **negative** (5,350; a search of the named source that found nothing, as of its date). A row in no binding is unbound and is not counted.
 
 ## Columns
 

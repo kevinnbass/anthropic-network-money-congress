@@ -3,7 +3,20 @@
 These entries keep the account published with each release. Present-tense wording is relative to the dated entry. Some sentences cover more than one release. A note marks a claim that could be checked only in part or for which the dated record could not be recovered.
 
 <a id="latest"></a>
-## 2026-12-08 · this release
+## 2026-12-17 · this release
+
+Rests on: an audit that read 57 statement and travel rows against their documents; two reviews that read every change and every new row before it was made; an audit of the new rows after they entered; an apply that reads back all fourteen tables; the publish sequence of this release. Audits and reviews ran on Claude Opus. No person checked it.
+
+**Statements corrected.** 47 cells on 29 rows: dates, speakers, member ids and travel dates. Nine statements by eight members had been counted for no member or for the wrong one. 11 statements are set aside: 9 repeats, one passage that does not name Anthropic and one newspaper article.
+
+**Rows added.** 16: ten staff trips of August 2023, four past posts of three lobbyists for Anthropic, and the second signers of two Senate statements.
+
+**Figures.** 459 of 533 serving members have a counted connection (it was 457). Figure 05 counts 66 people from the Hill to the network (it was 64), 15 of them to Anthropic (13). Figure 15 counts 66 travel and event records (56). Figure 16 counts 197 statements (193). Figures 07, 08, 22 and 23 follow. No amount of money changes.
+
+**Known and not yet fixed.** 340 signatures on 22 joint letters have no row, and the inner pages of the Senate travel forms were not searched for funders.
+
+<a id="c8b3e2b"></a>
+## 2026-12-08 17:37 UTC · [c8b3e2b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c8b3e2b)
 
 Rests on: a read of both saved pages for every pair set aside here, in which six planted pairs that do not match had to be refused and were; an apply that reads back every changed role and compares every member's counts before and after; the publish sequence of this release. The read ran on Claude Opus. No person checked it.
 
