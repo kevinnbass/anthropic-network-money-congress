@@ -5,6 +5,11 @@ These entries keep the account published with each release. Present-tense wordin
 <a id="latest"></a>
 ## 2026-12-17 · this release
 
+**Links.** The addresses of all past releases changed on this day. The files in each release did not. Every link in this log points to the new address.
+
+<a id="9fcc7e2"></a>
+## 2026-12-17 20:06 UTC · [9fcc7e2](https://github.com/kevinnbass/anthropic-network-money-congress/commit/9fcc7e2)
+
 Rests on: an audit that read 57 statement and travel rows against their documents; two reviews that read every change and every new row before it was made; an audit of the new rows after they entered; an apply that reads back all fourteen tables; the publish sequence of this release. Audits and reviews ran on Claude Opus. No person checked it.
 
 **Statements corrected.** 47 cells on 29 rows: dates, speakers, member ids and travel dates. Nine statements by eight members had been counted for no member or for the wrong one. 11 statements are set aside: 9 repeats, one passage that does not name Anthropic and one newspaper article.
@@ -15,8 +20,8 @@ Rests on: an audit that read 57 statement and travel rows against their document
 
 **Known and not yet fixed.** 340 signatures on 22 joint letters have no row, and the inner pages of the Senate travel forms were not searched for funders.
 
-<a id="c8b3e2b"></a>
-## 2026-12-08 17:37 UTC · [c8b3e2b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c8b3e2b)
+<a id="5a495fc"></a>
+## 2026-12-08 17:37 UTC · [5a495fc](https://github.com/kevinnbass/anthropic-network-money-congress/commit/5a495fc)
 
 Rests on: a read of both saved pages for every pair set aside here, in which six planted pairs that do not match had to be refused and were; an apply that reads back every changed role and compares every member's counts before and after; the publish sequence of this release. The read ran on Claude Opus. No person checked it.
 
@@ -26,8 +31,8 @@ Rests on: a read of both saved pages for every pair set aside here, in which six
 
 **Still counted, and not decided.** 218 recommendations with no payment record on file ($65.6M) stay counted until the author rules; before this release the figure was 313 ($93.3M), which included the 95.
 
-<a id="011a615"></a>
-## 2026-12-01 04:01 UTC · [011a615](https://github.com/kevinnbass/anthropic-network-money-congress/commit/011a615)
+<a id="c7f3142"></a>
+## 2026-12-01 04:01 UTC · [c7f3142](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c7f3142)
 
 Rests on: reviews that read the corrections applied here against the saved filings; an independent audit of the added records that count, whose own exact changes are applied as it wrote them; an apply that stops if any member's count moves; the publish sequence of this release. Reviews and audit ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -41,8 +46,8 @@ Rests on: reviews that read the corrections applied here against the saved filin
 
 **Known and not yet fixed.** Figure 14 shows one grant ($7,200,000) both as a grant and as a receipt, and figures 14 and 21 add a $750,000 payment to the award it pays. A review has confirmed both fixes, for the next release. Outside-spending totals are incomplete: 37 committees have more lines in the FEC files from their first network receipt on than this record has, and 27 of those have none here from that day; lines repeat, so the missing dollars are not known. The national associations' IRS lines end in March 2026. The main California search starts in 2018. New quotes for 4,857 more records are proposed and not yet applied.
 
-<a id="46f72b6"></a>
-## 2026-12-01 01:17 UTC · [46f72b6](https://github.com/kevinnbass/anthropic-network-money-congress/commit/46f72b6)
+<a id="ac0aeae"></a>
+## 2026-12-01 01:17 UTC · [ac0aeae](https://github.com/kevinnbass/anthropic-network-money-congress/commit/ac0aeae)
 
 Rests on: a review that read every line applied here against the saved filings; an apply that stops if any member's count moves; the publish sequence of this release. The review ran on Claude Opus because the engine that usually runs it was at its usage limit.
 
@@ -52,8 +57,8 @@ Rests on: a review that read every line applied here against the saved filings; 
 
 **Found and not yet fixed.** The notes on those 55 records still point to a record that is not counted. Two counted records of $69,820.32 each may be one payment; their filings are being read. New quotes for 301 records are in review, and a sample found the same kinds of quote problem in other tables. 19 payments by network organisations appear to be missing from the record and go to review before any is added. Among them, as their filings show: $250,000 from Anthropic to the Democratic Governors Association (March 2026), and $750,000 each from Open Philanthropy Action Fund to Real Justice PAC (2019) and Floridians for a Fair Democracy (2018). 7 of the 19 ($14,250,000) match gifts already counted and may be the same money.
 
-<a id="3a709d2"></a>
-## 2026-12-01 00:39 UTC · [3a709d2](https://github.com/kevinnbass/anthropic-network-money-congress/commit/3a709d2)
+<a id="c85056e"></a>
+## 2026-12-01 00:39 UTC · [c85056e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c85056e)
 
 Rests on: two reviews that read every line applied here against the saved filings; an apply that stops if any member's count moves; the publish sequence of this release. The reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -63,8 +68,8 @@ Rests on: two reviews that read every line applied here against the saved filing
 
 **Found and not yet fixed.** The notes on 677 records point to a record that is no longer counted; corrected notes are being reviewed. 9 records of 2012 spending by LCV Victory Fund ($7,090.00) appear to be counted along with the payments that settled them; this is being reviewed. 435 more quotes may not match their source word for word and are being checked. A $750,000 payment in 2019 from Open Philanthropy Action Fund to Real Justice PAC is missing from the record and is being added through review.
 
-<a id="fd668d5"></a>
-## 2026-11-30 23:35 UTC · [fd668d5](https://github.com/kevinnbass/anthropic-network-money-congress/commit/fd668d5)
+<a id="d6d4706"></a>
+## 2026-11-30 23:35 UTC · [d6d4706](https://github.com/kevinnbass/anthropic-network-money-congress/commit/d6d4706)
 
 Rests on: two reviews that read every line of the forms applied here against the saved filings; an apply that stops if any member's count moves other than as measured before the write; the publish sequence of this release. The reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -76,8 +81,8 @@ Rests on: two reviews that read every line of the forms applied here against the
 
 **Readable record panels.** On the story's pages, a record quoted from a filing's data now reads as field and value instead of raw code.
 
-<a id="6ba1e7b"></a>
-## 2026-11-30 22:13 UTC · [6ba1e7b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/6ba1e7b)
+<a id="75e2d68"></a>
+## 2026-11-30 22:13 UTC · [75e2d68](https://github.com/kevinnbass/anthropic-network-money-congress/commit/75e2d68)
 
 Rests on: a review that read each added candidate id on the FEC's own candidate records and every key the rule wrote, with a test for spending already counted on another record; an apply that stops if any member's count moves other than as the review measured; the publish sequence of this release. The review ran on Claude Opus because the engine that usually runs it was at its usage limit.
 
@@ -87,8 +92,8 @@ Rests on: a review that read each added candidate id on the FEC's own candidate 
 
 **Figure 20.** New York's spelling of a state assembly seat is now counted with the other state assembly seats; no printed number changes.
 
-<a id="a069d8a"></a>
-## 2026-11-30 21:35 UTC · [a069d8a](https://github.com/kevinnbass/anthropic-network-money-congress/commit/a069d8a)
+<a id="46be9ea"></a>
+## 2026-11-30 21:35 UTC · [46be9ea](https://github.com/kevinnbass/anthropic-network-money-congress/commit/46be9ea)
 
 Rests on: one rule for the member a record of outside spending is counted for; a review of every line it wrote, with a test for spending already counted on another record; an apply that stops if any member's count moves other than as the review measured; the publish sequence of this release. The review ran on Claude Opus because the engine that usually runs it was at its usage limit.
 
@@ -96,8 +101,8 @@ Rests on: one rule for the member a record of outside spending is counted for; a
 
 **Ids the rosters lack.** The review found 26 FEC candidate ids of people who served that the saved rosters of members do not list. The record now lists them; 260 more records of outside spending name them and are keyed after a second review.
 
-<a id="c4e1d1b"></a>
-## 2026-11-30 21:08 UTC · [c4e1d1b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c4e1d1b)
+<a id="eb59c86"></a>
+## 2026-11-30 21:08 UTC · [eb59c86](https://github.com/kevinnbass/anthropic-network-money-congress/commit/eb59c86)
 
 Rests on: an independent audit's class corrections, read row by row by a lane with a check of what they would exclude, and a review of every line; a second lane and its review; an apply that stops if any member's count moves other than as measured; the publish sequence of this release. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -107,8 +112,8 @@ Rests on: an independent audit's class corrections, read row by row by a lane wi
 
 **The vendor payments are checked.** An independent audit read the 26 vendor payments returned to the count on their filings. Two had been moved by an amended report from the committee's payments to its outside spending, and are set aside; the rest are confirmed. Every record drawn as evidence again has a document check on file.
 
-<a id="8e5344d"></a>
-## 2026-11-30 20:22 UTC · [8e5344d](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8e5344d)
+<a id="5b87650"></a>
+## 2026-11-30 20:22 UTC · [5b87650](https://github.com/kevinnbass/anthropic-network-money-congress/commit/5b87650)
 
 Rests on: an independent audit of the 7 records the previous release returned to the count; an apply that stops if any member's count moves other than as measured; the publish sequence of this release. The audit ran on Claude Opus because the engine that usually runs it was at its usage limit.
 
@@ -116,8 +121,8 @@ Rests on: an independent audit of the 7 records the previous release returned to
 
 **Records of outside spending without a member's key.** The same audit found records of outside spending that name a member's candidate id but carry no member key, so they count for no one. They are keyed only after a review checks each against the record that may already count the same spending: some, against Thomas H. Kean, Jr., restate notices already counted.
 
-<a id="b6c37bd"></a>
-## 2026-11-30 20:04 UTC · [b6c37bd](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b6c37bd)
+<a id="17a8dc7"></a>
+## 2026-11-30 20:04 UTC · [17a8dc7](https://github.com/kevinnbass/anthropic-network-money-congress/commit/17a8dc7)
 
 Rests on: two lanes that read each record on its filings and the reviews of every line of them; an independent audit's class corrections and the review that re-derived each class; an independent audit of the 23 records the previous release returned to the count; applies that stop if any member's count or any figure moves other than as measured; the publish sequence of this release. The lanes, reviews and audits ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -129,8 +134,8 @@ Rests on: two lanes that read each record on its filings and the reviews of ever
 
 **The 23 records returned last release are checked.** An independent audit read each on its filing and found no error. The same audit has read the 7 records returned in this release; its corrections wait for the next release.
 
-<a id="3ddd8e6"></a>
-## 2026-11-30 19:20 UTC · [3ddd8e6](https://github.com/kevinnbass/anthropic-network-money-congress/commit/3ddd8e6)
+<a id="8211709"></a>
+## 2026-11-30 19:20 UTC · [8211709](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8211709)
 
 Rests on: two lanes that read each record on its filings, and the supervisor's corrected form for four rows; a review of every line of each (the reviews confirmed 169 of 169, 26 of 30 and 8 of 8); applies that stop the run if any member's count moves other than as the reviews said; every figure's text and every story page's text compared with the published copy; the publish sequence of this release. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -140,8 +145,8 @@ Rests on: two lanes that read each record on its filings, and the supervisor's c
 
 **State gifts.** Sydney Kamlager-Dove's three gifts to her earlier state committees now count for her: 3 records, $6,000. Seventeen other cells of state gifts, and the dates and prior post of one revolving-door record, were corrected from the filings.
 
-<a id="5a7c299"></a>
-## 2026-11-30 18:46 UTC · [5a7c299](https://github.com/kevinnbass/anthropic-network-money-congress/commit/5a7c299)
+<a id="856e2fb"></a>
+## 2026-11-30 18:46 UTC · [856e2fb](https://github.com/kevinnbass/anthropic-network-money-congress/commit/856e2fb)
 
 Rests on: the independent audit of the record returned to the count on November 30, and two corrections built by script from its findings; each apply's checks, which stop the run if any table count, member sum or figure moves; the publish sequence of this release, which now includes a gate for each correction.
 
@@ -151,8 +156,8 @@ Rests on: the independent audit of the record returned to the count on November 
 
 **Every drawn record checked.** With these corrections, every record a figure or the story draws has been compared with a saved original by an independent audit again.
 
-<a id="8ce90b2"></a>
-## 2026-11-30 18:25 UTC · [8ce90b2](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8ce90b2)
+<a id="6c4fcb7"></a>
+## 2026-11-30 18:25 UTC · [6c4fcb7](https://github.com/kevinnbass/anthropic-network-money-congress/commit/6c4fcb7)
 
 Rests on: a lane that read each California committee's own cover pages; a review that read every line again on those pages (606 of 615 confirmed); the apply's gate, run before anything was written and again after; an independent audit of the one record returned to the count the release before; every figure's text and every story page's text compared with the published copy; the publish sequence of this release. The lane, the review and the audit ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -162,8 +167,8 @@ Rests on: a lane that read each California committee's own cover pages; a review
 
 **The returned record checked.** The independent audit of the record returned to the count found every value right. It also found that 1,395 records of outside spending, this one among them, are filed under the claim for direct contributions instead of the one for outside spending; that filing is corrected next and changes no count.
 
-<a id="d91fa3a"></a>
-## 2026-11-30 17:52 UTC · [d91fa3a](https://github.com/kevinnbass/anthropic-network-money-congress/commit/d91fa3a)
+<a id="c1a083b"></a>
+## 2026-11-30 17:52 UTC · [c1a083b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c1a083b)
 
 Rests on: two lanes that read pairs of filing lines, two reviews that read each line again on its filing (all 301 role lines of the first confirmed; 73 of 83 lines of the second); each apply's gate, run before anything was written and again after, where it compared the member sums with the review's own recount; the audit of the published story and an answer to each of its findings; every figure's text and every story page's text compared with the published copy; the publish sequence of this release, which now includes a gate for outside spending counted twice under one transaction id. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -179,8 +184,8 @@ Rests on: two lanes that read pairs of filing lines, two reviews that read each 
 
 **Not yet corrected.** Nine 2012 MoveOn expenditures ($7,670, no member) stay counted twice until a rule on how a payment's wording is matched; 12 small 2012 notices wait for a correction of cents on the rows that stay.
 
-<a id="336f613"></a>
-## 2026-11-30 17:00 UTC · [336f613](https://github.com/kevinnbass/anthropic-network-money-congress/commit/336f613)
+<a id="7215d53"></a>
+## 2026-11-30 17:00 UTC · [7215d53](https://github.com/kevinnbass/anthropic-network-money-congress/commit/7215d53)
 
 Rests on: a forms lane that wrote again every line this morning's reviews had sent back; a review that read each on its filing (384 lines: 380 confirmed, 4 wrong, one more it found missing); a second small review of seven cells; the two applies' gates, run before anything was written and again after; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0), which now includes a gate for state-level gifts. The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -196,15 +201,15 @@ Rests on: a forms lane that wrote again every line this morning's reviews had se
 
 **Not yet corrected.** Three small pairs wait for a new form ($372.96 too much for a former senator, an $800 pair, one more). Four amounts of July 2022 that stand on two counted records each ($1,104,735 across four sitting senators) are being read; they may be two purchases or one.
 
-<a id="64c987b"></a>
-## 2026-11-30 16:18 UTC · [64c987b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/64c987b)
+<a id="13a2b32"></a>
+## 2026-11-30 16:18 UTC · [13a2b32](https://github.com/kevinnbass/anthropic-network-money-congress/commit/13a2b32)
 
 Rests on: the six readers of this morning's round, who read this slide and passed it by the rule written beforehand (six of six on both tests); the correction of the release below, which changed two of its dollar figures; the story's checks and looks at both sizes; every story page's text and every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The slide has not been audited yet.
 
 **A new chapter slide: two PACs compared.** The PAC of Americans for Responsible Innovation, a group the network funds, gave $358K to the committees of today's members; Anthropic's own PAC gave $232K. The slide says whose money a PAC's is (its donors') and that a gift is not a vote. It was held this morning because its dollars included 16 gifts counted twice; those were set aside in the release below, and the readers' $394K became $358K.
 
-<a id="75061c3"></a>
-## 2026-11-30 16:03 UTC · [75061c3](https://github.com/kevinnbass/anthropic-network-money-congress/commit/75061c3)
+<a id="17ae5fe"></a>
+## 2026-11-30 16:03 UTC · [17ae5fe](https://github.com/kevinnbass/anthropic-network-money-congress/commit/17ae5fe)
 
 Rests on: a forms lane that read all 38 counted records of this kind against the election commission's own lines; a review that read each again by its own parse (38 lines, all confirmed, and three missing member names it pointed out); the apply's gate, run before anything was written and again after; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0), which now includes a gate for this kind of copy. The lane and the review ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -214,8 +219,8 @@ Rests on: a forms lane that read all 38 counted records of this kind against the
 
 **Not yet corrected.** Three records of another PAC's gifts carry no member name though their filings name one (one sitting member, $1,000; two former members); the names wait for a second read.
 
-<a id="8542356"></a>
-## 2026-11-30 15:47 UTC · [8542356](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8542356)
+<a id="dc633a1"></a>
+## 2026-11-30 15:47 UTC · [dc633a1](https://github.com/kevinnbass/anthropic-network-money-congress/commit/dc633a1)
 
 Rests on: two forms lanes that read 945 records in 507 sets on their filings; two reviews that read every set again by their own parse (951 lines: 940 confirmed, 11 wrong or missing, none of them among the lines applied); the apply's gate, run before anything was written and again after, when it compared every member's change with the lanes' and the reviews' own recounts; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -227,8 +232,8 @@ Rests on: two forms lanes that read 945 records in 507 sets on their filings; tw
 
 **Also found, not yet corrected.** The lobbyist-report copies of PAC gifts named in the release below have been read (16 copies, $40,500); their review is running.
 
-<a id="2be4791"></a>
-## 2026-11-30 15:27 UTC · [2be4791](https://github.com/kevinnbass/anthropic-network-money-congress/commit/2be4791)
+<a id="dd5336a"></a>
+## 2026-11-30 15:27 UTC · [dd5336a](https://github.com/kevinnbass/anthropic-network-money-congress/commit/dd5336a)
 
 Rests on: six readers who had not built the slides (three at desk size, three at phone size), each shown the new and the published version of every changed main slide without being told which was which, and scored by a rule written before any slide changed; looks at every slide at both sizes; the story's checks (links, names, dates, wording, acronyms, sums of grants); every story page's text and every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The readers ran on Claude Opus because the engine that usually runs them was at its usage limit. The new slides have not been audited yet.
 
@@ -244,8 +249,8 @@ Rests on: six readers who had not built the slides (three at desk size, three at
 
 **Still too high.** The two dollar examples on the cover, by the double-counted outside spending described in the release below.
 
-<a id="58bff16"></a>
-## 2026-11-30 15:03 UTC · [58bff16](https://github.com/kevinnbass/anthropic-network-money-congress/commit/58bff16)
+<a id="c271297"></a>
+## 2026-11-30 15:03 UTC · [c271297](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c271297)
 
 Rests on: four forms lanes that read 1,835 records on their filings, receipts and registrations; four reviews that read every line again by their own scripts (2,777 lines: 2,611 confirmed, 166 wrong, with 11 more lines the reviews say are missing); the apply sequence's gate, run before anything was written and again inside the sequence; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -257,8 +262,8 @@ Rests on: four forms lanes that read 1,835 records on their filings, receipts an
 
 **Also found, not yet corrected.** A lobbyist's contribution report can restate a PAC gift the election commission's own record already counts: 13 such copies add $35,500 to the PAC-gift sums of 12 members.
 
-<a id="0662dff"></a>
-## 2026-11-30 14:01 UTC · [0662dff](https://github.com/kevinnbass/anthropic-network-money-congress/commit/0662dff)
+<a id="b3e2538"></a>
+## 2026-11-30 14:01 UTC · [b3e2538](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b3e2538)
 
 Rests on: a forms lane that read the candidate id on 21,557 counted outside-spending records against the election commission's bulk file and the filings; a review that read every line again by its own scripts (22,055 lines: 21,513 confirmed, 546 wrong, 1 unverifiable, 5 left out); a second review that confirmed 64 California recipient ids against the recipients' own receipts; the apply sequence's gate; every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lanes and reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -270,8 +275,8 @@ Rests on: a forms lane that read the candidate id on 21,557 counted outside-spen
 
 **Not applied:** 308 records where a committee printed Biden's candidate id beside Harris's name already hold Harris's id and stay as they are; 74 California ids that rest on a committee's registered name alone wait for a form that states that plainly.
 
-<a id="82a793a"></a>
-## 2026-11-30 13:46 UTC · [82a793a](https://github.com/kevinnbass/anthropic-network-money-congress/commit/82a793a)
+<a id="70901be"></a>
+## 2026-11-30 13:46 UTC · [70901be](https://github.com/kevinnbass/anthropic-network-money-congress/commit/70901be)
 
 Rests on: the audit of the story build of round 20 (3,279 checks against the tables: 3,239 right, 6 errors, 34 qualifications; 3 and 24 once phone copies and summary lines are folded), one written answer to each finding, the corrected slides built and checked (five checks and the looks at both sizes), every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The audit ran on Claude Opus because the engine that usually runs it was at its usage limit. No table changed.
 
@@ -283,8 +288,8 @@ Rests on: the audit of the story build of round 20 (3,279 checks against the tab
 
 **Still open:** four records the audit pointed at wait for a reviewed form (a joint committee's participants, the advisory board's record, one former senator's earlier post, the date of a board announcement). The corrected slides have not been audited yet, so the series stays marked a draft.
 
-<a id="735f88e"></a>
-## 2026-11-30 13:14 UTC · [735f88e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/735f88e)
+<a id="2c194e1"></a>
+## 2026-11-30 13:14 UTC · [2c194e1](https://github.com/kevinnbass/anthropic-network-money-congress/commit/2c194e1)
 
 Rests on: a forms lane that read 294 registration filings of 42 committees; a confirm review that built its own list of those filings, parsed each one in force and derived every cell again (all 231 equal; its control differs on 75), compared 62 filings with an independent archive copy, and searched every new key for a second counted record of the same gift (none); a gate that lets through only confirmed lines and repeats that search; a read-back of every applied value; the member table, every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The lane and the review ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -296,8 +301,8 @@ Rests on: a forms lane that read 294 registration filings of 42 committees; a co
 
 **Not applied:** one record whose PAC named no sponsor on the day of the gift, and three copies of gifts already counted.
 
-<a id="43960f5"></a>
-## 2026-11-30 12:55 UTC · [43960f5](https://github.com/kevinnbass/anthropic-network-money-congress/commit/43960f5)
+<a id="6eb79fb"></a>
+## 2026-11-30 12:55 UTC · [6eb79fb](https://github.com/kevinnbass/anthropic-network-money-congress/commit/6eb79fb)
 
 Rests on: three confirm reviews that read every line of three sets of forms against the filings themselves, each with a control that shows its rule can reject a wrong line; a gate that lets through only confirmed lines, compared with the reviewed forms byte for byte; a read-back of every applied value over all fourteen tables; the member table, every figure's text and every story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The reviews ran on Claude Opus because the engine that usually runs them was at its usage limit.
 
@@ -309,8 +314,8 @@ Rests on: three confirm reviews that read every line of three sets of forms agai
 
 **Held back.** Lines the reviews did not confirm, lines whose correction is only half formed (a committee's type without its sponsor, an id without the member key), and values the reviews supplied themselves, which need a form and a second read.
 
-<a id="0b20c6d"></a>
-## 2026-11-30 12:37 UTC · [0b20c6d](https://github.com/kevinnbass/anthropic-network-money-congress/commit/0b20c6d)
+<a id="2ac4a7e"></a>
+## 2026-11-30 12:37 UTC · [2ac4a7e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/2ac4a7e)
 
 Rests on: a comparison of three versions of the story's last slide under a rule written before anyone read them, six readers who did not build the slides, the story's five checks and a look at every changed slide at desk and phone size, and the publish sequence of this release (every check exit 0). No table and no figure changed. The readers ran on Claude Opus because the engine that usually runs them was at its usage limit. An independent audit of this build follows.
 
@@ -322,8 +327,8 @@ Rests on: a comparison of three versions of the story's last slide under a rule 
 
 **Not installed.** A new cover and a new outside-money slide failed the readers' rule and the published ones stay. The rule itself was flawed, and that is on record: it forced a ranking that those two slides could hardly pass. The next round judges each slide on its own.
 
-<a id="cb8c1bb"></a>
-## 2026-11-30 12:04 UTC · [cb8c1bb](https://github.com/kevinnbass/anthropic-network-money-congress/commit/cb8c1bb)
+<a id="462fc6e"></a>
+## 2026-11-30 12:04 UTC · [462fc6e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/462fc6e)
 
 Rests on: a confirm review that found each recipient's own receipt again with its own queries of the state's bulk export and confirmed all 274 lines (control: with the ids shuffled among the lines, none of those that moved confirms); a gate that lets through only confirmed lines, compared with the reviewed form byte for byte, on cells that were blank; a read-back of every applied value; the member table, every figure's text and every story page's text compared with the published copy (no difference); the publish sequence of this release (every check exit 0). The review ran on Claude Opus because the engine that usually runs reviews was at its usage limit.
 
@@ -333,8 +338,8 @@ Rests on: a confirm review that found each recipient's own receipt again with it
 
 **Under review, not applied.** Three more sets of forms came back: the lines the last reviews returned; the candidate id on 2,047 outside-spending records (the election commission's data service reports a processed id that is not always the one the filing prints; a new lane now reads the filed id for every other counted record of that kind); and 187 payee names that an earlier review had cut to one or two letters.
 
-<a id="c6fe22f"></a>
-## 2026-11-30 11:32 UTC · [c6fe22f](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c6fe22f)
+<a id="b8cb5bc"></a>
+## 2026-11-30 11:32 UTC · [b8cb5bc](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b8cb5bc)
 
 Rests on: two confirm reviews that read every line of a third set of correction forms against the saved filings (997 lines; 976 confirmed); for each of twelve records set aside, both saved records of the gift read, the donor's and the recipient's; for 208 recipient ids, the recipient's own receipt found a second time, independently, in the state's bulk export; a gate that lets through only confirmed lines on records with no open question, compared with the reviewed forms byte for byte, and requires that each gift set aside stays counted once on the recipient's record; a read-back of every applied value against all fourteen tables; the member table compared by member before and after; every figure's and story page's text compared with the published copy; the publish sequence of this release (every check exit 0). The reviews ran on Claude Opus because the engine that usually runs reviews was at its usage limit.
 
@@ -350,8 +355,8 @@ Rests on: two confirm reviews that read every line of a third set of correction 
 
 **Next.** Recipient ids for 274 more California records are formed from the recipients' own receipts and wait for their review; 180 could not be matched under the first rule and go back for forms under wider, stated rules.
 
-<a id="d50c59c"></a>
-## 2026-11-30 10:56 UTC · [d50c59c](https://github.com/kevinnbass/anthropic-network-money-congress/commit/d50c59c)
+<a id="8a843b1"></a>
+## 2026-11-30 10:56 UTC · [8a843b1](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8a843b1)
 
 Rests on: a confirm review that read every line of a second set of correction forms against the saved filings (155 lines: all 125 cell corrections and all 11 status changes confirmed); a gate that lets through only confirmed lines on records with no open question, compared with the reviewed forms byte for byte; a read-back of every applied value; the member table compared by member before and after; every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The review ran on Claude Opus because the engine that usually runs reviews was at its usage limit.
 
@@ -367,8 +372,8 @@ Rests on: a confirm review that read every line of a second set of correction fo
 
 **Next.** A further set of forms is written and under review, not applied: twelve state records that hold a gift a second time ($912,900 that would leave the count), recipient ids for 428 California records, and four candidate ids. The forms held 454 more California ids for want of the recipients' receipts; those receipts are in the data lake after all, so the records go back for forms.
 
-<a id="23c6790"></a>
-## 2026-11-30 10:14 UTC · [23c6790](https://github.com/kevinnbass/anthropic-network-money-congress/commit/23c6790)
+<a id="b16f917"></a>
+## 2026-11-30 10:14 UTC · [b16f917](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b16f917)
 
 Rests on: an independent audit of the published story, element by element against the tables (3,163 findings, each error and qualification with a written disposition); the supervisor's own reading of the rows behind the two corrections it applied; a read-back of every applied value; the member table compared by member before and after; every figure's text compared with the published copy; three passes of readers who did not build the story; the publish sequence of this release (every check exit 0). The audit and the readers ran on Claude Opus because the engine that usually runs them was at its usage limit. The corrections were made on Nov. 28 and are published on Nov. 30; no table changed in between.
 
@@ -382,8 +387,8 @@ Rests on: an independent audit of the published story, element by element agains
 
 **Still open from the audit.** One lobbyist's gift may be classed too narrowly, so all 518 gifts of that class are being rechecked. Fifteen gift records name a leadership PAC under another committee type; no printed number depends on it. The count leaves out 560 memo and conduit lines; counted, the cover's 454 could be as high as 458. Whether to count them is undecided.
 
-<a id="b85aae9"></a>
-## 2026-11-28 11:10 UTC · [b85aae9](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b85aae9)
+<a id="4ddc3c1"></a>
+## 2026-11-28 11:10 UTC · [4ddc3c1](https://github.com/kevinnbass/anthropic-network-money-congress/commit/4ddc3c1)
 
 Rests on: a check of every pair of counted state gifts that share donor, recipient, date and amount, each pair decided on the saved registry record; an independent review that opened both records of every row set aside and searched the whole table again with its own script; the member table compared by member before and after (no cell differs); every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The lane and the review ran on Claude Opus because the engine that usually does this work was at its usage limit.
 
@@ -393,8 +398,8 @@ Rests on: a check of every pair of counted state gifts that share donor, recipie
 
 **More of the same kind, found by the review and not yet corrected.** Twelve further rows repeat a gift ($912,900), the largest being Anthropic PBC's $850,000 gift to the California Democratic Party of Aug. 5, 2026, which is counted as $1.7M: once from the donor's filing and once from the party's two receipts. In the other direction, fourteen second gifts ($134,700) have no row. These corrections are being written and will be reviewed before they are applied; until then figure 20's Anthropic PBC total ($2.2M) is too high by $850,000.
 
-<a id="68b1b3d"></a>
-## 2026-11-28 10:35 UTC · [68b1b3d](https://github.com/kevinnbass/anthropic-network-money-congress/commit/68b1b3d)
+<a id="a5f463b"></a>
+## 2026-11-28 10:35 UTC · [a5f463b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/a5f463b)
 
 Rests on: two independent reviews, each reading every submitted line against the saved record (the donor's published ledger; committee registrations and receipts as filed); only confirmed lines applied, and none on a row where the review found any line wrong; a read-back of every applied value; the member table compared by member before and after (no counted cell differs); every figure's text compared with the published copy; the publish sequence of this release (every check exit 0). The reviews ran on Claude Opus because the engine that usually reviews was at its usage limit.
 
@@ -408,8 +413,8 @@ Rests on: two independent reviews, each reading every submitted line against the
 
 **Found, not yet reviewed.** A census of every counted quotation against its saved source is finished in draft: most quotation cells are the source's own words, but many stop inside a word or give a record's fields in a layout other than the source's own. Its numbers and corrections are not reviewed and nothing from it is applied.
 
-<a id="e315538"></a>
-## 2026-11-28 09:56 UTC · [e315538](https://github.com/kevinnbass/anthropic-network-money-congress/commit/e315538)
+<a id="a789ad3"></a>
+## 2026-11-28 09:56 UTC · [a789ad3](https://github.com/kevinnbass/anthropic-network-money-congress/commit/a789ad3)
 
 Rests on: four readers of two builds of the story, under a rule written before any of them read (story/ROUND18.md); the look tools and the links, dates, names, acronym and wording checks on the published build; an independent review of 323 corrected quotations (320 confirmed) and a read-back of every applied value; the member table compared by member before and after (no counted cell differs); the publish sequence of this release (every check exit 0). The story's audit of this revision has not run yet.
 
@@ -423,15 +428,15 @@ Rests on: four readers of two builds of the story, under a rule written before a
 
 **Found by the reviews, not yet corrected.** Every grant row has now been classed by what its source entry is, and that classing reviewed. Seventeen counted rows are returns of grant funding or payments that are not grants; moving them out of the count is confirmed and comes next, and changes no published rounded total. Still counted, and undecided: 313 rows are recommendations of a grant-recommendation process with no payment record on file. Figure 21's $931M would be $867M without them, and its sentence now says “awarded, paid or were recommended to pay” where it said “paid”. A sample suggests most of 38 further recommendations repeat a payment that is also counted from the donor's own ledger. One state gift of $39,200 appears to be counted twice; eight such pairs of rows are being checked against the registry.
 
-<a id="d4aa714"></a>
-## 2026-11-28 04:51 UTC · [d4aa714](https://github.com/kevinnbass/anthropic-network-money-congress/commit/d4aa714)
+<a id="442b361"></a>
+## 2026-11-28 04:51 UTC · [442b361](https://github.com/kevinnbass/anthropic-network-money-congress/commit/442b361)
 
 Rests on: three independent reviews of the corrected quotations (1,062 of 1,073 lines confirmed); a read-back of every applied value; the member table compared by member before and after (no counted cell differs); the publish sequence of this release (every check exit 0).
 
 1,062 more quotation cells of grant rows now hold the saved page's own words instead of its markup, which makes 1,463 of the 1,802 corrected. In ten of these the old cell had quoted a neighbouring line of a donor's public ledger; the row's other cells matched its own line. 339 remain: 327 are being written, and 12 are held because the page contradicts another cell of the row. Eleven of the 12 are grant rows classed as awards whose ledger entry is a return of grant funding or a contractor payment; one names an organisation its saved page does not. The quotation check lists each of the 339 with its reason. No figure's count changed.
 
-<a id="8b162e5"></a>
-## 2026-11-28 04:39 UTC · [8b162e5](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8b162e5)
+<a id="ae838c9"></a>
+## 2026-11-28 04:39 UTC · [ae838c9](https://github.com/kevinnbass/anthropic-network-money-congress/commit/ae838c9)
 
 Rests on: two independent reviews of the rebuilt conduit forms (1,687 of 1,715 cells and 263 of 282 role changes confirmed), a review of the two cells of the unchecked rows (4 of 4), and a review of 400 corrected quotations (400 of 400); the apply receipts and a read-back of every applied value; the member table compared before and after (no counted cell differs); X96 (audit: complete), the three rows read as they now stand, its one qualification ruled; the publish sequence of this release (every check exit 0). Not yet audited as they now stand: the applied conduit cells.
 
@@ -445,8 +450,8 @@ Rests on: two independent reviews of the rebuilt conduit forms (1,687 of 1,715 c
 
 **Found on the way, not yet fixed.** Twelve of 60 sampled rows hold a quotation rebuilt from a filing's data fields instead of the filing's own text; a sweep of every counted row is measuring that. Eleven counted grant rows are a return of grant funding or a contractor payment classed as an award, and 193 rows from a grant-recommendation table are classed as awards; every grant row is being classed and the effect on the published grant totals computed.
 
-<a id="60958ce"></a>
-## 2026-11-28 04:19 UTC · [60958ce](https://github.com/kevinnbass/anthropic-network-money-congress/commit/60958ce)
+<a id="43dd34c"></a>
+## 2026-11-28 04:19 UTC · [43dd34c](https://github.com/kevinnbass/anthropic-network-money-congress/commit/43dd34c)
 
 Rests on: X95 (audit: complete; 9,067 of 9,075 findings right), each of its eight findings with a written ruling; the story's date check, extended, failing on the pages before this rebuild (203 hits) and passing after it; the publish sequence of this release (every check exit 0). The corrected slides have not been audited again.
 
@@ -454,8 +459,8 @@ The eight things the audit of story round 17 found are corrected. The announced 
 
 One of the eight was general. The audit found "Sept. 2026" in one head, where the story's rule spells out a month that has no day number after it. Measured across the nine pages: 206 abbreviated months with no day number, in 41 forms, most of them reporting periods ("July–Sept. 2026"). The date check added earlier the same day had been written from the five off-style forms then seen, not from the rule, and passed all 206. Four slide modules still kept month tables of their own. Every date form is now made in one place, the check tests the rule as stated, and it refuses a slide module that keeps a month table.
 
-<a id="3a22a8c"></a>
-## 2026-11-28 03:50 UTC · [3a22a8c](https://github.com/kevinnbass/anthropic-network-money-congress/commit/3a22a8c)
+<a id="bdb5fed"></a>
+## 2026-11-28 03:50 UTC · [bdb5fed](https://github.com/kevinnbass/anthropic-network-money-congress/commit/bdb5fed)
 
 Rests on: an independent review of the forms for the three evidence rows without a document check (30 of 32 lines confirmed) and the apply receipts; the publish sequence of this release (every check exit 0); X95 (audit: complete), not yet disposed; no audit of the three rows as they now stand yet.
 
@@ -471,8 +476,8 @@ No count for serving members changed: none of the 1,078 rows of the member table
 
 The audit of the story's round 17 (X95) closed as this release was prepared: 9,067 of 9,075 findings right, five errors and three points of wording, none corrected yet. The errors: "$40M" printed twice where the story's money format gives "$40.0M"; two bars on the bill-sponsor slide whose records open the members counted and not the group they are counted against; "Sept. 2026" where a month without a day is spelled out. The wording: the head on the bigger money can be read as tracing the announced money through to the spending against Seth Moulton, which the filings leave open; the bill-sponsor head should say stand-alone bills; the head on trips and events should say the records count for 40 members' offices.
 
-<a id="e743e44"></a>
-## 2026-11-28 03:32 UTC · [e743e44](https://github.com/kevinnbass/anthropic-network-money-congress/commit/e743e44)
+<a id="533038c"></a>
+## 2026-11-28 03:32 UTC · [533038c](https://github.com/kevinnbass/anthropic-network-money-congress/commit/533038c)
 
 Rests on: readers R15a (desk) and R15b (phone) of the version before; the publish sequence of this release (every check exit 0; the screenshot check on all nine pages); no audit yet (X92 read the version before it).
 
@@ -486,8 +491,8 @@ Sixteen dates on the nine pages were printed in five styles other than the story
 
 The README was rewritten to state only what the record shows now. The account published with each earlier release moved to this history: 184 sentences, each under its release; seven were removed as repeated or superseded.
 
-<a id="a5271c5"></a>
-## 2026-11-28 03:11 UTC · [a5271c5](https://github.com/kevinnbass/anthropic-network-money-congress/commit/a5271c5)
+<a id="b6a1e19"></a>
+## 2026-11-28 03:11 UTC · [b6a1e19](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b6a1e19)
 
 Rests on: the repair lane's test ladder (17 cases, passed three times) and the publish sequence that ended 03:05 UTC; X93 (audit: incomplete some public README claims and matching pack verdict numbers lack independently reproduced dated evidence); X94 (audit: incomplete public roles inside free-form filing excerpts remain unverified).
 
@@ -499,14 +504,14 @@ Two of the audit's qualifications on the figure code were repaired with them: an
 
 Audit X94's eleven wordings are on the four other pages, and the marks on the decade page open their records (59 marks on its seven slides).
 
-On the first slide of the questions page, at desk width, labels ran past the right edge of the drawing from the release of November 27 that put the record groups on the cover (9732ebd), and overlapped after da98da0. The screenshot check had run on the main story and the chapters only, and reported such text without failing. The slide is corrected; the check now fails the build on text outside a drawing and runs on all nine pages.
+On the first slide of the questions page, at desk width, labels ran past the right edge of the drawing from the release of November 27 that put the record groups on the cover (dee55f4), and overlapped after c19dd1e. The screenshot check had run on the main story and the chapters only, and reported such text without failing. The slide is corrected; the check now fails the build on text outside a drawing and runs on all nine pages.
 
-The README of 0266ab5 said "three rulings" and "eight tools": the audit's errors on rulings are four (three that point at an audit's helper lines, and its tally of them), and the tools are seven, with eight faults.
+The README of f21fe97 said "three rulings" and "eight tools": the audit's errors on rulings are four (three that point at an audit's helper lines, and its tally of them), and the tools are seven, with eight faults.
 
 No table cell, role or row changed.
 
-<a id="0266ab5"></a>
-## 2026-11-28 02:38 UTC · [0266ab5](https://github.com/kevinnbass/anthropic-network-money-congress/commit/0266ab5)
+<a id="f21fe97"></a>
+## 2026-11-28 02:38 UTC · [f21fe97](https://github.com/kevinnbass/anthropic-network-money-congress/commit/f21fe97)
 
 Rests on: the two correction reviews and their apply receipt; X89 (audit: incomplete recipient attribution, identity linkage, council scope and dated-role records, and newsletter publication date remain open); X91 (audit: complete); X92 (audit: complete); X93 (audit: incomplete some public README claims and matching pack verdict numbers lack independently reproduced dated evidence); X94 (audit: incomplete public roles inside free-form filing excerpts remain unverified).
 
@@ -552,8 +557,8 @@ Of the qualifications, 167 are sentences, on this page and in the project's own 
 
 The account of earlier versions is being moved to a dated history, each entry with the release and the audit behind it, so that this page states only what the record shows now.
 
-<a id="da98da0"></a>
-## 2026-11-28 01:49 UTC · [da98da0](https://github.com/kevinnbass/anthropic-network-money-congress/commit/da98da0)
+<a id="c19dd1e"></a>
+## 2026-11-28 01:49 UTC · [c19dd1e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c19dd1e)
 
 Rests on: the dated story build record and the published main and chapter pages; X90 (audit: complete).
 
@@ -577,8 +582,8 @@ A check of the rebuilt pages before publishing opened every collapsed section of
 
 While preparing it the author's check found that the list of items each story audit was given held only the first drawing of each detail sheet, so most of the sheets' text had been in no audit's list; the list now holds every drawing, and a test compares it with the page.
 
-<a id="d3de70c"></a>
-## 2026-11-27 22:43 UTC · [d3de70c](https://github.com/kevinnbass/anthropic-network-money-congress/commit/d3de70c)
+<a id="7012742"></a>
+## 2026-11-27 22:43 UTC · [7012742](https://github.com/kevinnbass/anthropic-network-money-congress/commit/7012742)
 
 Rests on: review R224 and the receipt for the split-contribution checks; X90 (audit: complete).
 
@@ -594,8 +599,8 @@ A lane then read every conduit row for the same case.
 
 No count for serving members changed.
 
-<a id="c055648"></a>
-## 2026-11-27 22:10 UTC · [c055648](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c055648)
+<a id="8dd70e8"></a>
+## 2026-11-27 22:10 UTC · [8dd70e8](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8dd70e8)
 
 Rests on: the dated story build record and the figure readings before and after the change; X87 (audit: complete); X89 (audit: incomplete recipient attribution, identity linkage, council scope and dated-role records, and newsletter publication date remain open).
 
@@ -637,8 +642,8 @@ For two organisations, Guardrails Alliance and the Center for AI Policy, the aud
 
 No count changed in this update. (not re-derived)
 
-<a id="c5fe23f"></a>
-## 2026-11-27 21:27 UTC · [c5fe23f](https://github.com/kevinnbass/anthropic-network-money-congress/commit/c5fe23f)
+<a id="68e6895"></a>
+## 2026-11-27 21:27 UTC · [68e6895](https://github.com/kevinnbass/anthropic-network-money-congress/commit/68e6895)
 
 Rests on: review R222 and the gift attribution receipt; X87 (audit: complete); X88 (audit: complete).
 
@@ -656,8 +661,8 @@ An audit read the 35 counted rows whose earlier audit corrections were not appli
 
 Across the record, 40% of the outside spending counted for serving members is by committees the FEC does not list as super PACs (hybrid PACs, the two parties' congressional committees, ordinary PACs), so that wording is being corrected wherever it appears. (not re-derived)
 
-<a id="cd2437c"></a>
-## 2026-11-27 21:14 UTC · [cd2437c](https://github.com/kevinnbass/anthropic-network-money-congress/commit/cd2437c)
+<a id="624c458"></a>
+## 2026-11-27 21:14 UTC · [624c458](https://github.com/kevinnbass/anthropic-network-money-congress/commit/624c458)
 
 Rests on: the dated story build record and the published main and chapter pages.
 
@@ -677,8 +682,8 @@ The chapters are cut from 11 slides to 10: the slide of public statements repeat
 
 That thirteenth version has not been audited.
 
-<a id="f23dd5b"></a>
-## 2026-11-27 20:58 UTC · [f23dd5b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/f23dd5b)
+<a id="0b65e8e"></a>
+## 2026-11-27 20:58 UTC · [0b65e8e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/0b65e8e)
 
 Rests on: review R220 and the dated member table; X85 (audit: complete); X86 (audit: incomplete 36 rows require remaining filing, identity, affiliation or date evidence).
 
@@ -712,8 +717,8 @@ For serving members: outside spending $490.0M for 184 members (was $455.1M for 1
 
 Every finding has a written ruling (`research/audits/DISPOSITIONS-X85.csv` and `DISPOSITIONS-X86.csv` in the project's own folder).
 
-<a id="9732ebd"></a>
-## 2026-11-27 20:27 UTC · [9732ebd](https://github.com/kevinnbass/anthropic-network-money-congress/commit/9732ebd)
+<a id="dee55f4"></a>
+## 2026-11-27 20:27 UTC · [dee55f4](https://github.com/kevinnbass/anthropic-network-money-congress/commit/dee55f4)
 
 Rests on: the dated story build record and the published main and chapter pages; X85 (audit: complete); X87 (audit: complete).
 
@@ -721,8 +726,8 @@ Its four qualifications are taken up in this, the twelfth version, rebuilt on wh
 
 That twelfth version was audited in turn: 8,370 of 8,379 findings right, closed complete; its seven errors had one cause, a name for the committees that spent against Thom Tillis that fits only some of them (one is a hybrid PAC), and its two points of wording are taken up.
 
-<a id="1134718"></a>
-## 2026-11-27 19:26 UTC · [1134718](https://github.com/kevinnbass/anthropic-network-money-congress/commit/1134718)
+<a id="338894a"></a>
+## 2026-11-27 19:26 UTC · [338894a](https://github.com/kevinnbass/anthropic-network-money-congress/commit/338894a)
 
 Rests on: reviews R218 and R219 and the party-committee receipts; X83 (audit: complete); X84 (audit: complete).
 
@@ -734,8 +739,8 @@ Measure 1 now reaches 240 members ($9.2M), PAC gifts 190 members ($640K, five ad
 
 Maxine Waters's only counted item, a lobbyist's 2021 gift to Equality PAC that the lobbyist's report lists her as honoree of, is not a gift to a committee of hers, so 454 of 533 members now have a counted connection.
 
-<a id="9af8b32"></a>
-## 2026-11-27 19:02 UTC · [9af8b32](https://github.com/kevinnbass/anthropic-network-money-congress/commit/9af8b32)
+<a id="b336d10"></a>
+## 2026-11-27 19:02 UTC · [b336d10](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b336d10)
 
 Rests on: review R213 and the dated member table; X83 (audit: complete); X84 (audit: complete).
 
@@ -759,8 +764,8 @@ Sarah McBride's committee dropped one $7,000 receipt from its amended report; it
 
 455 of 533 members had a counted connection after this step: James Gallagher (CA-01, serving since June 2026) joins through Reed Hastings's gifts to his California campaigns: for the Assembly in 2022 to 2024 and for lieutenant governor in 2025 ($13,050 in four gifts). (not re-derived)
 
-<a id="3d3b1b4"></a>
-## 2026-11-27 18:09 UTC · [3d3b1b4](https://github.com/kevinnbass/anthropic-network-money-congress/commit/3d3b1b4)
+<a id="a7067c4"></a>
+## 2026-11-27 18:09 UTC · [a7067c4](https://github.com/kevinnbass/anthropic-network-money-congress/commit/a7067c4)
 
 Rests on: the final check's dispositions and apply receipt; X68 (audit: incomplete README rows 02, 04, 15 and 18 to 21 and row 17's companion-study numbers not recomputed (companion files on /staging not mounted on worker1); 58 of 80 class-rule raw sample lines and 7 PNG-dated cells not readable here).
 
@@ -790,8 +795,8 @@ Lobbyists' own gifts now reach 357 members ($1.8M), not the 355 the check projec
 
 With the newest rows, 454 of 533 members have a counted connection (was 452): a statement by Joe Courtney, and the gift to James Lankford's PAC. (not re-derived)
 
-<a id="457eb53"></a>
-## 2026-11-27 17:30 UTC · [457eb53](https://github.com/kevinnbass/anthropic-network-money-congress/commit/457eb53)
+<a id="21277b4"></a>
+## 2026-11-27 17:30 UTC · [21277b4](https://github.com/kevinnbass/anthropic-network-money-congress/commit/21277b4)
 
 Rests on: the updated member and thread pages.
 
@@ -799,8 +804,8 @@ Two readers compared the first versions; the questions, member and thread pages 
 
 They are drafts: no audit has read them yet. (not re-derived)
 
-<a id="040a375"></a>
-## 2026-11-27 17:08 UTC · [040a375](https://github.com/kevinnbass/anthropic-network-money-congress/commit/040a375)
+<a id="923f922"></a>
+## 2026-11-27 17:08 UTC · [923f922](https://github.com/kevinnbass/anthropic-network-money-congress/commit/923f922)
 
 Rests on: the dated story build record and the published main and chapter pages; X83 (audit: complete).
 
@@ -824,12 +829,12 @@ Four lobbyists' gifts gained the member their committee's FEC record names. (not
 
 One gift to Angus King III for Senate keeps no member: nothing ties it to Senator Angus King rather than his son. (not re-derived)
 
-<a id="b7370f0"></a>
-## 2026-11-27 16:33 UTC · [b7370f0](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b7370f0)
+<a id="7feda07"></a>
+## 2026-11-27 16:33 UTC · [7feda07](https://github.com/kevinnbass/anthropic-network-money-congress/commit/7feda07)
 
 Rests on: the first alternate story pages and the changed vendor figure; X82 (audit: complete).
 
-- Four other ways to read the story were added on November 27, each its own page listed in the story's contents: seven questions answered from the record; look up your member; the decade, year by year; and a thread of five cards sized for X, with their post text. (the record of that date reads 8 questions and 7 cards: b7370f0, the first Questions and Thread pages)
+- Four other ways to read the story were added on November 27, each its own page listed in the story's contents: seven questions answered from the record; look up your member; the decade, year by year; and a thread of five cards sized for X, with their post text. (the record of that date reads 8 questions and 7 cards: 7feda07, the first Questions and Thread pages)
 
 They reuse the story's computations and its checks. (not re-derived)
 
@@ -841,8 +846,8 @@ The figure now names the kind "vendor payments", and its sentence on 2025 and 20
 
 The story's chapter slide on the mix of records counts the same way. (not re-derived)
 
-<a id="bcd80a9"></a>
-## 2026-11-27 15:52 UTC · [bcd80a9](https://github.com/kevinnbass/anthropic-network-money-congress/commit/bcd80a9)
+<a id="85edb87"></a>
+## 2026-11-27 15:52 UTC · [85edb87](https://github.com/kevinnbass/anthropic-network-money-congress/commit/85edb87)
 
 Rests on: the dated story build record and the revised chapter pages; X82 (audit: complete).
 
@@ -862,8 +867,8 @@ It now does, so lobbyists' own gifts reach 357 members (was 356), and 236 counte
 
 The audit's six points of wording are taken up in the tenth version, and each of its 17 findings has a written ruling (`research/audits/DISPOSITIONS-X82.csv` in the project's own folder).
 
-<a id="1eb6cf4"></a>
-## 2026-11-27 15:39 UTC · [1eb6cf4](https://github.com/kevinnbass/anthropic-network-money-congress/commit/1eb6cf4)
+<a id="80a887e"></a>
+## 2026-11-27 15:39 UTC · [80a887e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/80a887e)
 
 Rests on: the first four chapter pages.
 
@@ -873,8 +878,8 @@ Each part of the story ends with a "Go deeper" link to a short chapter of its ow
 
 Figures 02, 04 and 23 were left out of the chapters because the five main slides or their details already carry them. (not re-derived)
 
-<a id="b02c4ae"></a>
-## 2026-11-27 15:31 UTC · [b02c4ae](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b02c4ae)
+<a id="9e94ab5"></a>
+## 2026-11-27 15:31 UTC · [9e94ab5](https://github.com/kevinnbass/anthropic-network-money-congress/commit/9e94ab5)
 
 Rests on: the dated gap-sweep record and the applied contribution receipts.
 
@@ -884,8 +889,8 @@ The record's list of people had treated Anthropic director Vas Narasimhan as a d
 
 46 of the gifts count, $173,741.02 to the committees of 34 serving members; four repeat gifts the record already held and three by Anthropic's in-house lobbyist Leah Harrelson Graham predate her first listing as its lobbyist (July 21, 2025), so all seven are held as context. (not re-derived)
 
-<a id="575131e"></a>
-## 2026-11-27 15:01 UTC · [575131e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/575131e)
+<a id="ef769b1"></a>
+## 2026-11-27 15:01 UTC · [ef769b1](https://github.com/kevinnbass/anthropic-network-money-congress/commit/ef769b1)
 
 Rests on: the dated story build record and the published five-slide page; X80 (audit: complete); X81 (audit: complete).
 
@@ -901,8 +906,8 @@ The five-slide version stays marked a draft until its own audit is disposed. (no
 
 - Of the 2,725 held memo and conduit lines, the fourteen that needed a document were read and stay held; 76 of 77 sampled lines now agree with their raw filings, and one cannot be read because the FEC's own copy of that filing is cut off.
 
-<a id="1cbd822"></a>
-## 2026-11-27 14:11 UTC · [1cbd822](https://github.com/kevinnbass/anthropic-network-money-congress/commit/1cbd822)
+<a id="9c0908f"></a>
+## 2026-11-27 14:11 UTC · [9c0908f](https://github.com/kevinnbass/anthropic-network-money-congress/commit/9c0908f)
 
 Rests on: the dated gap-sweep record and the supporting correction forms; X80 (audit: complete).
 
@@ -912,8 +917,8 @@ Two held gifts gained their member's key (John Cornyn's leadership PAC; Blake Mo
 
 The five filings the review could not check for a later amendment were checked against the FEC's filing index: each is the only version of its period. (not re-derived)
 
-<a id="db3a1da"></a>
-## 2026-11-27 13:03 UTC · [db3a1da](https://github.com/kevinnbass/anthropic-network-money-congress/commit/db3a1da)
+<a id="b58a312"></a>
+## 2026-11-27 13:03 UTC · [b58a312](https://github.com/kevinnbass/anthropic-network-money-congress/commit/b58a312)
 
 Rests on: the member table before and after the first-receipt rule.
 
@@ -923,8 +928,8 @@ For members serving on Nov. 26, 2026, that spending falls from $553M for 214 mem
 
 The author was asked and the rule follows the recommendation; it can be reversed.
 
-<a id="6342347"></a>
-## 2026-11-27 12:14 UTC · [6342347](https://github.com/kevinnbass/anthropic-network-money-congress/commit/6342347)
+<a id="8c84000"></a>
+## 2026-11-27 12:14 UTC · [8c84000](https://github.com/kevinnbass/anthropic-network-money-congress/commit/8c84000)
 
 Rests on: the dated gap-sweep record and the applied corrections.
 
@@ -936,15 +941,15 @@ Twenty held gifts gained the member their committee's FEC record names. (not re-
 
 When this batch was published none of these rows had had an independent audit.
 
-<a id="9f9b11b"></a>
-## 2026-11-27 10:44 UTC · [9f9b11b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/9f9b11b)
+<a id="fe67d7b"></a>
+## 2026-11-27 10:44 UTC · [fe67d7b](https://github.com/kevinnbass/anthropic-network-money-congress/commit/fe67d7b)
 
 Rests on: the testimony figure and the later check of the added appearances; X68 (audit: incomplete README rows 02, 04, 15 and 18 to 21 and row 17's companion-study numbers not recomputed (companion files on /staging not mounted on worker1); 58 of 80 class-rule raw sample lines and 7 PNG-dated cells not readable here).
 
 - The testimony figure (26) now counts fifteen more committee appearances (73, was 58), each read against its saved hearing record.
 
-<a id="bc08999"></a>
-## 2026-11-26 18:34 UTC · [bc08999](https://github.com/kevinnbass/anthropic-network-money-congress/commit/bc08999)
+<a id="1322f0e"></a>
+## 2026-11-26 18:34 UTC · [1322f0e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/1322f0e)
 
 Rests on: the lobbyists' gift apply receipt and the dated member table; X75 (audit: incomplete 3 Team Johnson rows need a recipient FEC committee ID).
 
@@ -956,15 +961,15 @@ This was tested on a fresh copy of these files.
 
 On a fresh copy of these files it printed `tables=15 row_ids=135014 duplicates=0 MB_rows=1078 MB_cells=15092 figures=29 pngs=29 figure_citations=229610 problems=0` (2026-11-26, after the third-quarter update and its audits), and the three figure scripts wrote all 29 `.html` pages byte for byte as they are here. (not re-derived)
 
-<a id="ab1164e"></a>
-## 2026-11-26 18:17 UTC · [ab1164e](https://github.com/kevinnbass/anthropic-network-money-congress/commit/ab1164e)
+<a id="ad23262"></a>
+## 2026-11-26 18:17 UTC · [ad23262](https://github.com/kevinnbass/anthropic-network-money-congress/commit/ad23262)
 
 Rests on: the two figures regenerated from the common receipt selection.
 
 Figure 12 gains six receipts ($1,041,000), among them $1,000,000 from Reed Hastings to FF PAC, and reads $106M for FF PAC.
 
-<a id="f65bb74"></a>
-## 2026-11-26 17:08 UTC · [f65bb74](https://github.com/kevinnbass/anthropic-network-money-congress/commit/f65bb74)
+<a id="5f2a15f"></a>
+## 2026-11-26 17:08 UTC · [5f2a15f](https://github.com/kevinnbass/anthropic-network-money-congress/commit/5f2a15f)
 
 Rests on: the reclassification receipt and the dated figure rebuild; X70 (audit: incomplete 1066 selected counterpart checks lack a proved raw key; 83 size or sample readings lack a raw item pinpoint); X71a (audit: incomplete 36 listed rows have unresolved document checks, recorded above); X71b (audit: incomplete 9 archival records and 1 IRS index locator need source copies); X72 (audit: incomplete flagged exclusion candidates and source-limit claims lack document-level adjudication).
 
@@ -972,15 +977,15 @@ They do now, which is why PAC contributions reach 178 members.
 
 No member's count or dollar total moved, and figures 07, 22 and 23 count fewer records.
 
-<a id="1e985ef"></a>
-## 2026-11-26 15:37 UTC · [1e985ef](https://github.com/kevinnbass/anthropic-network-money-congress/commit/1e985ef)
+<a id="eb2d6b2"></a>
+## 2026-11-26 15:37 UTC · [eb2d6b2](https://github.com/kevinnbass/anthropic-network-money-congress/commit/eb2d6b2)
 
 Rests on: the Congressional Record correction receipt and the dated statement figure.
 
 It is no longer counted: figure 16 holds 161 statements, 100 of them dated 2026.
 
-<a id="f4fcb60"></a>
-## 2026-11-26 14:49 UTC · [f4fcb60](https://github.com/kevinnbass/anthropic-network-money-congress/commit/f4fcb60)
+<a id="f497c58"></a>
+## 2026-11-26 14:49 UTC · [f497c58](https://github.com/kevinnbass/anthropic-network-money-congress/commit/f497c58)
 
 Rests on: the corrections receipt and the alternate charts; X67b (audit: incomplete 59 same-dollar pairs lack sufficient transaction evidence); X67c (audit: incomplete legacy coverage claims and the September 30 cutoff scope remain unresolved); X67e (audit: incomplete 6 row qualifications and 5 open pairs); X69 (audit: complete).
 
@@ -996,8 +1001,8 @@ They were redrawn on the updated record the same day, and a second independent a
 
 It reproduced them and found four PAC contributions that did not name their member; with those and fourteen more PAC gifts keyed later the same day, the network chart reads $7.9M to 266 sitting members in 2024–26, the Anthropic chart $5.8M to 195 sitting members from 88 filed employee names and the PAC, and the lobbyist chart $1.4M, with $879K in 2026 so far. (not re-derived)
 
-<a id="7b1d174"></a>
-## 2026-11-26 13:04 UTC · [7b1d174](https://github.com/kevinnbass/anthropic-network-money-congress/commit/7b1d174)
+<a id="cbce038"></a>
+## 2026-11-26 13:04 UTC · [cbce038](https://github.com/kevinnbass/anthropic-network-money-congress/commit/cbce038)
 
 Rests on: the two releases' table inventories and figures; X64a (audit: incomplete reverse-census Form 1 links unresolved for 8 receipts); X64b (audit: complete); X64c (audit: complete); X64d (audit: complete); X65a (audit: incomplete unresolved deferred-receipt attribution, Schedule E reconciliation and the FAS registration start); X66b (audit: incomplete unresolved Schedule E notice reconciliation and first-funding dates for ARI and CAIS Action Fund); X69 (audit: complete).
 
@@ -1007,8 +1012,8 @@ This release holds 2,018 more source-table rows than the one published here befo
 
 Every figure was redrawn.
 
-<a id="f38a960"></a>
-## 2026-11-26 05:46 UTC · [f38a960](https://github.com/kevinnbass/anthropic-network-money-congress/commit/f38a960)
+<a id="067fa62"></a>
+## 2026-11-26 05:46 UTC · [067fa62](https://github.com/kevinnbass/anthropic-network-money-congress/commit/067fa62)
 
 Rests on: the prior release's alternate charts; X63 (audit: complete).
 
