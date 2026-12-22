@@ -2,6 +2,7 @@ table,column,change,cells
 entities,note,local path,15
 entities,url,api key value,7
 entities,url,local path,2
+entities,url,new address of the lobbying-disclosure site,246
 federal_money,note,local path,8
 federal_money,url,api key value,1
 federal_money,url,local path,2
@@ -12,15 +13,23 @@ hard_money,note,local path,15
 hard_money,quote_300,api key value,1
 hard_money,quote_300,local path,1
 hard_money,url,local path,26
+hard_money,url,new address of the lobbying-disclosure site,3
+interlocks,url,new address of the lobbying-disclosure site,7
+lda_baseline_provisional_additions,source_url,new address of the lobbying-disclosure site,2001
 lobbying,url,local path,1
+lobbying,url,new address of the lobbying-disclosure site,619
+lobbyist_contributions,url,new address of the lobbying-disclosure site,12866
 member_disclosures,note,local path,4
 member_disclosures,url,local path,1
 member_statements,note,local path,348
 member_statements,url,local path,27
+member_statements,url,new address of the lobbying-disclosure site,4
+research/grok-out/C161-network-interlocks.csv,url,new address of the lobbying-disclosure site,7
 revolving_door,note,local path,7
 revolving_door,quote_300,local path,1
 revolving_door,url,api key value,1
 revolving_door,url,local path,8
+revolving_door,url,new address of the lobbying-disclosure site,214
 state_government,note,local path,1
 state_government,url,local path,2
 super_pac_c4,note,local path,92
@@ -28,9 +37,11 @@ super_pac_c4,quote_300,api key value,1
 super_pac_c4,url,local path,27
 timeline,note,local path,131
 timeline,source_url,local path,1
+timeline,source_url,new address of the lobbying-disclosure site,7
 timeline_all,note_120,local path,474
 travel,note,local path,2
 travel,url,local path,1
+travel,url,new address of the lobbying-disclosure site,1
 vendors,quote_300,api key value,1
 vendors,url,api key value,1
 vendors,url,local path,4

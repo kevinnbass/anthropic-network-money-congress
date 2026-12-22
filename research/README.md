@@ -52,5 +52,6 @@ The `note` column records how a row was collected, reviewed and corrected, in th
 
 - **Keys.** The value of an `api_key` in a saved request URL is removed.
 - **Local file paths.** A path on the author's machine is replaced by the file's name; a path inside the project folder is left as a relative path.
+- **New address of the lobbying-disclosure site.** A source link to lda.senate.gov, which no longer answers, is changed to lda.gov with the same path (since December 22, 2026). The `quote_300` and `note` columns keep the old address: they record what the source said and which address was asked on that day.
 
 Everything else is as the sources print it: names, employers, addresses and amounts are those of the public filings and pages each row cites.

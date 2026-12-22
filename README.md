@@ -78,7 +78,7 @@ Corrections that come out of those checks are pushed here as they are applied. [
 | [`scripts/`](scripts), [`lib/`](lib) | The scripts that build the member table and draw the figures, and the small drawing library they use. |
 | [`docs/`](docs) | The story series: one page of 5 slides (`index.html`, with its fonts) and four chapter pages (`deep1/` to `deep4/`, 7 slides), each with the words of each slide (`slides.json`), the rows behind each slide (`rows.json`), the rows behind each mark (`marks.json`) and the records the side panel shows (`records/`); and the four other ways to read it (`questions/`, `member/`, `decade/`, `thread/`, the last with its cards for X). GitHub Pages serves it at the address above. A draft. |
 | [`figures-alt/`](figures-alt) | Three alternate views, drawn by the same code from the same rows. See "Alternate views" below for their status. |
-| [`SCRUB-LOG.csv`](SCRUB-LOG.csv) | A count of the cells changed for this public copy: API keys and local file paths, nothing else. |
+| [`SCRUB-LOG.csv`](SCRUB-LOG.csv) | A count of the cells changed for this public copy: API keys, local file paths and, since December 22, 2026, the new address of the lobbying-disclosure site; nothing else. |
 | `network-money-per-member.*`, [`data/`](data) | The chart of direct money per member and the rows it draws. See "Direct money per member" below. |
 
 ## The figures
@@ -174,6 +174,8 @@ G1 says how many of the evidence rows the 29 figures draw or count have a docume
 ## Names
 
 The figures name people only in public roles. The tables carry the record as its public sources print it: contributors, lobbyists, staff, officers and witnesses appear as the FEC, lobbying, payroll, tax and congressional records name them, and each row carries the URL of its source. Two things were taken out of this copy: API keys in saved request URLs, and file paths on the author's machine. `SCRUB-LOG.csv` counts them.
+
+**Links to lobbying reports.** The Senate's lobbying-disclosure address, lda.senate.gov, no longer answers. The same reports open under lda.gov with the same path. On December 22, 2026 the source links were changed to the new address: 15,975 cells in the tables and 14,604 links in the story's records. Quotations and notes keep the old address, because they record what a source said and which address was asked on that day. To open one of those, put lda.gov in place of lda.senate.gov.
 
 ## Alternate views
 
